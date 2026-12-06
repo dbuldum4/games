@@ -433,8 +433,8 @@ const KEY = `${GAME}:day:${day}`;
 let S = Daily.load(KEY, null);
 if (!S || !S.legs || S.legs.length !== 5 || S.plates?.join() !== plates.join()) S = { plates, legs: [null, null, null, null, null], idx: 0, started: false, intro: true };
 // A plate that was on screen when the page closed counts as timed out.
-if (S.started && !S.legs[S.idx]) { S.legs[S.idx] = { word: null, tier: -1, mi: 0 }; S.started = false; }
 const persist = () => Daily.save(KEY, S);
+if (S.started && !S.legs[S.idx]) { S.legs[S.idx] = { word: null, tier: -1, mi: 0 }; S.started = false; persist(); }
 
 function miles() { return S.legs.reduce((a, l) => a + (l ? l.mi : 0), 0); }
 function updateOdo() { $('odo').textContent = miles().toLocaleString('en-US'); }
@@ -453,7 +453,11 @@ let timer = null, deadline = 0, hintShown = false;
 function showHint() {
   hintShown = true;
   const lp = S.plates[S.idx].toLowerCase();
-  const easy = BUCKETS[0].filter((w) => matches(w, lp) && w.length >= 4 && w.length <= 8 && !BLOCKED.has(w));
+  const pick = (b, min, max) => b.filter((w) => matches(w, lp) && w.length >= min && w.length <= max && !BLOCKED.has(w));
+  let easy = pick(BUCKETS[0], 4, 8);
+  if (!easy.length) easy = pick(BUCKETS[0], 3, 30);
+  if (!easy.length) easy = pick(BUCKETS[1], 4, 8);
+  if (!easy.length) easy = pick(BUCKETS[1], 3, 30);
   const w = Daily.shuffled(easy, Daily.rng(`${GAME}:${day}:${S.idx}:hint`))[0];
   if (w) $('hint').innerHTML = `Hint: try a common word starting with <b>${w.slice(0, Math.ceil(w.length / 2)).toUpperCase()}</b>`;
 }
@@ -496,19 +500,21 @@ $('entry').addEventListener('submit', (e) => {
 });
 $('skipBtn').addEventListener('click', () => finishPlate(null, true));
 function finishPlate(word, skipped = false) {
+  if (S.legs[S.idx]) return;
   clearInterval(timer);
   const t = word ? DICT.get(word) : -1;
   S.legs[S.idx] = { word: word ? (DISPLAY.get(word) || word) : null, tier: t, mi: word ? TIERS[t].mi : 0, skipped };
   S.started = false; persist(); updateOdo();
   renderResult(S.idx, true);
 }
-function pickExamples(list, tier, n, seed) {
+function pickExamples(list, tier, n, seed, exclude) {
   const rr = Daily.rng(seed);
-  const pool = list.filter(([w, t]) => t === tier && w.length >= 5 && w.length <= 11 && !BLOCKED.has(w));
+  const pool = list.filter(([w, t]) => t === tier && w !== exclude && w.length >= 5 && w.length <= 11 && !BLOCKED.has(w));
   return Daily.shuffled(pool, rr).slice(0, n).map((x) => x[0]);
 }
 function renderResult(i, animate) {
   const leg = S.legs[i]; const p = S.plates[i];
+  const guessed = leg.word ? keyOf(leg.word) : '';
   $('liveArea').style.display = 'none'; $('resultArea').style.display = 'flex';
   renderPlate();
   const res = $('result');
@@ -523,17 +529,17 @@ function renderResult(i, animate) {
   const rows = [];
   const startT = leg.word ? Math.min(leg.tier + 1, 4) : 1;
   for (let t = startT; t <= 4; t++) {
-    const ex = pickExamples(list, t, t === 4 ? 2 : 1, `${GAME}:${day}:${i}:${t}`);
+    const ex = pickExamples(list, t, t === 4 ? 2 : 1, `${GAME}:${day}:${i}:${t}`, guessed);
     for (const w of ex) rows.push(`<li><span>${w}</span><span>${TIERS[t].name}, ${TIERS[t].mi} mi</span></li>`);
   }
   const nameTier = leg.word ? Math.min(leg.tier + 1, 4) : 3;
-  const names = Daily.shuffled(NAMES[nameTier].filter((n) => matches(keyOf(n), p.toLowerCase()) && !BLOCKED.has(keyOf(n)) && n.length <= 16), Daily.rng(`${GAME}:${day}:${i}:n`));
+  const names = Daily.shuffled(NAMES[nameTier].filter((n) => { const k = keyOf(n); return k !== guessed && matches(k, p.toLowerCase()) && !BLOCKED.has(k) && n.length <= 16; }), Daily.rng(`${GAME}:${day}:${i}:n`));
   if (names[0]) rows.push(`<li><span>${names[0]}</span><span>${TIERS[nameTier].name}, ${TIERS[nameTier].mi} mi</span></li>`);
   if (leg.word && leg.tier >= 4) {
-    for (const w of pickExamples(list, 5, 2, `${GAME}:${day}:${i}:5`)) rows.push(`<li><span>${w}</span><span>Off the map, 600 mi</span></li>`);
+    for (const w of pickExamples(list, 5, 2, `${GAME}:${day}:${i}:5`, guessed)) rows.push(`<li><span>${w}</span><span>Off the map, 600 mi</span></li>`);
   }
   const head = leg.word && leg.tier >= 4 ? 'Other roads nobody drives' : 'Rarer answers that would have gone farther';
-  const nameCount = NAMES.reduce((a, arr) => a + arr.filter((n) => matches(keyOf(n), p.toLowerCase())).length, 0);
+  const nameCount = NAMES.reduce((a, arr) => a + arr.filter((n) => { const k = keyOf(n); return DISPLAY.has(k) && matches(k, p.toLowerCase()); }).length, 0);
   $('further').innerHTML = `<h3>${head}</h3><ul>${rows.join('')}</ul><p class="count">${list.length.toLocaleString('en-US')} words and ${nameCount.toLocaleString('en-US')} names fit ${p}. ${(counts[0] + counts[1]).toLocaleString('en-US')} of them stay on the interstate or highway.</p>`;
   $('nextBtn').textContent = i < 4 ? 'Next plate' : 'See your trip';
   setTimeout(() => $('nextBtn').focus(), 30);

@@ -321,11 +321,11 @@ const GAME = 'brim';
 const day = Daily.dayNumber();
 const $ = (id) => document.getElementById(id);
 const COLORS = ['#ffd23f', '#45e0a0', '#ff9be0', '#9fd3ff'];
-const EXTRA = { 'usa': 'United States', 'us': 'United States', 'america': 'United States', 'uk': 'United Kingdom', 'britain': 'United Kingdom', 'uae': 'United Arab Emirates', 'drc': 'DR Congo', 'holland': 'Netherlands', 'burma': 'Myanmar', 'turkey': 'Turkey', 'turkiye': 'Turkey', 'czech republic': 'Czechia', 'swaziland': 'Eswatini', 'east timor': 'Timor-Leste', 'cape verde': 'Cape Verde', 'vatican': 'Vatican City' };
-const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim();
-const KEYS = C.map((c) => [...new Set([c.n, ...c.alt].map(norm))]);
+const EXTRA = { 'usa': 'United States', 'us': 'United States', 'america': 'United States', 'uk': 'United Kingdom', 'britain': 'United Kingdom', 'great britain': 'United Kingdom', 'uae': 'United Arab Emirates', 'drc': 'DR Congo', 'holland': 'Netherlands', 'burma': 'Myanmar', 'turkey': 'Türkiye', 'turkiye': 'Türkiye', 'czech republic': 'Czechia', 'swaziland': 'Eswatini', 'east timor': 'Timor-Leste', 'cape verde': 'Cape Verde', 'vatican': 'Vatican City', 'macedonia': 'North Macedonia' };
+const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim();
+const KEYS = C.map((c) => [...new Set([c.n, ...c.alt].map(norm).filter(Boolean))]);
 const byName = new Map(); C.forEach((c, i) => KEYS[i].forEach((k) => { if (!byName.has(k)) byName.set(k, i); }));
-for (const [k, v] of Object.entries(EXTRA)) { const i = C.findIndex((c) => c.n === v); if (i >= 0 && !byName.has(k)) byName.set(k, i); }
+for (const [k, v] of Object.entries(EXTRA)) { const i = C.findIndex((c) => c.n === v); if (i >= 0) { if (!KEYS[i].includes(k)) KEYS[i].push(k); if (!byName.has(k)) byName.set(k, i); } }
 const fmt = (n) => Math.round(n).toLocaleString('en-US');
 const km = (n) => n >= 1 ? `${fmt(n)} km²` : `${n} km²`;
 
@@ -367,11 +367,12 @@ function renderGlass(animate) {
     el.querySelector('span').style.display = frac * 330 > 30 ? '' : 'none';
     acc += frac;
   });
-  const over = acc > 1;
+  const tot = filled(S.idx);
+  const over = tot > g.size;
   $('spill').classList.toggle('on', over);
-  const pct = over ? 0 : Math.floor(acc * 1000) / 10;
+  const pct = over ? 0 : Math.floor((tot / g.size) * 1000) / 10;
   $('fill').innerHTML = over ? 'Spilled' : `${pct}<small>%</small>`;
-  const left = g.size - filled(S.idx);
+  const left = g.size - tot;
   $('sizeLine').innerHTML = over ? `Over the brim by <b>${km(-left)}</b>.` : `${g.name}: <b>${km(g.size)}</b>.<br>${ps.length ? `<b>${km(left)}</b> to the brim.` : 'Empty.'}`;
   $('pours').innerHTML = ps.map((ci, k) => `<li><i style="background:${COLORS[k % COLORS.length]}"></i><span>${C[ci].n}</span><span>${km(C[ci].a)}</span></li>`).join('');
   $('ticks').innerHTML = [0.25, 0.5, 0.75].map((t) => `<i style="bottom:${t * 100}%"></i>`).join('');
@@ -385,7 +386,8 @@ function search(q) {
   const used = new Set(S.pours[S.idx]);
   const out = [];
   C.forEach((c, i) => { if (!used.has(i) && KEYS[i].some((k) => k.startsWith(n) || k.split(' ').some((w) => w.startsWith(n) && n.length >= 3))) out.push(i); });
-  out.sort((a, b) => (norm(C[a].n).startsWith(n) ? 0 : 1) - (norm(C[b].n).startsWith(n) ? 0 : 1) || C[a].n.localeCompare(C[b].n));
+  const rank = (i) => KEYS[i].includes(n) ? 0 : norm(C[i].n).startsWith(n) ? 1 : 2;
+  out.sort((a, b) => rank(a) - rank(b) || C[a].n.localeCompare(C[b].n));
   return out.slice(0, 7);
 }
 function renderSugg() {
@@ -403,7 +405,9 @@ $('guess').addEventListener('keydown', (e) => {
 $('suggest').addEventListener('mousedown', (e) => { const li = e.target.closest('li'); if (li) { e.preventDefault(); $('guess').value = C[+li.dataset.i].n; sugg = []; renderSugg(); $('guess').focus(); } });
 
 /* ---------- play ---------- */
+let finishTimer = null, locking = false;
 function openGlass() {
+  clearTimeout(finishTimer); finishTimer = null; locking = false;
   show('play'); renderPips(); renderGlass(false);
   if (S.done[S.idx]) return finishGlass(false);
   $('askArea').style.display = 'flex'; $('doneArea').style.display = 'none';
@@ -418,6 +422,7 @@ function updateAsk() {
 }
 $('entry').addEventListener('submit', (e) => {
   e.preventDefault();
+  if (locking || S.done[S.idx]) return;
   if (sel >= 0 && sugg.length) { $('guess').value = C[sugg[sel]].n; }
   const n = norm($('guess').value);
   if (!n) return;
@@ -428,10 +433,14 @@ $('entry').addEventListener('submit', (e) => {
   sugg = []; renderSugg(); $('guess').value = ''; $('msg').textContent = '';
   renderGlass(true); updateTop();
   const over = filled(S.idx) > glasses[S.idx].size;
-  if (over || S.pours[S.idx].length >= 3) setTimeout(() => finishGlass(true), over ? 1100 : 900);
+  if (over || S.pours[S.idx].length >= 3) {
+    locking = true; $('capRow').style.display = 'none';
+    const gi = S.idx;
+    finishTimer = setTimeout(() => { finishTimer = null; if (S.idx === gi && !S.done[gi]) finishGlass(true); }, over ? 1100 : 900);
+  }
   else { updateAsk(); $('guess').focus(); }
 });
-$('capBtn').addEventListener('click', () => finishGlass(true));
+$('capBtn').addEventListener('click', () => { if (locking || S.done[S.idx]) return; finishGlass(true); });
 
 function bestPour(size) {
   // best single and best pair at or under the brim
@@ -445,6 +454,7 @@ function bestPour(size) {
   return { single, pair, pv };
 }
 function finishGlass(fresh) {
+  clearTimeout(finishTimer); finishTimer = null; locking = false;
   S.done[S.idx] = true; persist(); renderPips(); updateTop();
   $('askArea').style.display = 'none'; $('doneArea').style.display = 'flex';
   const g = glasses[S.idx]; const sc = scoreOf(S.idx); const f = filled(S.idx);

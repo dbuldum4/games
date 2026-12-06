@@ -93,9 +93,9 @@ form.entry { position: relative; display: flex; gap: 10px; }
 .msg { min-height: 1.4em; margin: 0; color: var(--magenta); font-weight: 600; }
 
 .chart { position: relative; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
-.chart svg { display: block; width: 100%; height: auto; }
-.chart .veil { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: var(--blue); font-weight: 600; font-size: 18px; pointer-events: none; padding: 20px; }
-.chart .veil b { display: block; font-size: 52px; line-height: 1; font-weight: 800; }
+.chart svg { display: block; width: 100%; height: auto; cursor: grab; touch-action: none; user-select: none; }
+.chart svg.drag { cursor: grabbing; }
+.chart .veil { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); background: var(--card); border: 1px solid var(--rule); border-radius: 999px; padding: 4px 12px; color: var(--muted); font-weight: 600; font-size: 15px; pointer-events: none; white-space: nowrap; }
 
 .verdict { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; }
 .pts { width: 92px; height: 92px; border-radius: 50%; border: 3px solid var(--magenta); display: grid; place-items: center; text-align: center; line-height: 1; color: var(--magenta); }
@@ -187,7 +187,7 @@ pre.share { margin: 0; padding: 12px 14px; background: var(--card); color: var(-
       <div class="verdict" id="verdict"></div>
       <button class="btn alt" id="nextBtn" type="button">Next flight</button>
     </div>
-    <div class="chart" id="chart"><svg id="globe" viewBox="0 0 600 600" role="img" aria-label="Globe"></svg><div class="veil" id="veil"><div><b>?</b>The route appears after you land.</div></div></div>
+    <div class="chart" id="chart"><svg id="globe" viewBox="0 0 600 600" role="img" aria-label="Globe"></svg><div class="veil" id="veil">Drag to spin · route appears after you land</div></div>
   </section>
 
   <section class="screen" id="final">
@@ -455,20 +455,44 @@ function fitView(points, m) {
   const r = Math.min(Math.PI / 2, maxA + 0.12);
   return { rot: [-center[0], -center[1]], scale: Math.min(1600, (SIZE / 2 - 34) / Math.sin(r)) };
 }
+let animId = 0, animOverlay = null;
 function animateTo(target, overlay, done) {
+  cancelAnimationFrame(animId); animId = 0; animOverlay = overlay;
   const from = { rot: view.rot.slice(), scale: view.scale };
-  if (Daily.reduceMotion()) { view = target; draw(overlay); done && done(); return; }
-  let d0 = target.rot[0] - from.rot[0];
-  d0 = ((d0 + 540) % 360) - 180;
+  if (Daily.reduceMotion()) { animOverlay = null; view = target; draw(overlay); done && done(); return; }
+  let d0 = ((target.rot[0] - from.rot[0]) % 360 + 540) % 360 - 180;
   const t0 = performance.now(), dur = 1100;
   const step = (now) => {
     const t = Math.min(1, (now - t0) / dur); const e = t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2;
     view = { rot: [from.rot[0] + d0 * e, from.rot[1] + (target.rot[1] - from.rot[1]) * e], scale: from.scale * Math.pow(target.scale / from.scale, e) };
     draw(t > .6 ? overlay : { ...overlay, g: null, best: null });
-    if (t < 1) requestAnimationFrame(step); else { view = target; draw(overlay); done && done(); }
+    if (t < 1) animId = requestAnimationFrame(step); else { animId = 0; animOverlay = null; view = target; draw(overlay); done && done(); }
   };
-  requestAnimationFrame(step);
+  animId = requestAnimationFrame(step);
 }
+(() => {
+  const g = $('globe');
+  let drag = null;
+  g.addEventListener('pointerdown', (e) => {
+    if (e.button && e.button !== 0) return;
+    if (animId) { cancelAnimationFrame(animId); animId = 0; if (animOverlay) { lastOverlay = animOverlay; animOverlay = null; draw(lastOverlay); } }
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, rot: view.rot.slice() };
+    g.classList.add('drag');
+    if (g.setPointerCapture) g.setPointerCapture(e.pointerId);
+  });
+  g.addEventListener('pointermove', (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const w = g.getBoundingClientRect().width || SIZE;
+    const sens = (180 / Math.PI) * (SIZE / w) / view.scale;
+    const lon = ((drag.rot[0] + (e.clientX - drag.x) * sens) % 360 + 540) % 360 - 180;
+    const lat = Math.max(-85, Math.min(85, drag.rot[1] - (e.clientY - drag.y) * sens));
+    view = { ...view, rot: [lon, lat] };
+    draw(lastOverlay);
+  });
+  const end = (e) => { if (drag && e.pointerId === drag.id) { drag = null; g.classList.remove('drag'); } };
+  g.addEventListener('pointerup', end);
+  g.addEventListener('pointercancel', end);
+})();
 
 /* ---------- autocomplete ---------- */
 let sugg = [], sel = -1, chosen = null;
