@@ -6,6 +6,7 @@ Small daily games, served at [denizbuldum.org/games](https://denizbuldum.org/gam
 - [Halfway](https://denizbuldum.org/games/halfway/): name the city halfway between two others along the shortest flight route.
 - [Brim](https://denizbuldum.org/games/brim/): fill the glass with countries by land area without spilling.
 - [Quark](https://denizbuldum.org/games/quark/): name a rare example in each of seven STEM categories. Rarer answers fly higher.
+- [Tensor](https://denizbuldum.org/games/tensor/): name AI tools, models and research breakthroughs in seven timed rounds.
 
 Each game is a single self-contained `index.html` with its data inlined, so there is no build step to host it. Puzzles rotate daily at midnight US Eastern, and progress is kept in the browser's localStorage.
 
