@@ -129,3 +129,21 @@ const fixture=parseCatalog('rdi','## Coding\n- **TestCodeAgentBench** *(Feb 2026
 assert(fixture.length===1&&fixture[0][1].includes('codeEval')&&fixture[0][1].includes('agentEval'))
 assert.deepEqual(parseCatalog('rdi','## Coding\n- **<bad>** *(Feb 2026)*'),[])
 console.log('Coverage audit passed for',bank.length,'prompts,',bank[218].tiers.flat().length,'agent benchmarks')
+
+// Keep the game about AI trivia. Catalog imports must not silently repopulate
+// a retired product category when its numeric slot is reused.
+for(const q of bank)assert(!/improving prompts|generating software documentation|retrieval-augmented generation|AI tool (for|that) (generat.*logo|creat.*slide)|meeting assistant|writing advertising copy|drafting emails|^Name a function in /i.test(q.title), q.title)
+for(const ids of Object.values(catalogTags))assert(ids.every(i=>!triviaIds.has(i)))
+same([51],['NIPS','NeurIPS','Neural Information Processing Systems'])
+same([51],['ICML','International Conference on Machine Learning'])
+same([140],['ResNet','Deep Residual Learning for Image Recognition'])
+same([142],['Llama','Meta Llama'])
+same([154],['Hinton','Geoffrey Hinton'])
+same([152],['Vaswani','Ashish Vaswani'])
+for(const [i,guess] of [[141,'Colab'],[144,'Vancouver'],[145,'GLaDOS'],[154,'Barto'],[203,'Gym'],[206,'SVD'],[151,'GGUF']])assert(match(bank[i],guess),guess)
+for(const k of ['docs','slides','prompt','mail','tutoring','agentMemory','logo','editing'])assert.deepEqual(catalogTags[k],[])
+console.log('Trivia examples, conference names and catalog boundaries passed.')
+
+same([159],['DeepSeek'])
+same([144],['Mexico City','CDMX'])
+same([154],['Tim Berners-Lee','Berners Lee'])

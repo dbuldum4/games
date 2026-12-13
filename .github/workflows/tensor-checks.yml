@@ -1,12 +1,14 @@
-name: Tensor answer coverage
+name: Tensor and Quark trivia checks
 on:
   push:
     paths:
       - 'tensor/**'
+      - 'quark/**'
       - '.github/workflows/tensor-checks.yml'
   pull_request:
     paths:
       - 'tensor/**'
+      - 'quark/**'
       - '.github/workflows/tensor-checks.yml'
   workflow_dispatch:
 permissions:
@@ -20,3 +22,4 @@ jobs:
         with:
           persist-credentials: false
       - run: node tensor/check.cjs
+      - run: node quark/check.cjs
