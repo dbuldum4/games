@@ -1104,7 +1104,7 @@ add(3,"a research journal that publishes AI papers","Nature,Science,JMLR~Journal
 // Tensor's source adapters. Every adapter outputs entities with category tags.
 // One product can qualify for many prompts. Never change a curated tier on refresh.
 const catalogTags={
- chat:[0],llm:[14],code:[2],agent:[121],codingModel:[2,25],sql:[102,2],ide:[156,2],terminal:[111,2],
+ chat:[0],llm:[14],weights:[19],code:[2],agent:[121],codingModel:[2,25],sql:[102,2],ide:[156,2],terminal:[111,2],
  openai:[16],microsoft:[130],anthropic:[117],meta:[66],google:[18],gpt:[16,161],gemini:[18,172],llama:[129,66],
  mistral:[163],grok:[173],deepseek:[179,162],alibaba:[175,162],amazon:[171],
  vision:[24,90],reason:[131],functionCalling:[174],videoInput:[134],video:[3,134],animate:[104,3,134],
@@ -1173,6 +1173,8 @@ const curatedEntities=[
  ['ChatGPT',[],[],0,'OpenAI introduced ChatGPT as a research preview in November 2022.']
 ]
 const feeds={
+ llamafactory:['hiyouga/LlamaFactory',{},'src/llamafactory/extras/constants.py'],
+ vllm:['vllm-project/vllm',{},'docs/models/supported_models.md'],
  agents:['kaushikb11/awesome-llm-agents',{'Core Frameworks':'agent','Multi-Agent Orchestration':'agent','Low-Code & Visual Builders':'agentBuilder'}],
  frameworks:['awelist/awesome-ai-agents',{'Frameworks':'agent','Multi-Agent Orchestration':'agent'}],
  sdk:['Awesome-llms-labs/awesome-ai-agents',{'Agent Frameworks & SDKs':'agent','Multi-Agent Orchestration':'agent','Autonomous Coding Agents':'code','Agent Memory':'agentMemory','Agent Observability':'agentMetrics'}],
@@ -1238,7 +1240,45 @@ function modelRows(src){
  }
  return rows
 }
-function parseCatalog(feed,src){return feed==='models'?modelRows(src):Object.hasOwn(indexes,feed)?indexRows(feed,src):directoryRows(feed,src).concat(['products','dev'].includes(feed)?descriptionRows(src):[])}
+// Downloadable checkpoint IDs come from model loaders, not API price lists.
+// Derive shorthand from the published ID only. Never strip numbers from a guess.
+const modelPublishers=new Map(Object.entries({
+ 'meta-llama':'Meta',google:'Google',microsoft:'Microsoft',openai:'OpenAI','openai-community':'OpenAI',
+ Qwen:'Alibaba',moonshotai:'Moonshot AI','zai-org':'Z.ai','ibm-granite':'IBM',nvidia:'NVIDIA'
+}))
+function checkpointRow(id){
+ const [owner,slug]=id.split('/')
+ const label=slug.replace(/^Meta-Llama-/i,'Llama-').replace(/^OLMo-2-\d{4}-/i,'OLMo-2-')
+ const plain=label.replace(/(?:-(?:hf|awq|gptq-int[48]|[48]bits?|m?xfp[48]|fp8|bf16|nvfp4))+$/i,'')
+ const version=plain.replace(/-(?:v0\.\d|(?:\d{2}-)?\d{4})$/i,'')
+ const stem=version.replace(/-(?:instruct|chat|it|pt)$/i,'').replace(/([bmt])-base$/i,'$1')
+ const size=stem.replace(/(\d[bt])-(?:A[\d.]+B|\d+E|Vision)$/i,'$1')
+ const family=size.replace(/-(?:\d+x)?E?\d+(?:\.\d+)?[BMT]$/i,'')
+ const name=clean(family).length>=3?family:stem
+ const aliases=[id,owner+'/'+label,slug,label,plain,version,stem,size]
+ const publisher=modelPublishers.get(owner)
+ if(publisher)for(const form of [label,stem,size,name])aliases.push(publisher+' '+form)
+ return [name,['weights'],aliases]
+}
+function checkpointRows(feed,src){
+ const ids=new Set()
+ for(const line of src.split(/\r?\n/)){
+  if(line.length>3000)continue
+  if(feed==='llamafactory'){
+   const hit=line.match(/^\s*DownloadSource\.DEFAULT:\s*"([\w.-]+\/[\w.-]+)",?\s*$/)
+   if(hit)ids.add(hit[1])
+  }else if(/^\| `\w+`[^|]*\|/.test(line)){
+   for(const hit of line.matchAll(/`([\w.-]+\/[\w.-]+)`/g))ids.add(hit[1])
+  }
+ }
+ return [...ids].filter(id=>/^[\w.-]{1,40}\/[a-z][\w.-]{1,54}$/i.test(id)).map(checkpointRow)
+}
+function parseCatalog(feed,src){
+ if(feed==='llamafactory'||feed==='vllm')return checkpointRows(feed,src)
+ if(feed==='models')return mergeCatalog(modelRows(src))
+ if(Object.hasOwn(indexes,feed))return mergeCatalog(indexRows(feed,src))
+ return mergeCatalog(directoryRows(feed,src).concat(['products','dev'].includes(feed)?descriptionRows(src):[]))
+}
 function mergeCatalog(rows){
  const merged=new Map()
  for(const [n,ts] of rows){
@@ -1367,8 +1407,259 @@ function installCatalog(rows){
 }
 installCatalog(curatedEntities)
 installCatalog(bundledCatalog)
+// These short names also cover releases that aren't language models.
+// Keep aliases on the original answer so existing scores and the featured fact survive.
+const weightNames=[
+ [0,'Llama~Llama 1~Llama 2 Chat~Llama 3 Instruct~Llama 3.1~Llama 3.1 Instruct~Llama 3.2~Llama 3.2 Vision~Llama 3.3~Llama 3.3 Instruct~Llama 4 Scout~Llama 4 Maverick~Llama Scout~Llama Maverick'],
+ [0,'DeepSeek~DeepSeek LLM~DeepSeek V2~DeepSeek V2.5~DeepSeek V3.1~DeepSeek V3.2~DeepSeek V4~DeepSeek V4.1~DeepSeek R1 Zero~DeepSeek R1 1.5B~DeepSeek R1 7B~DeepSeek R1 8B~DeepSeek R1 14B~DeepSeek R1 32B~DeepSeek R1 70B~DeepSeek R1 671B~DeepSeek R1 Distill~R1'],
+ [0,'Qwen~Alibaba Qwen~Qwen 1~Qwen 1.5~Qwen 2.5~Qwen 3.5~Qwen 3.6~Qwen 3.8~Qwen 4;Gemma~Google Gemma~Gemma 1~Gemma 1.1~Gemma 3n~Gemma 4'],
+ [0,'Stable Diffusion~Stable Diffusion 1~Stable Diffusion 1.4~Stable Diffusion 1.5~Stable Diffusion v1.5~SD 1.5~Stable Diffusion 2~Stable Diffusion 2.0~Stable Diffusion 2.1~SD 2.1~Stable Diffusion XL~Stable Diffusion XL 1.0~SDXL 1.0~Stable Diffusion 3~SD3~Stable Diffusion 3.5~SD3.5~SD3.5 Large~Stable Diffusion 3.5 Large~SD3.5 Medium~Stable Diffusion 3.5 Medium~SD3.5 Large Turbo~Stable Diffusion 3.5 Large Turbo'],
+ [1,'Kimi~Moonshot Kimi~Moonshot AI Kimi~Kimi K2~Kimi K2.5~Kimi K2.6~Kimi K2.7~Kimi K3~Kimi K3.1;MiniMax~MiniMax M1~MiniMax M2~MiniMax M2.1~MiniMax M2.5~MiniMax M2.7~MiniMax M3~MiniMax M3.1;Grok 1~Grok~xAI Grok 1~Grok 1 314B;Grok 2~xAI Grok 2~Grok 2.0~Grok 2 Base'],
+ [2,'Kimi K2 Thinking;DeepSeek R1 Distill Qwen;DeepSeek R1 Distill Llama;DeepSeek V4 Flash;DeepSeek V4 Pro;Qwen3 TTS;Qwen3 Thinking;Qwen3 Instruct;Qwen3 VL Thinking;Qwen3 Omni Thinking;Qwen3 Next Thinking;Llama Guard 2'],
+ [2,'GLM~ChatGLM2~ChatGLM3~GLM 4~GLM 4.5~GLM 4.6~GLM 4.7~GLM 5~GLM 5.1~GLM 5.2~GLM 5.3;Phi~Phi 1~Phi 1.5~Phi 2~Phi 3 Mini~Phi 3 Small~Phi 3 Medium~Phi 3.5~Phi 3.5 Mini~Phi 4 Mini;GPT-OSS~OpenAI GPT OSS~GPT OSS Safeguard'],
+ [2,'Mistral~Mistral 7B Instruct;Mistral Small~Mistral Small 3~Mistral Small 3.1~Mistral Small 3.2~Mistral Small 4;Mistral Large~Mistral Large 2~Mistral Large 3~Mistral Large 4;Mistral Medium 3.5;Mistral NeMo;Mixtral~Mixtral 8x7B~Mixtral 8x22B;Codestral;Devstral~Devstral Small~Devstral 2;Ministral~Ministral 3;Pixtral~Pixtral Large;Magistral Small;Voxtral~Voxtral Mini~Voxtral Small'],
+ [2,'QwQ;Qwen Coder~Qwen2.5 Coder~Qwen3 Coder;Qwen VL~Qwen2 VL~Qwen2.5 VL~Qwen3 VL;Qwen3 Next;Qwen3 Omni;Qwen Image;DeepSeek Coder~DeepSeek Coder V2;DeepSeek Math;DeepSeek Prover;DeepSeek OCR;Janus~Janus Pro;CodeGemma;PaliGemma~PaliGemma 2;MedGemma;TranslateGemma;EmbeddingGemma;Llama Guard;Nemotron~Nvidia Nemotron~Nemotron 3~Nemotron 4;Granite~IBM Granite~Granite 3~Granite 4;SmolLM~SmolLM 2~SmolLM 3;StarCoder~StarCoder 2;OLMo 3~OLMo 3.1;Command R~Cohere Command R;Command R+~Cohere Command R+~Command R Plus~Cohere Command R Plus;Command A;Aya;Jamba;EXAONE;InternLM;ERNIE 4.5;Hunyuan;MiMo;Molmo;Gemma Scope;Kimi VL;Kimi Linear;OpenChat;WizardCoder;StarCoder Base;Hermes 3;Nous Hermes~Nous Hermes 2;Dolphin Mistral;Dolphin Mixtral;Orca 2;Phi 3 Vision;Llama 3.1 Nemotron;Nemotron 3 Nano;Nemotron 3 Super;Nemotron 3 Ultra;Nemotron Nano;Nemotron Super'],
+ [2,'FLUX~FLUX dev~FLUX schnell~FLUX.1 dev~FLUX.1 schnell~FLUX Kontext~FLUX.1 Kontext~FLUX.1 Kontext dev~FLUX.2~FLUX.2 dev~FLUX.2 klein;Stable Video Diffusion;Stable Audio Open;ControlNet;Stable Cascade;SDXL Turbo;SD Turbo;AnimateDiff;Wan~Wan 2.1~Wan 2.2;HunyuanVideo;CogVideoX;LTX Video~LTXV~LTX 2;Qwen Image Edit;Z Image~Z Image Turbo;Kandinsky;PixArt Alpha;PixArt Sigma;Sana;Open Sora'],
+ [2,'Whisper~OpenAI Whisper~Whisper large v1~Whisper v2~Whisper v3~Whisper Turbo;Bark~Suno Bark;Kokoro~Kokoro 82M;XTTS~XTTS v2;Chatterbox;F5 TTS;VITS;Parakeet;AudioGen;AudioLDM;EnCodec;SeamlessM4T;NLLB~NLLB 200;M2M 100;FLAN T5;mT5;GPT-1~OpenAI GPT 1;GPT-2~OpenAI GPT 2;GPT-NeoX~GPT NeoX 20B;GPT-J~GPT J 6B'],
+ [2,'SAM~SAM 2~SAM 2.1~SAM 3~Segment Anything Model~Segment Anything 2~Segment Anything Model 2~Segment Anything 3;DINO~DINOv3;Grounding DINO;DETR;RT-DETR;Mask R-CNN;Mask2Former;SegFormer;YOLO~YOLOv3~YOLOv4~YOLOv5~YOLOv6~YOLOv7~YOLOv8~YOLOv9~YOLOv10~YOLO11~YOLOv11~YOLO12~YOLOv12~YOLO26;ViT~Vision Transformer;ResNet~ResNet18~ResNet34~ResNet50~ResNet101~ResNet152;VGG~VGG11~VGG13~VGG16~VGG19;MobileNet~MobileNetV2~MobileNetV3;Inception~Inception V3;GoogLeNet;DenseNet~DenseNet121;ConvNeXt;Swin Transformer~Swin;SqueezeNet;DeepLabV3;RetinaNet;SSD;BLIP~BLIP 2;SigLIP~SigLIP 2;Florence 2;Depth Anything~Depth Anything V2;LLaVA~LLaVA 1.5~LLaVA NeXT~LLaVA OneVision'],
+ [3,'BERT~BERT Base~BERT Large~Google BERT;mBERT~Multilingual BERT;ALBERT;ELECTRA;ModernBERT;XLM-R~XLM RoBERTa;Sentence BERT~SBERT;MiniLM;MPNet;Longformer;XLNet;T5~T5 Small~T5 Base~T5 Large~T5 3B~T5 11B;BGE~BGE M3;E5~Multilingual E5;Nomic Embed Text;GloVe;Word2Vec;fastText;ESM~ESM 2~ESM 3 Open;AlphaFold 2~AlphaFold~AlphaFold 3;Boltz~Boltz 1~Boltz 2;StyleGAN~StyleGAN 2~StyleGAN 3;BigGAN;Real ESRGAN']
+]
+for(const [tier,entries] of weightNames)for(const entry of entries.split(';')){
+ const [name,...aliases]=entry.split('~')
+ catalogAdd([name,['weights'],aliases,tier])
+}
+
+// Offline snapshot of the two checkpoint feeds (owner followed by model IDs),
+// plus publisher releases from https://huggingface.co/{owner}/models.
+// hiyouga/LlamaFactory@6f0ec85c4aca, vllm-project/vllm@bb17cb24be76
+const checkpointSnapshot=`
+01-ai Yi-1.5-34B Yi-1.5-34B-Chat Yi-1.5-6B Yi-1.5-6B-Chat Yi-1.5-9B Yi-1.5-9B-Chat Yi-34B Yi-34B-Chat
+01-ai Yi-34B-Chat-4bits Yi-34B-Chat-8bits Yi-6B Yi-6B-Chat Yi-6B-Chat-4bits Yi-6B-Chat-8bits Yi-9B Yi-Coder-1.5B
+01-ai Yi-Coder-1.5B-Chat Yi-Coder-9B Yi-Coder-9B-Chat
+ai21labs Jamba-v0.1
+AI71ai Sirocco-ASR-v1
+Aleph-Alpha Kolibri-1 Kolibri-1-BF16
+allenai FlexOlmo-7x7B-1T FlexOlmo-7x7B-1T-RT Molmo-7B-D-0924 Molmo-7B-O-0924 Molmo2-4B Molmo2-8B Molmo2-O-7B Molmo3-4B
+allenai Molmo3-8B MolmoWeb-4B MolmoWeb-8B OLMo-1.7-7B-hf OLMo-1B-hf OLMo-2-0325-32B OLMo-2-0425-1B OLMo-2-1124-13B
+allenai OLMo-2-1124-7B OLMo-7B-hf OLMoE-1B-7B-0924 OLMoE-1B-7B-0924-Instruct Olmo-3-32B-Think Olmo-3-7B-Instruct Olmo-3.1-32B-Instruct Olmo-3.1-32B-Think
+allenai Olmo-Hybrid-7B
+allendou FireRedASR2-LLM-vllm
+alpindale Mistral-7B-v0.2-hf
+Amazon-FMR Ergo Ergo-bf16 Ergo-mxfp8
+arcee-ai AFM-4.5B-Base
+ATH-MaaS Ovis1.6-Llama3.2-3B Ovis2-1B Ovis2.5-9B Ovis2.6-30B-A3B OvisOCR
+BAAI Emu3-Chat-hf bge-base-en-v1.5 bge-large-en-v1.5 bge-m3 bge-reranker-v2-m3 bge-small-en-v1.5
+baidu ERNIE-4.5-0.3B-PT ERNIE-4.5-21B-A3B-PT ERNIE-4.5-21B-A3B-Thinking ERNIE-4.5-300B-A47B-PT ERNIE-4.5-VL-28B-A3B-PT ERNIE-4.5-VL-28B-A3B-Thinking ERNIE-4.5-VL-424B-A47B-PT Qianfan-OCR
+baidu Unlimited-OCR Unlimited-OCR-2
+bharatgenai Param2-17B-A2.4B-Thinking
+bigcode gpt_bigcode-santacoder starcoder starcoder2-15b starcoder2-3b starcoder2-7b
+bigscience bloom bloom-3b bloom-560m bloom-7b1 bloomz bloomz-3b bloomz-560m bloomz-7b1-mt
+black-forest-labs FLUX.1-Fill-dev FLUX.1-Kontext-dev FLUX.1-Krea-dev FLUX.1-Redux-dev FLUX.1-dev FLUX.1-schnell FLUX.2-dev FLUX.2-klein-4B
+black-forest-labs FLUX.2-klein-9B
+BUAADreamer Yi-VL-34B-hf Yi-VL-6B-hf
+ByteDance-Seed BAGEL-7B-MoT Seed-Coder-8B-Base Seed-Coder-8B-Instruct Seed-Coder-8B-Reasoning-bf16 Seed-OSS-36B-Base Seed-OSS-36B-Base-woSyn Seed-OSS-36B-Instruct
+CohereForAI aya-23-35B aya-23-8B c4ai-command-r-plus c4ai-command-r-plus-4bit c4ai-command-r-v01 c4ai-command-r-v01-4bit
+CohereLabs North-Mini-Code c4ai-command-a-03-2025 c4ai-command-r-v01 c4ai-command-r7b-12-2024 cohere-transcribe-03-2026 cohere-transcribe-2.0-nano-vllm cohere-transcribe-2.0-vllm command-a-plus-05-2026
+CohereLabs command-a-reasoning-08-2025 command-a-vision-07-2025
+databricks dbrx-base dbrx-instruct dolly-v2-12b
+deepseek-ai DeepSeek-Coder-V2-Base DeepSeek-Coder-V2-Instruct DeepSeek-Coder-V2-Lite-Base DeepSeek-Coder-V2-Lite-Instruct DeepSeek-Math-V2 DeepSeek-OCR DeepSeek-OCR-2 DeepSeek-Prover-V2-671B
+deepseek-ai DeepSeek-R1 DeepSeek-R1-0528 DeepSeek-R1-0528-Qwen3-8B DeepSeek-R1-Distill-Llama-70B DeepSeek-R1-Distill-Llama-8B DeepSeek-R1-Distill-Qwen-1.5B DeepSeek-R1-Distill-Qwen-14B DeepSeek-R1-Distill-Qwen-32B
+deepseek-ai DeepSeek-R1-Distill-Qwen-7B DeepSeek-R1-Zero DeepSeek-V2 DeepSeek-V2-Chat DeepSeek-V2-Chat-0628 DeepSeek-V2-Lite DeepSeek-V2-Lite-Chat DeepSeek-V2.5
+deepseek-ai DeepSeek-V2.5-1210 DeepSeek-V3 DeepSeek-V3-0324 DeepSeek-V3-Base DeepSeek-V3.1 DeepSeek-V3.1-Terminus DeepSeek-V3.2 DeepSeek-V3.2-Exp
+deepseek-ai DeepSeek-V3.2-Speciale DeepSeek-V4-Flash DeepSeek-V4-Flash-0731 DeepSeek-V4-Flash-Vision-Exp DeepSeek-V4-Pro DeepSeek-V4-Pro-0813 DeepSeek-V4.1-Flash DeepSeek-V4.1-Flash-1017
+deepseek-ai Janus-Pro-1B Janus-Pro-7B deepseek-coder-33b-base deepseek-coder-33b-instruct deepseek-coder-6.7b-base deepseek-coder-6.7b-instruct deepseek-coder-7b-base-v1.5 deepseek-coder-7b-instruct-v1.5
+deepseek-ai deepseek-llm-67b-base deepseek-llm-67b-chat deepseek-llm-7b-base deepseek-llm-7b-chat deepseek-math-7b-base deepseek-math-7b-instruct deepseek-moe-16b-base deepseek-moe-16b-chat
+deepseek-ai deepseek-vl2 deepseek-vl2-small deepseek-vl2-tiny
+domyn Domyn-Edge-Base Domyn-Edge-SFT
+Duxiaoman-DI XuanYuan-6B XuanYuan-6B-Chat XuanYuan-6B-Chat-4bit XuanYuan-6B-Chat-8bit XuanYuan-70B XuanYuan-70B-Chat XuanYuan-70B-Chat-4bit XuanYuan-70B-Chat-8bit
+Duxiaoman-DI XuanYuan2-70B XuanYuan2-70B-Chat XuanYuan2-70B-Chat-4bit XuanYuan2-70B-Chat-8bit
+EleutherAI gpt-j-6b gpt-neox-20b pythia-12b
+EssentialAI rnj-1-instruct
+facebook MobileLLM-R1-140M MobileLLM-R1-140M-base MobileLLM-R1-360M MobileLLM-R1-360M-base MobileLLM-R1-950M MobileLLM-R1-950M-base bart-base bart-large
+facebook cwm dinov2-base dinov2-large dinov3-vitb16-pretrain-lvd1689m hubert-base-ls960 musicgen-large musicgen-medium musicgen-small
+facebook nllb-200-distilled-600M opt-66b opt-iml-max-30b sam-vit-base sam-vit-huge sam2-hiera-large sam2.1-hiera-large wav2vec2-base-960h
+fixie-ai ultravox-v0_5-llama-3_2-1b
+FreedomIntelligence openPangu-Embedded-7B-V1.1 openPangu-Ultra-MoE-718B-V1.1
+FunAudioLLM Fun-ASR-Nano-2512-vllm
+google bert_uncased_L-12_H-768_A-12 codegemma-1.1-2b codegemma-1.1-7b-it codegemma-7b codegemma-7b-it diffusiongemma-26B-A4B-it embeddinggemma-2 embeddinggemma-300m
+google flan-t5-base flan-t5-large flan-t5-small flan-t5-xl flan-t5-xxl gemma-1.1-2b-it gemma-1.1-7b-it gemma-2-27b
+google gemma-2-27b-it gemma-2-2b gemma-2-2b-it gemma-2-9b gemma-2-9b-it gemma-2b gemma-2b-it gemma-3-12b-it
+google gemma-3-12b-pt gemma-3-1b-it gemma-3-1b-pt gemma-3-270m gemma-3-270m-it gemma-3-27b-it gemma-3-27b-pt gemma-3-4b-it
+google gemma-3-4b-pt gemma-3n-E2B gemma-3n-E2B-it gemma-3n-E4B gemma-3n-E4B-it gemma-4-12B-it gemma-4-26B-A4B-it gemma-4-31B-it
+google gemma-4-E2B-it gemma-4-E4B-it gemma-7b gemma-7b-it medgemma-2-26B-A4B-it medgemma-2-E4B-it medgemma-27b-text-it medgemma-4b-it
+google medgemma-4b-pt paligemma-3b-mix-224 paligemma-3b-mix-448 paligemma-3b-pt-224 paligemma-3b-pt-448 paligemma-3b-pt-896 paligemma2-10b-mix-224 paligemma2-10b-mix-448
+google paligemma2-10b-pt-224 paligemma2-10b-pt-448 paligemma2-10b-pt-896 paligemma2-28b-mix-224 paligemma2-28b-mix-448 paligemma2-28b-pt-224 paligemma2-28b-pt-448 paligemma2-28b-pt-896
+google paligemma2-3b-ft-docci-448 paligemma2-3b-mix-224 paligemma2-3b-mix-448 paligemma2-3b-pt-224 paligemma2-3b-pt-448 paligemma2-3b-pt-896 timesfm-3.0-pytorch translategemma-12b-it
+google translategemma-27b-it translategemma-4b-it vaultgemma-1b
+google-bert bert-base-cased bert-base-multilingual-cased bert-base-uncased bert-large-cased bert-large-uncased
+h2oai h2ovl-mississippi-2b h2ovl-mississippi-800m
+hf-audio omniasr-llm-300m-v2
+hfl chinese-alpaca-2-1.3b chinese-alpaca-2-13b chinese-alpaca-2-7b chinese-llama-2-1.3b chinese-llama-2-13b chinese-llama-2-7b
+HuggingFaceH4 zephyr-7b-alpha zephyr-7b-beta zephyr-orpo-141b-A35b-v0.1
+HuggingFaceM4 Idefics3-8B-Llama3
+HuggingFaceTB SmolLM-1.7B SmolLM-1.7B-Instruct SmolLM-135M SmolLM-135M-Instruct SmolLM-360M SmolLM-360M-Instruct SmolLM2-1.7B SmolLM2-1.7B-Instruct
+HuggingFaceTB SmolLM2-135M SmolLM2-135M-Instruct SmolLM2-360M SmolLM2-360M-Instruct SmolLM3-3B
+huggyllama llama-13b llama-30b llama-65b llama-7b
+ibm PowerLM-3b PowerMoE-3b
+ibm-granite granite-3.0-1b-a400m-base granite-3.0-1b-a400m-instruct granite-3.0-2b-base granite-3.0-2b-instruct granite-3.0-3b-a800m-base granite-3.0-3b-a800m-instruct granite-3.0-8b-base granite-3.0-8b-instruct
+ibm-granite granite-3.1-1b-a400m-base granite-3.1-1b-a400m-instruct granite-3.1-2b-base granite-3.1-2b-instruct granite-3.1-3b-a800m-base granite-3.1-3b-a800m-instruct granite-3.1-8b-base granite-3.1-8b-instruct
+ibm-granite granite-3.2-2b-instruct granite-3.2-8b-instruct granite-3.3-2b-base granite-3.3-2b-instruct granite-3.3-8b-base granite-3.3-8b-instruct granite-4.0-1b-speech granite-4.0-tiny-preview
+ibm-granite granite-4.1-3b-vision granite-docling-v2-2b granite-docling-v2-500m granite-speech-3.3-2b granite-speech-3.3-8b granite-speech-4.1-2b-plus granite-swash-2b granite-swash-3b-a600m
+ibm-granite granite-vision-3.2-2b granite-vision-3.3-2b
+ibm-research moe-7b-1b-active-shared-experts
+IEITYuan Yuan2-102B-hf Yuan2-2B-hf Yuan2-51B-hf
+IFM K2-Horizon-375B K2-Horizon-7B
+inceptionai Jais-2-70B-Chat Jais-2-8B-Chat
+inclusionAI Ling-2.5-1T Ling-3.0-flash Ling-3.0-flash-VL Ling-3.2-flash Ling-lite-1.5 Ling-mini-2.0 Ling-plus Ming-3.0-asr-tiny
+inclusionAI Ring-2.5-1T
+IndexTeam Index-1.9B Index-1.9B-32K Index-1.9B-Character Index-1.9B-Chat Index-1.9B-Pure
+infly OpenCoder-1.5B-Base OpenCoder-1.5B-Instruct OpenCoder-8B-Base OpenCoder-8B-Instruct
+internlm Intern-S1 Intern-S1-Pro Intern-S1-mini Intern-S2-Mobius Intern-S2-Preview internlm2-20b internlm2-7b internlm2-chat-20b
+internlm internlm2-chat-7b internlm2_5-1_8b internlm2_5-1_8b-chat internlm2_5-20b internlm2_5-20b-chat internlm2_5-7b internlm2_5-7b-chat internlm2_5-7b-chat-1m
+internlm internlm3-8b-instruct
+IQuestLab IQuest-Coder-V1-40B-Instruct IQuest-Coder-V1-40B-Loop-Instruct IQuest-Coder-V1-7B-Instruct
+JetBrains Mellum2-12B-A2.5B-Base
+jhu-clsp ettin-decoder-17m ettin-decoder-1b
+kakaocorp kanana-1.5-v-3b-instruct
+Kwai-Keye Keye-VL-8B-Preview
+LanguageBind Video-LLaVA-7B-hf
+LGAI-EXAONE EXAONE-3.0-7.8B-Instruct EXAONE-3.5-2.4B-Instruct EXAONE-4.0-32B EXAONE-4.5-33B EXAONE-Deep-7.8B K-EXAONE-2.0-750B-A37B K-EXAONE-236B-A23B
+lightonai LightOnOCR-1B
+LiquidAI LFM2-1.2B LFM2-350M LFM2-700M LFM2-8B-A1B-preview LFM2-VL-3B LFM2-VL-450M LFM2-VL-8B-A1B LFM2.5-1.2B-Base
+LiquidAI LFM2.5-1.2B-Instruct LFM2.5-VL-1.6B LFM3-1.7B LFM3-1.7B-Base LFM3-Audio-2B LFM3-Omni-2B LFM3-VL-2B
+llava-hf LLaVA-NeXT-Video-34B-DPO-hf LLaVA-NeXT-Video-34B-hf LLaVA-NeXT-Video-7B-32K-hf LLaVA-NeXT-Video-7B-DPO-hf LLaVA-NeXT-Video-7B-hf llama3-llava-next-8b-hf llava-1.5-13b-hf llava-1.5-7b-hf
+llava-hf llava-next-110b-hf llava-next-72b-hf llava-onevision-qwen2-0.5b-ov-hf llava-onevision-qwen2-7b-ov-hf llava-v1.6-34b-hf llava-v1.6-mistral-7b-hf llava-v1.6-vicuna-13b-hf llava-v1.6-vicuna-7b-hf
+lmms-lab-encoder LLaVA-OneVision-2-8B-Instruct
+lmsys vicuna-13b-v1.5 vicuna-7b-v1.5
+louzongzhi Aeva Aeva-Air Aeva-Flash Aeva-Max Aeva-Pro
+MediaTek-Research Breeze-7B-Base-v1_0 Breeze-7B-Instruct-v1_0
+meituan-longcat LongCat-Flash-Chat LongCat-Flash-Chat-FP8
+meta-llama Llama-2-13b-chat-hf Llama-2-13b-hf Llama-2-70b-chat-hf Llama-2-70b-hf Llama-2-7b-chat-hf Llama-2-7b-hf Llama-3.2-11B-Vision Llama-3.2-11B-Vision-Instruct
+meta-llama Llama-3.2-1B Llama-3.2-1B-Instruct Llama-3.2-3B Llama-3.2-3B-Instruct Llama-3.2-90B-Vision Llama-3.2-90B-Vision-Instruct Llama-3.3-70B-Instruct Llama-4-Maverick-17B-128E
+meta-llama Llama-4-Maverick-17B-128E-Instruct Llama-4-Maverick-17B-128E-Instruct-FP8 Llama-4-Scout-17B-16E Llama-4-Scout-17B-16E-Instruct Llama-Guard-3-8B Llama-Guard-4-12B Llama-Prompt-Guard-2-86M Meta-Llama-3-70B
+meta-llama Meta-Llama-3-70B-Instruct Meta-Llama-3-8B Meta-Llama-3-8B-Instruct Meta-Llama-3.1-405B Meta-Llama-3.1-405B-Instruct Meta-Llama-3.1-70B Meta-Llama-3.1-70B-Instruct Meta-Llama-3.1-8B
+meta-llama Meta-Llama-3.1-8B-Instruct
+meta-models Muse-Glimmer-30B Muse-Spark-Open-816B-A42B-NVFP4
+mgoin Nemotron-4-340B-Base-hf-FP8
+microsoft Phi-3-medium-128k-instruct Phi-3-medium-4k-instruct Phi-3-mini-128k-instruct Phi-3-mini-4k-instruct Phi-3-small-128k-instruct Phi-3-small-8k-instruct Phi-3-vision-128k-instruct Phi-3.5-MoE-instruct
+microsoft Phi-3.5-mini-instruct Phi-3.5-vision-instruct Phi-4 Phi-4-mini-instruct Phi-4-mini-reasoning Phi-4-multimodal-instruct Phi-4-reasoning Phi-4-reasoning-plus
+microsoft Phi-4-reasoning-vision-15B VibeVoice-ASR-HF phi-1_5 phi-2 phi-4
+MiniMaxAI MiniMax-H3 MiniMax-H3-Image MiniMax-M1-40k-hf MiniMax-M1-80k-hf MiniMax-M2 MiniMax-M2.1 MiniMax-M2.5 MiniMax-M2.7
+MiniMaxAI MiniMax-M3 MiniMax-M3-MXFP8 MiniMax-M3.1-Flash MiniMax-Music3 MiniMax-Text-01-hf MiniMax-VL-01
+mispeech midashenglm-7b
+mistral-community Mixtral-8x22B-v0.1 pixtral-12b
+mistralai Codestral-22B-v0.1 Devstral-2-123B-Instruct-2512 Devstral-Small-2-24B-Instruct-2512 Devstral-Small-2505 Devstral-Small-2507 Leanstral-1.5-119B-A6B Leanstral-2603 Magistral-Small-2506
+mistralai Mamba-Codestral-7B-v0.1 Ministral-3-14B-Base-2512 Ministral-3-14B-Instruct-2512 Ministral-3-3B-Base-2512 Ministral-3-3B-Instruct-2512 Ministral-3-8B-Base-2512 Ministral-3-8B-Instruct-2512 Ministral-8B-Instruct-2410
+mistralai Mistral-7B-Instruct-v0.1 Mistral-7B-Instruct-v0.2 Mistral-7B-Instruct-v0.3 Mistral-7B-v0.1 Mistral-7B-v0.3 Mistral-Large-3-675B-Base-2512 Mistral-Large-3-675B-Instruct-2512 Mistral-Large-4-1T-A52B
+mistralai Mistral-Large-Instruct-2407 Mistral-Large-Instruct-2411 Mistral-Medium-3.5-128B Mistral-Nemo-Base-2407 Mistral-Nemo-Instruct-2407 Mistral-Small-24B-Base-2501 Mistral-Small-24B-Instruct-2501 Mistral-Small-3.1-24B-Base-2503
+mistralai Mistral-Small-3.1-24B-Instruct-2503 Mistral-Small-3.2-24B-Instruct-2506 Mistral-Small-4-119B-2603 Mixtral-8x22B-Instruct-v0.1 Mixtral-8x22B-v0.1 Mixtral-8x7B-Instruct-v0.1 Mixtral-8x7B-v0.1 Pixtral-12B-2409
+mistralai Pixtral-Large-Instruct-2411 Voxtral-Mini-3B-2507 Voxtral-Mini-4B-Realtime-2602 Voxtral-Small-24B-2507
+moondream moondream3-preview
+moonshotai Kimi-Audio-7B-Instruct Kimi-Dev-72B Kimi-K2-Base Kimi-K2-Instruct Kimi-K2-Instruct-0905 Kimi-K2-Thinking Kimi-K2.5 Kimi-K2.6
+moonshotai Kimi-K2.7-Code Kimi-K3 Kimi-K3.1 Kimi-K3.1-Pro Kimi-Linear-48B-A3B-Base Kimi-Linear-48B-A3B-Instruct Kimi-VL-A3B-Instruct Kimi-VL-A3B-Thinking
+moonshotai Kimi-VL-A3B-Thinking-2506 Moonlight-16B-A3B Moonlight-16B-A3B-Instruct
+Nanbeige Nanbeige4.2-3B
+naver-hyperclovax HyperCLOVAX-SEED-Think-14B HyperCLOVAX-SEED-Think-32B
+nomic-ai gpt4all-j nomic-embed-text-v1 nomic-embed-text-v1.5 nomic-embed-vision-v1.5
+nvidia Alpamayo2-Edge Alpamayo2-Super Cosmos3-Edge Cosmos3-Nano Cosmos3-Super Eagle2.5-8B Llama-3.1-Nemotron-Nano-VL-8B-V1 Llama-3_3-Nemotron-Super-49B-v1
+nvidia Minitron-8B-Base NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4 NVIDIA-Nemotron-3.5-Transcribe-30B-A4B NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-FP8 NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-NVFP4 NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16 NVLM-D-72B
+nvidia Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16 Nemotron-3.5-Parse Nemotron-H-47B-Base-8K Nemotron-H-56B-Base-8K Nemotron-H-8B-Base-8K Nemotron-Labs-Diffusion-3B Nemotron-Labs-Diffusion-8B audio-flamingo-3-hf
+nvidia canary-1b-v2 music-flamingo-hf
+Open-Bee Bee-8B-RL Bee-8B-SFT
+openai clip-vit-base-patch32 clip-vit-large-patch14 gpt-oss-120b gpt-oss-20b gpt-oss-safeguard-120b gpt-oss-safeguard-20b shap-e whisper-base
+openai whisper-large whisper-large-v2 whisper-large-v3 whisper-large-v3-turbo whisper-medium whisper-small whisper-tiny
+openai-community gpt2 gpt2-large gpt2-medium gpt2-xl
+OpenAssistant oasst-sft-4-pythia-12b-epoch-3.5
+openbmb MiniCPM-2B-dpo-bf16 MiniCPM-2B-sft-bf16 MiniCPM-Llama3-V-2_5 MiniCPM-S-1B-sft MiniCPM-V-2 MiniCPM-V-2_6 MiniCPM-V-4 MiniCPM-V-4_5
+openbmb MiniCPM-V-4_6 MiniCPM-V-4_7 MiniCPM-o-2_6 MiniCPM-o-4_5 MiniCPM3-4B MiniCPM4-0.5B MiniCPM4-8B MiniCPM4.1-8B
+openbmb MiniCPM5-15B-A2.5B MiniCPM5-1B
+openchat openchat-3.5-0106 openchat-3.6-8b-20240522
+OpenGVLab InternVL2-4B InternVL2_5-2B-MPO-hf InternVL2_5-4B InternVL2_5-8B-MPO-hf InternVL3-14B-hf InternVL3-1B-hf InternVL3-2B-hf InternVL3-38B-hf
+OpenGVLab InternVL3-78B-hf InternVL3-8B-hf InternVL3-9B InternVL3_5-14B InternVL3_5-14B-HF InternVL3_5-1B-HF InternVL3_5-2B-HF InternVL3_5-30B-A3B-HF
+OpenGVLab InternVL3_5-38B-HF InternVL3_5-4B-HF InternVL3_5-8B-HF InternVideo2_5_Chat_8B
+OpenMOSS-Team MOSS-Audio-4B-Instruct MOSS-Audio-4B-Thinking MOSS-Audio-8B-Instruct MOSS-Audio-8B-Thinking MOSS-Transcribe-Diarize MOSS-VL-Instruct-0708
+openvla openvla-7b
+OrionStarAI Orion-14B-Base Orion-14B-Chat
+PaddlePaddle PaddleOCR-VL
+PerceptronAI Isaac-0.1
+pfnet plamo-3-nict-2b-base plamo-3-nict-8b-base
+Qwen QVQ-72B-Preview QwQ-32B QwQ-32B-Preview Qwen-AgentWorld-35B-A3B Qwen-Image Qwen-Image-2.1 Qwen-Image-2.1-Turbo Qwen-Image-2512
+Qwen Qwen-Image-Edit Qwen1.5-MoE-A2.7B Qwen1.5-MoE-A2.7B-Chat Qwen2-0.5B Qwen2-0.5B-Instruct Qwen2-0.5B-Instruct-AWQ Qwen2-0.5B-Instruct-GPTQ-Int4 Qwen2-0.5B-Instruct-GPTQ-Int8
+Qwen Qwen2-1.5B Qwen2-1.5B-Instruct Qwen2-1.5B-Instruct-AWQ Qwen2-1.5B-Instruct-GPTQ-Int4 Qwen2-1.5B-Instruct-GPTQ-Int8 Qwen2-57B-A14B Qwen2-57B-A14B-Instruct Qwen2-57B-A14B-Instruct-GPTQ-Int4
+Qwen Qwen2-72B Qwen2-72B-Instruct Qwen2-72B-Instruct-AWQ Qwen2-72B-Instruct-GPTQ-Int4 Qwen2-72B-Instruct-GPTQ-Int8 Qwen2-7B Qwen2-7B-Instruct Qwen2-7B-Instruct-AWQ
+Qwen Qwen2-7B-Instruct-GPTQ-Int4 Qwen2-7B-Instruct-GPTQ-Int8 Qwen2-Audio-7B Qwen2-Audio-7B-Instruct Qwen2-Math-1.5B Qwen2-Math-1.5B-Instruct Qwen2-Math-72B Qwen2-Math-72B-Instruct
+Qwen Qwen2-Math-7B Qwen2-Math-7B-Instruct Qwen2-VL-2B Qwen2-VL-2B-Instruct Qwen2-VL-2B-Instruct-AWQ Qwen2-VL-2B-Instruct-GPTQ-Int4 Qwen2-VL-2B-Instruct-GPTQ-Int8 Qwen2-VL-72B
+Qwen Qwen2-VL-72B-Instruct Qwen2-VL-72B-Instruct-AWQ Qwen2-VL-72B-Instruct-GPTQ-Int4 Qwen2-VL-72B-Instruct-GPTQ-Int8 Qwen2-VL-7B Qwen2-VL-7B-Instruct Qwen2-VL-7B-Instruct-AWQ Qwen2-VL-7B-Instruct-GPTQ-Int4
+Qwen Qwen2-VL-7B-Instruct-GPTQ-Int8 Qwen2.5-0.5B Qwen2.5-0.5B-Instruct Qwen2.5-0.5B-Instruct-AWQ Qwen2.5-0.5B-Instruct-GPTQ-Int4 Qwen2.5-0.5B-Instruct-GPTQ-Int8 Qwen2.5-1.5B Qwen2.5-1.5B-Instruct
+Qwen Qwen2.5-1.5B-Instruct-AWQ Qwen2.5-1.5B-Instruct-GPTQ-Int4 Qwen2.5-1.5B-Instruct-GPTQ-Int8 Qwen2.5-14B Qwen2.5-14B-Instruct Qwen2.5-14B-Instruct-1M Qwen2.5-14B-Instruct-AWQ Qwen2.5-14B-Instruct-GPTQ-Int4
+Qwen Qwen2.5-14B-Instruct-GPTQ-Int8 Qwen2.5-32B Qwen2.5-32B-Instruct Qwen2.5-32B-Instruct-AWQ Qwen2.5-32B-Instruct-GPTQ-Int4 Qwen2.5-32B-Instruct-GPTQ-Int8 Qwen2.5-3B Qwen2.5-3B-Instruct
+Qwen Qwen2.5-3B-Instruct-AWQ Qwen2.5-3B-Instruct-GPTQ-Int4 Qwen2.5-3B-Instruct-GPTQ-Int8 Qwen2.5-72B Qwen2.5-72B-Instruct Qwen2.5-72B-Instruct-AWQ Qwen2.5-72B-Instruct-GPTQ-Int4 Qwen2.5-72B-Instruct-GPTQ-Int8
+Qwen Qwen2.5-7B Qwen2.5-7B-Instruct Qwen2.5-7B-Instruct-1M Qwen2.5-7B-Instruct-AWQ Qwen2.5-7B-Instruct-GPTQ-Int4 Qwen2.5-7B-Instruct-GPTQ-Int8 Qwen2.5-Coder-0.5B Qwen2.5-Coder-0.5B-Instruct
+Qwen Qwen2.5-Coder-1.5B Qwen2.5-Coder-1.5B-Instruct Qwen2.5-Coder-14B Qwen2.5-Coder-14B-Instruct Qwen2.5-Coder-32B Qwen2.5-Coder-32B-Instruct Qwen2.5-Coder-3B Qwen2.5-Coder-3B-Instruct
+Qwen Qwen2.5-Coder-7B Qwen2.5-Coder-7B-Instruct Qwen2.5-Math-1.5B Qwen2.5-Math-1.5B-Instruct Qwen2.5-Math-72B Qwen2.5-Math-72B-Instruct Qwen2.5-Math-7B Qwen2.5-Math-7B-Instruct
+Qwen Qwen2.5-Omni-3B Qwen2.5-Omni-7B Qwen2.5-Omni-7B-AWQ Qwen2.5-Omni-7B-GPTQ-Int4 Qwen2.5-VL-32B-Instruct Qwen2.5-VL-3B-Instruct Qwen2.5-VL-3B-Instruct-AWQ Qwen2.5-VL-72B-Instruct
+Qwen Qwen2.5-VL-72B-Instruct-AWQ Qwen2.5-VL-7B-Instruct Qwen2.5-VL-7B-Instruct-AWQ Qwen3-0.6B Qwen3-0.6B-Base Qwen3-0.6B-GPTQ-Int8 Qwen3-1.7B Qwen3-1.7B-Base
+Qwen Qwen3-1.7B-GPTQ-Int8 Qwen3-14B Qwen3-14B-AWQ Qwen3-14B-Base Qwen3-235B-A22B Qwen3-235B-A22B-GPTQ-Int4 Qwen3-235B-A22B-Instruct-2507 Qwen3-235B-A22B-Thinking-2507
+Qwen Qwen3-30B-A3B Qwen3-30B-A3B-Base Qwen3-30B-A3B-GPTQ-Int4 Qwen3-30B-A3B-Instruct-2507 Qwen3-30B-A3B-Thinking-2507 Qwen3-32B Qwen3-32B-AWQ Qwen3-4B
+Qwen Qwen3-4B-AWQ Qwen3-4B-Base Qwen3-4B-Instruct-2507 Qwen3-4B-Thinking-2507 Qwen3-8B Qwen3-8B-AWQ Qwen3-8B-Base Qwen3-ASR-0.6B
+Qwen Qwen3-ASR-1.7B Qwen3-Coder-30B-A3B-Instruct Qwen3-Coder-480B-A35B-Instruct Qwen3-Coder-Next Qwen3-Embedding-0.6B Qwen3-Embedding-4B Qwen3-Embedding-8B Qwen3-Next-80B-A3B-Instruct
+Qwen Qwen3-Next-80B-A3B-Thinking Qwen3-Omni-30B-A3B-Captioner Qwen3-Omni-30B-A3B-Instruct Qwen3-Omni-30B-A3B-Thinking Qwen3-Reranker-8B Qwen3-TTS-12Hz-1.7B-Base Qwen3-VL-235B-A22B-Instruct Qwen3-VL-235B-A22B-Thinking
+Qwen Qwen3-VL-2B-Instruct Qwen3-VL-2B-Thinking Qwen3-VL-30B-A3B-Instruct Qwen3-VL-30B-A3B-Thinking Qwen3-VL-32B-Instruct Qwen3-VL-32B-Thinking Qwen3-VL-4B-Instruct Qwen3-VL-4B-Thinking
+Qwen Qwen3-VL-8B-Instruct Qwen3-VL-8B-Thinking Qwen3.5-0.8B Qwen3.5-0.8B-Base Qwen3.5-122B-A10B Qwen3.5-27B Qwen3.5-2B Qwen3.5-2B-Base
+Qwen Qwen3.5-35B-A3B Qwen3.5-35B-A3B-Base Qwen3.5-35B-A3B-Instruct Qwen3.5-397B-A17B Qwen3.5-4B Qwen3.5-4B-Base Qwen3.5-9B Qwen3.5-9B-Base
+Qwen Qwen3.5-9B-Instruct Qwen3.6-27B Qwen3.6-35B-A3B Qwen3.8-2.4T-A95B Qwen3.8-2.4T-A95B-FP8 Qwen3.8-27B Qwen3.8-27B-FP8 Qwen3.8-Flash-Next
+Qwen Qwen4-35B-A3B Qwen4-35B-A3B-FP8
+RecursiveSI flint flint-nvfp4-gguf
+rednote-hilab dots.ocr
+reflection Beam-1.0-501B-A23B-NVFP4
+rhymes-ai Aria
+ricursiveAI Ripple-65B-Preview Ripple-65B-Preview-NVFP4
+Salesforce blip2-opt-2.7b blip2-opt-6.7b
+sapientinc HRM-Text-1B
+sarvamai sarvam-105b sarvam-30b
+sentence-transformers all-MiniLM-L6-v2 all-mpnet-base-v2 paraphrase-MiniLM-L6-v2
+shenzhi-wang Llama3-70B-Chinese-Chat Llama3-8B-Chinese-Chat Llama3.1-70B-Chinese-Chat Llama3.1-8B-Chinese-Chat
+skt A.X-K1
+Skywork Skywork-R1V-38B
+ssec-uw OLMo-7B-Instruct-hf
+stabilityai sdxl-turbo stable-audio-open-1.0 stable-diffusion-2-1 stable-diffusion-3-medium stable-diffusion-3.5-large stable-diffusion-3.5-large-turbo stable-diffusion-3.5-medium stable-diffusion-xl-base-1.0
+stabilityai stable-diffusion-xl-refiner-1.0 stable-video-diffusion-img2vid-xt stablelm-3b-4e1t stablelm-base-alpha-7b-v2 stablelm-tuned-alpha-7b
+stepfun-ai Step-3.5-Flash Step-3.7-Flash Step-5-Preview Step-Audio-EditX Step3-VL-10B step3
+swiss-ai Apertus-70B-Instruct-2509 Apertus-8B-2509
+Tele-AI TeleChat2-115B TeleChat2-3B TeleChat2-7B TeleChat2.5-35B
+tencent HY-MT1.5-1.8B HY-MT1.5-7B Hunyuan-0.5B-Instruct Hunyuan-1.8B-Instruct Hunyuan-4B-Instruct Hunyuan-7B-Instruct Hunyuan-A13B-Instruct Hunyuan-A13B-Instruct-FP8
+tencent Hunyuan-A13B-Pretrain Hunyuan-MT-7B HunyuanOCR Hy-MT2-1.8B Hy-MT2-7B Hy3 Hy3-FP8 Hy3-preview
+tencent Hy3-preview-Base Hy4 Hy4-FP8 Hy4-flash Hy4-flash-FP8 Hy4-preview Hy4-preview-FP8 Youtu-LLM-2B
+tencent Youtu-LLM-2B-Base Youtu-VL-4B-Instruct
+thinkingmachines Inkling-2-Mini Inkling-2-Small Inkling-2-Small-MXFP8
+thu-coai ShieldLM-6B-chatglm3
+tiiuae Falcon-H1-0.5B-Base Falcon-H1-0.5B-Instruct Falcon-H1-1.5B-Base Falcon-H1-1.5B-Deep-Instruct Falcon-H1-1.5B-Instruct Falcon-H1-34B-Base Falcon-H1-34B-Instruct Falcon-H1-3B-Base
+tiiuae Falcon-H1-3B-Instruct Falcon-H1-7B-Base Falcon-H1-7B-Instruct falcon-11B falcon-180b falcon-180b-chat falcon-40b falcon-40b-instruct
+tiiuae falcon-7b falcon-7b-instruct falcon-rw-7b
+tiuae Falcon-H1-1.5B-Deep-Base
+upstage SOLAR-10.7B-Instruct-v1.0 SOLAR-10.7B-v1.0 solar-pro-preview-instruct
+WeiboAI VibeThinker-1.5B
+WizardLM WizardCoder-15B-V1.0
+xai-org grok-1 grok-2
+XiaomiMiMo MiMo-7B-Base MiMo-7B-RL MiMo-7B-RL-ZERO MiMo-7B-SFT MiMo-V2-Flash MiMo-V2-Flash-Base MiMo-V2.5-Omni MiMo-V2.5-Pro
+XiaomiMiMo MiMo-VL-7B-RL MiMo-VL-7B-RL-2508 MiMo-VL-7B-SFT MiMo-VL-7B-SFT-2508
+XingChen-AGI Xing4.0-29B-A4B
+xlangai OpenCUA-7B
+yandex AliceAI-Foundation-80B-A3B-Base
+YannQi R-4B
+zai-org AutoGLM-Phone-9B GLM-4-32B-0414 GLM-4-32B-Base-0414 GLM-4-9B-0414 GLM-4.1V-9B-Base GLM-4.1V-9B-Thinking GLM-4.5 GLM-4.5-Air
+zai-org GLM-4.5-Air-Base GLM-4.5-Base GLM-4.5V GLM-4.6 GLM-4.6V GLM-4.6V-Flash GLM-4.7 GLM-4.7-Flash
+zai-org GLM-5 GLM-5.1 GLM-5.2 GLM-5.3 GLM-5.3-Flash GLM-ASR-Nano-2512 GLM-Image GLM-OCR
+zai-org GLM-TTS GLM-Z1-32B-0414 GLM-Z1-9B-0414 chatglm2-6b chatglm3-6b chatglm3-6b-base cogagent-9b-20241220 glm-4-9b
+zai-org glm-4-9b-chat glm-4-9b-chat-1m glm-4-9b-chat-hf glm-4v-9b
+Zyphra ZAYA1-74B-preview ZAYA1-8B ZAYA1.5-8B-Diffusion Zamba2-1.2B-instruct Zamba2-2.7B-instruct Zamba2-7B-instruct
+`
+for(const line of checkpointSnapshot.trim().split('\n')){
+ const [owner,...slugs]=line.split(' ')
+ for(const slug of slugs)catalogAdd(checkpointRow(owner+'/'+slug))
+}
 function extendAliases(q){
- if(triviaIds.has(q.id))return
+ if(q.id===19||triviaIds.has(q.id))return
  const candidates=new Map()
  function offer(k,v){
   if(k.length<2||q.dict.has(k))return
@@ -1406,7 +1697,7 @@ async function updateSource(feed){
  }
  const res=await fetch('https://raw.githubusercontent.com/'+repo+'/HEAD/'+path,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(18000)})
  if(!res.ok)throw Error('Catalog unavailable')
- const rows=mergeCatalog(parseCatalog(feed,await res.text()))
+ const rows=parseCatalog(feed,await res.text())
  if(!rows.length||rows.length>9000)return
  installCatalog(rows)
  try{localStorage.setItem(key,JSON.stringify({at:Date.now(),rows}))}catch{}
