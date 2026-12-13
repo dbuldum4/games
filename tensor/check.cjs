@@ -79,6 +79,31 @@ assert(answerFact(bank[2],{name:'IBM Bob'}).includes('Bob Shell'))
 assert(!answerFact(bank[2],{name:'IBM Bob'}).includes('Aider'))
 assert.equal(answerFact(bank[2],{name:'No such product'}),'')
 console.log('Mode boundaries, question quality, aliases, model versions and answer-specific facts passed.')
+// Daily model round. Test the offline bank before any background refresh.
+const weights=bank[19]
+assert.match(weights.title,/weights you can download/)
+const weightCount=weights.tiers.flat().length
+assert(weightCount>=600)
+same([19],['Llama','Meta Llama 3.1','Llama 3.1 8B','meta-llama/Meta-Llama-3.1-8B-Instruct','Llama 4 Scout'])
+same([19],['Qwen','Qwen2.5','Qwen/Qwen2.5-7B-Instruct','Qwen3.5-35B-A3B'])
+same([19],['Kimi','Kimi K2','moonshotai/Kimi-K2-Instruct'])
+same([19],['DeepSeek','DeepSeek V3.2','deepseek-ai/DeepSeek-R1'])
+same([19],['Gemma','Google Gemma 3','google/gemma-3-4b-it'])
+same([19],['GPT-OSS','OpenAI gpt-oss-120b'])
+same([19],['Stable Diffusion','SDXL','Stable Diffusion XL','Stable Diffusion 3.5'])
+same([19],['Whisper large v3','openai/whisper-large-v3'])
+same([19],['OLMo 2','allenai/OLMo-2-1124-7B'])
+assert.equal(match(weights,'OLMo 2')[1],5)
+for(const guess of ['GLM 4.5','MiniMax M2.5','Mistral Small','Mixtral 8x7B','Qwen3 Coder','Phi 3.5 Mini','Grok 1','BGE-M3','ResNet50','YOLOv8','SAM 2','FLUX.1 schnell','Kokoro 82M','BERT base uncased'])assert(match(weights,guess),guess)
+for(const guess of ['GPT-4o','ChatGPT','Claude','Gemini','Midjourney','FLUX.1 pro','Llama 99','Llama 3.1 999B','Gemma 39','Qwen 99.8','DeepSeek V99','GPT OSS 900B','net'])assert(!match(weights,guess),guess)
+for(const line of checkpointSnapshot.trim().split('\n')){
+ const [owner,...slugs]=line.split(' ')
+ for(const slug of slugs)same([19],[slug,owner+'/'+slug])
+}
+assert.deepEqual(parseCatalog('llamafactory','DownloadSource.DEFAULT: "bad/<html>",'),[])
+assert.deepEqual(parseCatalog('vllm','See `owner/Unlisted` in prose.'),[])
+console.log('Downloadable models:',weightCount,'listed,',weights.dict.size,'normalized names')
+
 // A new release should reach every applicable prompt, even without a new build.
 const storage=new Map()
 global.localStorage={getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)}
@@ -87,6 +112,8 @@ const mockCalls=[]
 global.fetch=async url=>{
  mockCalls.push(url)
  assert(url.startsWith('https://raw.githubusercontent.com/'))
+ if(url.includes('LlamaFactory'))return {ok:true,text:async()=>' DownloadSource.DEFAULT: "lab/TestModel-1.2-7B-Instruct",'}
+ if(url.includes('vllm'))return {ok:true,text:async()=>'| `SampleForCausalLM` | Sample | `lab/Sample-9B`, `lab/TestModel-1.2-7B`, `meta-llama/Llama-3.1-8B` |'}
  if(url.includes('litellm'))return {ok:true,text:async()=>JSON.stringify({'gpt-42-labtest':{mode:'chat',supports_video_input:true,supports_vision:true},'azure_ai/MAI-Code-99.8':{mode:'chat'}})}
  if(url.includes('awesome-llm-agents'))return {ok:true,text:async()=>'## Core Frameworks\n| [NewTestName](https://example.org) | a framework for agents |\n| [<bad>](https://example.org) | agent framework |'}
  throw Error('unavailable')
@@ -94,6 +121,12 @@ global.fetch=async url=>{
 async function checkRefresh(){
  const prev=match(bank[2],'Bob')
  await updateCatalog()
+ same([19],['TestModel 1.2','lab/TestModel-1.2-7B-Instruct','TestModel-1.2-7B'])
+ same([19],['Sample','Sample 9B'])
+ assert.equal(weights.tiers.flat().length,weightCount+2)
+ assert.equal(match(weights,'Meta Llama 3.1')[1],0)
+ assert(!match(weights,'gpt-42-labtest'))
+ assert(!match(bank[14],'TestModel 1.2'))
  same([14,16,24,134,161],['gpt-42-labtest'])
  same([2,25,130],['MAI-Code-99.8'])
  same([121],['NewTestName'])
@@ -102,7 +135,8 @@ async function checkRefresh(){
  assert.deepEqual(match(bank[2],'Bob'),prev)
  const size=bank[121].tiers.flat().length
  await updateCatalog()
- assert.equal(mockCalls.filter(x=>x.includes('litellm')).length,1)
+ for(const source of ['litellm','LlamaFactory','vllm'])assert.equal(mockCalls.filter(x=>x.includes(source)).length,1)
+ assert.equal(weights.tiers.flat().length,weightCount+2)
  assert.equal(bank[121].tiers.flat().length,size)
  console.log('Refresh, partial outages and cache passed.')
 }
