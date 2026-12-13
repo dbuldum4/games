@@ -54,3 +54,29 @@ for(let s=-1;s<4;s++){
 for(const [id,name] of [[3,'W'],[3,'gly'],[24,'π'],[7,'Bend'],[121,'Einstein'],[122,'Armstrong'],[124,'CO₂'],[125,'JWST'],[130,'Hinton'],[131,'ICML'],[132,'Llama'],[133,'.uk'],[134,'Arch'],[139,'747'],[150,'Quicksort']])assert(match(bank[id],name),name)
 console.log(count,'answers, 1,600 daily and 1,500 Unlimited flights passed.')
 
+
+// Cover independent kinds of answer, including aliases and new results.
+function equivalent(id,...terms){
+ const first=match(bank[id],terms[0])
+ assert(first,terms[0])
+ for(const t of terms)assert.deepEqual(match(bank[id],t),first,t)
+}
+for(const [q,terms] of [[100,['frigate','cruiser','brig','lifeboat','canoe','icebreaker','container ship','car ferry','submarine','trireme','skiff','dhow','catamaran','hospital ship','bowrider']],
+ [116,['Pythagorean theorem','Intermediate value theorem','Poincaré conjecture','Pythagoras','Riemann hypothesis','Riemann mapping theorem','Banach fixed-point theorem','Kepler conjecture','Hahn–Banach theorem','Central Limit Theorem','Fermat’s Last Theorem']],
+ [144,['solar','wind','coal','oil','fusion','nuclear fission','wave','tidal','geothermal','hydropower','biogas','waste heat','anthracite','piezoelectricity','landfill gas']]]){
+ for(const t of terms) assert(match(bank[q],t),t)
+}
+equivalent(100,'Frigate','frigates','a frigate')
+equivalent(116,'Riemann Hypothesis','RH','Riemann’s hypothesis')
+equivalent(144,'fusion','nuclear fusion','fusion power','nuclear fusion energy')
+equivalent(144,'solar','solar energy','PV')
+equivalent(116,'FLT','Fermat’s Last Theorem')
+assert.notDeepEqual(match(bank[144],'fusion'),match(bank[144],'fission'))
+assert.notDeepEqual(match(bank[116],'Riemann Hypothesis'),match(bank[116],'Riemann Mapping Theorem'))
+for(const [i,bad] of [[100,'ice'],[100,'boat'],[116,'theorem'],[116,'Hodge conjecture'],[144,'electricity'],[100,'fusion'],[116,'frigate']])assert(!match(bank[i],bad),bad)
+for(const [id,rows] of Object.entries(preparedCatalog)){
+ for(const [name,tier,...forms] of rows)for(const form of [name,...forms]){
+  assert.deepEqual(match(bank[id],form),[name,tier],id+' '+form)
+ }
+}
+console.log('Cross-category coverage and offline aliases passed.')

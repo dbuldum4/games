@@ -1,0 +1,77 @@
+{
+ "noun.artifact.yaml": [
+  "globalwordnet/english-wordnet",
+  "31eff7383c1e4e23e795047ee6ffa5299cc21155",
+  "src/yaml/noun.artifact.yaml"
+ ],
+ "noun.substance.yaml": [
+  "globalwordnet/english-wordnet",
+  "31eff7383c1e4e23e795047ee6ffa5299cc21155",
+  "src/yaml/noun.substance.yaml"
+ ],
+ "noun.animal.yaml": [
+  "globalwordnet/english-wordnet",
+  "31eff7383c1e4e23e795047ee6ffa5299cc21155",
+  "src/yaml/noun.animal.yaml"
+ ],
+ "noun.quantity.yaml": [
+  "globalwordnet/english-wordnet",
+  "31eff7383c1e4e23e795047ee6ffa5299cc21155",
+  "src/yaml/noun.quantity.yaml"
+ ],
+ "noun.object.yaml": [
+  "globalwordnet/english-wordnet",
+  "31eff7383c1e4e23e795047ee6ffa5299cc21155",
+  "src/yaml/noun.object.yaml"
+ ],
+ "noun.phenomenon.yaml": [
+  "globalwordnet/english-wordnet",
+  "31eff7383c1e4e23e795047ee6ffa5299cc21155",
+  "src/yaml/noun.phenomenon.yaml"
+ ],
+ "noun.shape.yaml": [
+  "globalwordnet/english-wordnet",
+  "31eff7383c1e4e23e795047ee6ffa5299cc21155",
+  "src/yaml/noun.shape.yaml"
+ ],
+ "noun.body.yaml": [
+  "globalwordnet/english-wordnet",
+  "31eff7383c1e4e23e795047ee6ffa5299cc21155",
+  "src/yaml/noun.body.yaml"
+ ],
+ "mime": [
+  "jshttp/mime-db",
+  "ba120a7f71bc8ab7d5299e88c0049063239029a7",
+  "db.json"
+ ],
+ "dic": [
+  "github-linguist/linguist",
+  "ebda35ed17a8c60935e25f0a9845507b1417e479",
+  "lib/linguist/languages.yml"
+ ],
+ "eia": [
+  "catalyst-cooperative/pudl",
+  "cc4e2748372c7bd61b4d3939d6ae8f5d235de82c",
+  "src/pudl/metadata/codes.py"
+ ],
+ "stars": [
+  "ofrohn/d3-celestial",
+  "7e720a3de062059d4c5400a379146a601d9010e0",
+  "data/starnames.json"
+ ],
+ "freqlist": [
+  "first20hours/google-10000-english",
+  "d0736d492489198e4f9d650c7ab4143bc14c1e9e",
+  "google-10000-english.txt"
+ ],
+ "volcanoes": [
+  "plotly/datasets",
+  "0c447c47b757ad74edecab31f0d72f849d2e67c2",
+  "volcano_db.csv"
+ ],
+ "1000.yaml": [
+  "leanprover-community/mathlib4",
+  "52aa05ef6593d24ba15f7b297b0d20ca83bafcc4",
+  "docs/1000.yaml"
+ ]
+}
