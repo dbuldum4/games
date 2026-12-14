@@ -101,5 +101,6 @@
   {"name":"BlackBerry","points":85,"source":"editorial"},
   {"name":"PDA","points":85,"source":"editorial"},
   {"name":"Punch card","points":100,"aliases":["punched card"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

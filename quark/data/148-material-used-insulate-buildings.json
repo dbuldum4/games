@@ -59,5 +59,6 @@
   {"name":"Kapok","points":85,"source":"editorial"},
   {"name":"Cellular glass","points":85,"source":"editorial"},
   {"name":"Seaweed","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

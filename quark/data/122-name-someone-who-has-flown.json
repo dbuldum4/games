@@ -9,7 +9,7 @@
   {"name":"Yuri Gagarin","points":10,"aliases":["Gagarin"],"source":"editorial"},
   {"name":"Sally Ride","points":10,"aliases":["Ride"],"source":"editorial"},
   {"name":"John Glenn","points":10,"aliases":["Glenn"],"source":"editorial"},
-  {"name":"Michael Collins","points":10,"source":"editorial"},
+  {"name":"Michael Collins","points":15,"source":"editorial"},
   {"name":"Alan Shepard","points":15,"aliases":["Shepard"],"source":"editorial"},
   {"name":"Valentina Tereshkova","points":15,"aliases":["Tereshkova"],"source":"editorial"},
   {"name":"Chris Hadfield","points":15,"aliases":["Hadfield"],"source":"editorial"},
@@ -588,5 +588,6 @@
   {"name":"Zhigang Zhai","points":85,"aliases":["Zhai"],"source":"editorial"},
   {"name":"van der Berg Lodewijk","points":85,"aliases":["van Lodewijk","Lodewijk"],"source":"editorial"},
   {"name":"Wally Funk","points":100,"aliases":["Funk"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

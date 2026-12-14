@@ -8,13 +8,14 @@
   {"name":"Compression","points":15,"aliases":["compressive stress","compressive"],"source":"editorial"},
   {"name":"Bending","points":30,"aliases":["flexure","bending stress"],"source":"editorial"},
   {"name":"Shear","points":60,"aliases":["shear stress","shearing"],"source":"editorial"},
-  {"name":"Torsion","points":85,"aliases":["twisting","torsional stress"],"source":"editorial"},
-  {"name":"Strain","points":85,"aliases":["tensile strain","normal strain","deformation"],"source":"editorial"},
+  {"name":"Torsion","points":60,"aliases":["twisting","torsional stress"],"source":"editorial"},
+  {"name":"Strain","points":30,"aliases":["tensile strain","normal strain","deformation"],"source":"editorial"},
   {"name":"Deflection","points":85,"aliases":["displacement"],"source":"editorial"},
   {"name":"Elongation","points":85,"aliases":["extension","stretching"],"source":"editorial"},
   {"name":"Normal stress","points":85,"source":"editorial"},
-  {"name":"Stress","points":85,"source":"editorial"},
+  {"name":"Stress","points":30,"source":"editorial"},
   {"name":"Flexural stress","points":85,"source":"editorial"},
   {"name":"Buckling","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

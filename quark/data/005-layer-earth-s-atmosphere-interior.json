@@ -34,5 +34,6 @@
   {"name":"Turbopause","points":85,"source":"editorial"},
   {"name":"D double prime","points":85,"aliases":["D″"],"source":"editorial"},
   {"name":"Exobase","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -65,5 +65,6 @@
   {"name":"Homer","points":85,"source":"Open English WordNet"},
   {"name":"Kilderkin","points":85,"source":"Open English WordNet"},
   {"name":"Tun","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

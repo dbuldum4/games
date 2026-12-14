@@ -66,5 +66,6 @@
   {"name":"Triphammer","points":85,"source":"Open English WordNet"},
   {"name":"Vibratory pile hammer","points":85,"aliases":["vibratory hammer"],"source":"Open English WordNet"},
   {"name":"Biscuit joiner","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -85,5 +85,6 @@
   {"name":"wax","points":85,"source":"mime-db"},
   {"name":"xm","points":85,"source":"mime-db"},
   {"name":"voc","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

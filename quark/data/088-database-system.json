@@ -45,12 +45,12 @@
   {"name":"LevelDB","points":85,"source":"editorial"},
   {"name":"Berkeley DB","points":85,"source":"editorial"},
   {"name":"LMDB","points":85,"source":"editorial"},
-  {"name":"TimescaleDB","points":85,"source":"editorial"},
+  {"name":"TimescaleDB","points":60,"source":"editorial"},
   {"name":"ArangoDB","points":85,"source":"editorial"},
   {"name":"OrientDB","points":85,"source":"editorial"},
   {"name":"Milvus","points":85,"source":"editorial"},
   {"name":"Qdrant","points":85,"source":"editorial"},
-  {"name":"Pinecone","points":85,"source":"editorial"},
+  {"name":"Pinecone","points":60,"source":"editorial"},
   {"name":"Weaviate","points":85,"source":"editorial"},
   {"name":"ChromaDB","points":85,"aliases":["Chroma"],"source":"editorial"},
   {"name":"Fauna","points":85,"source":"editorial"},
@@ -96,5 +96,6 @@
   {"name":"Cloudflare D1","points":85,"source":"editorial"},
   {"name":"Apache Ignite","points":85,"source":"editorial"},
   {"name":"DuckDB","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

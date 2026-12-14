@@ -118,5 +118,6 @@
   {"name":"Hand crank radio","points":85,"source":"editorial"},
   {"name":"Gear pump","points":85,"source":"editorial"},
   {"name":"Antikythera mechanism","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

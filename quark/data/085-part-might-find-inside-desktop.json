@@ -9,8 +9,8 @@
   {"name":"RAM","points":10,"aliases":["memory"],"source":"editorial"},
   {"name":"Motherboard","points":10,"aliases":["mainboard"],"source":"editorial"},
   {"name":"Fan","points":15,"source":"editorial"},
-  {"name":"Power supply","points":30,"aliases":["PSU"],"source":"editorial"},
-  {"name":"Hard drive","points":30,"aliases":["HDD","hard disk"],"source":"editorial"},
+  {"name":"Power supply","points":15,"aliases":["PSU"],"source":"editorial"},
+  {"name":"Hard drive","points":15,"aliases":["HDD","hard disk"],"source":"editorial"},
   {"name":"SSD","points":30,"aliases":["solid state drive"],"source":"editorial"},
   {"name":"Heat sink","points":30,"source":"editorial"},
   {"name":"Cable","points":30,"source":"editorial"},
@@ -52,10 +52,10 @@
   {"name":"Inductor","points":85,"source":"editorial"},
   {"name":"Choke","points":85,"source":"editorial"},
   {"name":"Standoff","points":85,"source":"editorial"},
-  {"name":"Heat pipe","points":85,"source":"editorial"},
+  {"name":"Heat pipe","points":60,"source":"editorial"},
   {"name":"Vapor chamber","points":85,"source":"editorial"},
-  {"name":"CPU socket","points":85,"source":"editorial"},
-  {"name":"BIOS chip","points":85,"aliases":["UEFI chip"],"source":"editorial"},
+  {"name":"CPU socket","points":60,"source":"editorial"},
+  {"name":"BIOS chip","points":60,"aliases":["UEFI chip"],"source":"editorial"},
   {"name":"Southbridge","points":85,"source":"editorial"},
   {"name":"Northbridge","points":85,"source":"editorial"},
   {"name":"Clock generator","points":85,"source":"editorial"},
@@ -99,5 +99,6 @@
   {"name":"Power switch","points":85,"source":"editorial"},
   {"name":"Insulator","points":85,"source":"editorial"},
   {"name":"Piezo buzzer","points":100,"aliases":["Piezoelectric buzzer"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

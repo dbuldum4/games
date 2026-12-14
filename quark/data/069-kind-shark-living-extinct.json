@@ -8,8 +8,8 @@
   {"name":"Tiger shark","points":10,"aliases":["Tiger","Galeocerdo cuvieri"],"source":"editorial"},
   {"name":"Hammerhead shark","points":10,"aliases":["hammerhead"],"source":"editorial"},
   {"name":"Bull shark","points":10,"aliases":["bull","cub shark","Carcharhinus leucas"],"source":"editorial"},
-  {"name":"Megalodon","points":15,"aliases":["megalodon shark"],"source":"editorial"},
-  {"name":"Whale shark","points":30,"aliases":["whale","Rhincodon typus"],"source":"editorial"},
+  {"name":"Megalodon","points":10,"aliases":["megalodon shark"],"source":"editorial"},
+  {"name":"Whale shark","points":15,"aliases":["whale","Rhincodon typus"],"source":"editorial"},
   {"name":"Nurse shark","points":30,"aliases":["nurse","Ginglymostoma cirratum"],"source":"editorial"},
   {"name":"Lemon shark","points":30,"aliases":["lemon","Negaprion brevirostris"],"source":"editorial"},
   {"name":"Blue shark","points":30,"aliases":["Blue","great blue shark","Prionace glauca"],"source":"editorial"},
@@ -113,5 +113,6 @@
   {"name":"Smoothhound","points":85,"aliases":["smoothhound shark","Mustelus mustelus"],"source":"Open English WordNet"},
   {"name":"Soupfin shark","points":85,"aliases":["soupfin","Galeorhinus zyopterus"],"source":"Open English WordNet"},
   {"name":"Cookiecutter shark","points":100,"aliases":["cookie cutter","Isistius brasiliensis"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

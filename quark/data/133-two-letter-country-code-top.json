@@ -252,5 +252,6 @@
   {"name":"ac","points":85,"source":"editorial"},
   {"name":"eu","points":85,"source":"editorial"},
   {"name":"ax","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -61,5 +61,6 @@
   {"name":"Sea whip","points":85,"source":"editorial"},
   {"name":"Deep sea jellyfish","points":85,"source":"editorial"},
   {"name":"Vampire squid","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

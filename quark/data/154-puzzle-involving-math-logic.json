@@ -6,12 +6,12 @@
  "answers": [
   {"name":"Sudoku","points":10,"source":"editorial"},
   {"name":"Rubik’s Cube","points":10,"source":"editorial"},
-  {"name":"Chess","points":10,"source":"editorial"},
-  {"name":"KenKen","points":10,"source":"editorial"},
+  {"name":"Chess","points":30,"source":"editorial"},
+  {"name":"KenKen","points":15,"source":"editorial"},
   {"name":"Tower of Hanoi","points":10,"source":"editorial"},
-  {"name":"Magic square","points":10,"source":"editorial"},
-  {"name":"Nonogram","points":10,"source":"editorial"},
-  {"name":"Minesweeper","points":10,"source":"editorial"},
+  {"name":"Magic square","points":15,"source":"editorial"},
+  {"name":"Nonogram","points":15,"source":"editorial"},
+  {"name":"Minesweeper","points":15,"source":"editorial"},
   {"name":"Tangram","points":15,"source":"editorial"},
   {"name":"Sliding puzzle","points":15,"source":"editorial"},
   {"name":"15 puzzle","points":15,"source":"editorial"},
@@ -20,7 +20,7 @@
   {"name":"Logic grid puzzle","points":15,"source":"editorial"},
   {"name":"Mastermind","points":15,"source":"editorial"},
   {"name":"2048","points":15,"source":"editorial"},
-  {"name":"Tetris","points":15,"source":"editorial"},
+  {"name":"Tetris","points":30,"source":"editorial"},
   {"name":"Lights Out","points":15,"source":"editorial"},
   {"name":"Peg solitaire","points":15,"source":"editorial"},
   {"name":"Slitherlink","points":30,"source":"editorial"},
@@ -63,5 +63,6 @@
   {"name":"Hex","points":85,"source":"editorial"},
   {"name":"Domino tiling","points":85,"source":"editorial"},
   {"name":"Klotski","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

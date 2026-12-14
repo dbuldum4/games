@@ -162,5 +162,6 @@
   {"name":"Trough","points":85,"source":"Open English WordNet"},
   {"name":"Volcanic crater","points":85,"source":"Open English WordNet"},
   {"name":"Esker","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

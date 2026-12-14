@@ -117,5 +117,6 @@
   {"name":"Existential quantifier","points":85,"source":"editorial"},
   {"name":"Universal quantifier","points":85,"source":"editorial"},
   {"name":"Nabla","points":100,"aliases":["del operator"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

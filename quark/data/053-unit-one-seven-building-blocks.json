@@ -11,5 +11,6 @@
   {"name":"Kelvin","points":60,"aliases":["K"],"source":"editorial"},
   {"name":"Mole","points":85,"aliases":["mol"],"source":"editorial"},
   {"name":"Candela","points":100,"aliases":["Cd"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -83,5 +83,6 @@
   {"name":"Pronic numbers","points":85,"aliases":["Pronic"],"source":"editorial"},
   {"name":"Prime powers","points":85,"source":"editorial"},
   {"name":"Thue Morse sequence","points":100,"aliases":["Thue Morse"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

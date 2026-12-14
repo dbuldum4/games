@@ -9,10 +9,10 @@
   {"name":"input","points":10,"source":"editorial"},
   {"name":"int","points":10,"source":"editorial"},
   {"name":"str","points":10,"source":"editorial"},
-  {"name":"eval","points":15,"source":"editorial"},
-  {"name":"range","points":30,"source":"editorial"},
-  {"name":"list","points":30,"source":"editorial"},
-  {"name":"dict","points":30,"source":"editorial"},
+  {"name":"eval","points":30,"source":"editorial"},
+  {"name":"range","points":15,"source":"editorial"},
+  {"name":"list","points":15,"source":"editorial"},
+  {"name":"dict","points":15,"source":"editorial"},
   {"name":"set","points":30,"source":"editorial"},
   {"name":"tuple","points":30,"source":"editorial"},
   {"name":"float","points":30,"source":"editorial"},
@@ -76,5 +76,6 @@
   {"name":"delattr","points":85,"source":"editorial"},
   {"name":"memoryview","points":85,"source":"editorial"},
   {"name":"anext","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

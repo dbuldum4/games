@@ -14,5 +14,6 @@
   {"name":"White","points":60,"source":"editorial"},
   {"name":"Gray","points":85,"aliases":["Grey"],"source":"editorial"},
   {"name":"Violet","points":100,"aliases":["Purple"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

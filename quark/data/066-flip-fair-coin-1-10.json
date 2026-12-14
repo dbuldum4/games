@@ -14,5 +14,6 @@
   {"name":"256","points":85,"source":"editorial"},
   {"name":"512","points":85,"source":"editorial"},
   {"name":"1024","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

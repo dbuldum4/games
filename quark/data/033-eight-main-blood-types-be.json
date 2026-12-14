@@ -12,5 +12,6 @@
   {"name":"A negative","points":60,"aliases":["A-","A neg"],"source":"editorial"},
   {"name":"B negative","points":85,"aliases":["B-","B neg"],"source":"editorial"},
   {"name":"AB negative","points":100,"aliases":["AB-","AB neg"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

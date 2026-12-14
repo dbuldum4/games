@@ -106,5 +106,6 @@
   {"name":"Reentrant polygon","points":85,"aliases":["reentering polygon"],"source":"Open English WordNet"},
   {"name":"Wedge","points":85,"aliases":["wedge shape","cuneus"],"source":"Open English WordNet"},
   {"name":"Reuleaux triangle","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

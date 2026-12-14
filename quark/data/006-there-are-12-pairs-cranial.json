@@ -16,5 +16,6 @@
   {"name":"Trochlear nerve","points":60,"aliases":["trochlear","IV","4"],"source":"editorial"},
   {"name":"Vestibulocochlear nerve","points":85,"aliases":["vestibulocochlear","auditory","auditory nerve","VIII","8"],"source":"editorial"},
   {"name":"Glossopharyngeal nerve","points":100,"aliases":["glossopharyngeal","IX","9"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

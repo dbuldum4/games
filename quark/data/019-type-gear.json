@@ -62,5 +62,6 @@
   {"name":"Escape wheel","points":85,"source":"Open English WordNet"},
   {"name":"Lantern pinion","points":85,"aliases":["lantern wheel"],"source":"Open English WordNet"},
   {"name":"Lantern gear","points":100,"aliases":["lantern"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -8,9 +8,9 @@
   {"name":"Airbus","points":10,"source":"editorial"},
   {"name":"Embraer","points":10,"source":"editorial"},
   {"name":"Bombardier","points":10,"source":"editorial"},
-  {"name":"Cessna","points":10,"source":"editorial"},
+  {"name":"Cessna","points":15,"source":"editorial"},
   {"name":"McDonnell Douglas","points":10,"source":"editorial"},
-  {"name":"Douglas","points":10,"source":"editorial"},
+  {"name":"Douglas","points":15,"source":"editorial"},
   {"name":"Lockheed","points":15,"source":"editorial"},
   {"name":"ATR","points":15,"source":"editorial"},
   {"name":"Comac","points":15,"source":"editorial"},
@@ -54,5 +54,6 @@
   {"name":"Pilatus","points":85,"source":"editorial"},
   {"name":"Alenia","points":85,"source":"editorial"},
   {"name":"Britten Norman","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

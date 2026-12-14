@@ -92,5 +92,6 @@
   {"name":"Climograph","points":85,"source":"editorial"},
   {"name":"Ternary plot","points":85,"aliases":["Ternary"],"source":"editorial"},
   {"name":"Sankey diagram","points":100,"aliases":["sankey chart","sankey"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

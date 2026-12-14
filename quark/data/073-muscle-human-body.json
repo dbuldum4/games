@@ -143,5 +143,6 @@
   {"name":"Teres","points":85,"aliases":["teres muscle"],"source":"Open English WordNet"},
   {"name":"Tibialis","points":85,"aliases":["tibialis muscle","musculus tibialis"],"source":"Open English WordNet"},
   {"name":"Stapedius","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

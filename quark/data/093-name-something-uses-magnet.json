@@ -100,8 +100,8 @@
   {"name":"Cyclotron","points":85,"source":"editorial"},
   {"name":"Mass spectrometer","points":85,"source":"editorial"},
   {"name":"Magnetron","points":85,"source":"editorial"},
-  {"name":"Microwave oven","points":85,"aliases":["microwave"],"source":"editorial"},
-  {"name":"CRT","points":85,"source":"editorial"},
+  {"name":"Microwave oven","points":60,"aliases":["microwave"],"source":"editorial"},
+  {"name":"CRT","points":60,"source":"editorial"},
   {"name":"Magnetometer","points":85,"source":"editorial"},
   {"name":"Tesla coil","points":85,"source":"editorial"},
   {"name":"Faraday flashlight","points":85,"source":"editorial"},
@@ -141,5 +141,6 @@
   {"name":"Ferrofluid display","points":85,"source":"editorial"},
   {"name":"Railway signal relay","points":85,"source":"editorial"},
   {"name":"Tokamak","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

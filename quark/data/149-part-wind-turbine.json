@@ -57,5 +57,6 @@
   {"name":"Flange","points":85,"source":"editorial"},
   {"name":"Damper","points":85,"source":"editorial"},
   {"name":"Slip ring","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

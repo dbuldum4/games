@@ -161,5 +161,6 @@
   {"name":"Wood liquids","points":85,"aliases":["woodliquidsenergy","woodliquidspower"],"source":"EIA"},
   {"name":"Wood solids","points":85,"aliases":["woodsolidsenergy","woodsolidspower"],"source":"EIA"},
   {"name":"Salinity gradient","points":100,"aliases":["blue energy","salinity difference","salinitygradientenergy","salinitygradientpower"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

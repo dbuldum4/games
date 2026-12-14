@@ -108,5 +108,6 @@
   {"name":"Automata theory","points":85,"source":"editorial"},
   {"name":"Theory of computation","points":85,"source":"editorial"},
   {"name":"Tropical geometry","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

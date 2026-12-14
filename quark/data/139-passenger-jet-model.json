@@ -133,5 +133,6 @@
   {"name":"McDonnell Douglas MD-90","points":85,"aliases":["MD-90"],"source":"editorial"},
   {"name":"Sukhoi Superjet 100-95","points":85,"source":"editorial"},
   {"name":"De Havilland Comet","points":100,"aliases":["Comet"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

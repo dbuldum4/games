@@ -11,5 +11,6 @@
   {"name":"Xbox 360","points":60,"aliases":["360","Microsoft Xbox 360"],"source":"editorial"},
   {"name":"GameCube","points":85,"aliases":["Nintendo GameCube","GCN"],"source":"editorial"},
   {"name":"Dreamcast","points":100,"aliases":["Sega Dreamcast"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

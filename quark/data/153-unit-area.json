@@ -14,8 +14,8 @@
   {"name":"Square yard","points":15,"aliases":["yd2"],"source":"editorial"},
   {"name":"Square centimeter","points":15,"aliases":["cm2","cm²","square centimetre"],"source":"editorial"},
   {"name":"Square millimeter","points":15,"aliases":["mm2","mm²","square millimetre"],"source":"editorial"},
-  {"name":"Square micrometer","points":15,"source":"editorial"},
-  {"name":"Square nanometer","points":15,"source":"editorial"},
+  {"name":"Square micrometer","points":30,"source":"editorial"},
+  {"name":"Square nanometer","points":30,"source":"editorial"},
   {"name":"Square decimeter","points":30,"source":"editorial"},
   {"name":"Square nautical mile","points":30,"source":"editorial"},
   {"name":"Square rod","points":30,"source":"editorial"},
@@ -59,5 +59,6 @@
   {"name":"Quarter section","points":85,"source":"Open English WordNet"},
   {"name":"Square fathom","points":85,"source":"Open English WordNet"},
   {"name":"Barn","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

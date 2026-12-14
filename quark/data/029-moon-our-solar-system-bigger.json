@@ -11,5 +11,6 @@
   {"name":"Io","points":60,"source":"editorial"},
   {"name":"Callisto","points":85,"source":"editorial"},
   {"name":"Triton","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

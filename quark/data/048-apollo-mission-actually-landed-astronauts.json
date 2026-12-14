@@ -10,5 +10,6 @@
   {"name":"Apollo 15","points":60,"aliases":["15","XV"],"source":"editorial"},
   {"name":"Apollo 16","points":85,"aliases":["16","XVI"],"source":"editorial"},
   {"name":"Apollo 14","points":100,"aliases":["14","XIV"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

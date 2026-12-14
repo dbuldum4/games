@@ -10,7 +10,7 @@
   {"name":"Wire","points":10,"source":"editorial"},
   {"name":"Switch","points":10,"source":"editorial"},
   {"name":"LED","points":15,"aliases":["light emitting diode"],"source":"editorial"},
-  {"name":"Transistor","points":30,"source":"editorial"},
+  {"name":"Transistor","points":15,"source":"editorial"},
   {"name":"Diode","points":30,"source":"editorial"},
   {"name":"Inductor","points":30,"source":"editorial"},
   {"name":"Fuse","points":30,"source":"editorial"},
@@ -52,7 +52,7 @@
   {"name":"Varistor","points":60,"source":"editorial"},
   {"name":"Voltage regulator","points":60,"source":"editorial"},
   {"name":"Inverter","points":60,"source":"editorial"},
-  {"name":"Microprocessor","points":60,"source":"editorial"},
+  {"name":"Microprocessor","points":30,"source":"editorial"},
   {"name":"Processor","points":60,"source":"editorial"},
   {"name":"Crystal","points":60,"aliases":["quartz crystal"],"source":"editorial"},
   {"name":"AND gate","points":60,"source":"editorial"},
@@ -121,7 +121,7 @@
   {"name":"Common mode choke","points":85,"source":"editorial"},
   {"name":"Transformer winding","points":85,"source":"editorial"},
   {"name":"Rotary encoder","points":85,"source":"editorial"},
-  {"name":"Seven segment display","points":85,"aliases":["7 segment display"],"source":"editorial"},
+  {"name":"Seven segment display","points":30,"aliases":["7 segment display"],"source":"editorial"},
   {"name":"Crystal oscillator","points":85,"source":"editorial"},
   {"name":"Transceiver","points":85,"source":"editorial"},
   {"name":"Surge arrester","points":85,"source":"editorial"},
@@ -154,5 +154,6 @@
   {"name":"Strain gauge","points":85,"source":"editorial"},
   {"name":"Flyback diode","points":85,"source":"editorial"},
   {"name":"Memristor","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

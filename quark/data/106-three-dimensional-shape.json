@@ -9,8 +9,8 @@
   {"name":"Cone","points":10,"source":"editorial"},
   {"name":"Cylinder","points":10,"source":"editorial"},
   {"name":"Pyramid","points":10,"source":"editorial"},
-  {"name":"Box","points":10,"source":"editorial"},
-  {"name":"Dodecahedron","points":15,"source":"editorial"},
+  {"name":"Box","points":15,"source":"editorial"},
+  {"name":"Dodecahedron","points":30,"source":"editorial"},
   {"name":"Rectangular prism","points":30,"aliases":["Cuboid"],"source":"editorial"},
   {"name":"Prism","points":30,"source":"editorial"},
   {"name":"Triangular prism","points":30,"source":"editorial"},
@@ -100,5 +100,6 @@
   {"name":"Right prism","points":85,"source":"Open English WordNet"},
   {"name":"Trapezohedron","points":85,"source":"Open English WordNet"},
   {"name":"Oloid","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

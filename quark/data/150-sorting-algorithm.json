@@ -70,5 +70,6 @@
   {"name":"Topological Sort","points":85,"aliases":["Topological"],"source":"editorial"},
   {"name":"Wiggle Sort","points":85,"aliases":["Wiggle"],"source":"editorial"},
   {"name":"Smoothsort","points":100,"aliases":["smooth"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

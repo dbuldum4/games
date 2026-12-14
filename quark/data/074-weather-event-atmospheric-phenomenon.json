@@ -14,7 +14,7 @@
   {"name":"Wind","points":10,"source":"editorial"},
   {"name":"Aurora","points":15,"aliases":["northern lights","aurora borealis"],"source":"editorial"},
   {"name":"Thunder","points":30,"source":"editorial"},
-  {"name":"Fog","points":30,"source":"editorial"},
+  {"name":"Fog","points":15,"source":"editorial"},
   {"name":"Hail","points":30,"source":"editorial"},
   {"name":"Sleet","points":30,"source":"editorial"},
   {"name":"Blizzard","points":30,"source":"editorial"},
@@ -211,5 +211,6 @@
   {"name":"Whole gale","points":85,"source":"Open English WordNet"},
   {"name":"Windstorm","points":85,"source":"Open English WordNet"},
   {"name":"Green flash","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

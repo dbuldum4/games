@@ -109,5 +109,6 @@
   {"name":"LVDT","points":85,"source":"editorial"},
   {"name":"Force sensitive resistor","points":85,"source":"editorial"},
   {"name":"Bolometer","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

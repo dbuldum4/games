@@ -311,5 +311,6 @@
   {"name":"Zinkenite","points":85,"source":"Open English WordNet"},
   {"name":"Zinnwaldite","points":85,"source":"Open English WordNet"},
   {"name":"Ulexite","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

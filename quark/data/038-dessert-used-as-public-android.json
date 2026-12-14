@@ -18,5 +18,6 @@
   {"name":"Gingerbread","points":85,"source":"editorial"},
   {"name":"Honeycomb","points":85,"source":"editorial"},
   {"name":"Froyo","points":100,"aliases":["Frozen yogurt"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

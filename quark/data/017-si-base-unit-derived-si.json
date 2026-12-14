@@ -7,12 +7,12 @@
   {"name":"Meter","points":10,"aliases":["metre","M"],"source":"editorial"},
   {"name":"Second","points":10,"aliases":["s"],"source":"editorial"},
   {"name":"Kilogram","points":10,"aliases":["kg"],"source":"editorial"},
-  {"name":"Tesla","points":15,"aliases":["T"],"source":"editorial"},
-  {"name":"Newton","points":30,"aliases":["N"],"source":"editorial"},
+  {"name":"Tesla","points":30,"aliases":["T"],"source":"editorial"},
+  {"name":"Newton","points":15,"aliases":["N"],"source":"editorial"},
   {"name":"Joule","points":30,"aliases":["J"],"source":"editorial"},
-  {"name":"Watt","points":30,"aliases":["W"],"source":"editorial"},
-  {"name":"Volt","points":30,"aliases":["V"],"source":"editorial"},
-  {"name":"Ampere","points":30,"aliases":["amp","a"],"source":"editorial"},
+  {"name":"Watt","points":15,"aliases":["W"],"source":"editorial"},
+  {"name":"Volt","points":15,"aliases":["V"],"source":"editorial"},
+  {"name":"Ampere","points":15,"aliases":["amp","a"],"source":"editorial"},
   {"name":"Kelvin","points":30,"aliases":["K"],"source":"editorial"},
   {"name":"Hertz","points":30,"aliases":["Hz"],"source":"editorial"},
   {"name":"Pascal","points":30,"aliases":["Pa"],"source":"editorial"},
@@ -33,5 +33,6 @@
   {"name":"Gray","points":85,"aliases":["Gy"],"source":"editorial"},
   {"name":"Sievert","points":85,"aliases":["Sv"],"source":"editorial"},
   {"name":"Katal","points":100,"aliases":["kat"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

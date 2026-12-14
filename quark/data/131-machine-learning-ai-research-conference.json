@@ -107,5 +107,6 @@
   {"name":"ACM AIES","points":85,"aliases":["AIES"],"source":"editorial"},
   {"name":"WSDM","points":85,"source":"editorial"},
   {"name":"SoCS","points":100,"aliases":["Symposium on Combinatorial Search"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

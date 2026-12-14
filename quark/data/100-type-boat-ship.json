@@ -45,10 +45,10 @@
   {"name":"Galley","points":60,"source":"editorial"},
   {"name":"Longship","points":60,"aliases":["Viking longship"],"source":"editorial"},
   {"name":"Trawler","points":60,"aliases":["dragger"],"source":"editorial"},
-  {"name":"Barge","points":60,"aliases":["hoy","lighter"],"source":"editorial"},
+  {"name":"Barge","points":30,"aliases":["hoy","lighter"],"source":"editorial"},
   {"name":"Trimaran","points":60,"source":"editorial"},
   {"name":"Hydrofoil","points":60,"source":"editorial"},
-  {"name":"Ocean liner","points":60,"aliases":["liner"],"source":"editorial"},
+  {"name":"Ocean liner","points":30,"aliases":["liner"],"source":"editorial"},
   {"name":"Paddle steamer","points":60,"source":"editorial"},
   {"name":"Clipper","points":60,"aliases":["clipper ship"],"source":"editorial"},
   {"name":"Junk","points":60,"source":"editorial"},
@@ -61,9 +61,9 @@
   {"name":"Deck boat","points":60,"aliases":["deck"],"source":"editorial"},
   {"name":"Runabout","points":60,"source":"editorial"},
   {"name":"Powerboat","points":60,"source":"editorial"},
-  {"name":"Icebreaker","points":60,"source":"editorial"},
+  {"name":"Icebreaker","points":30,"source":"editorial"},
   {"name":"Research vessel","points":60,"source":"editorial"},
-  {"name":"Lifeboat","points":60,"aliases":["life"],"source":"editorial"},
+  {"name":"Lifeboat","points":30,"aliases":["life"],"source":"editorial"},
   {"name":"Paddleboat","points":60,"aliases":["paddle"],"source":"editorial"},
   {"name":"Narrowboat","points":60,"aliases":["narrow"],"source":"editorial"},
   {"name":"Canal boat","points":60,"aliases":["canal"],"source":"editorial"},
@@ -284,5 +284,6 @@
   {"name":"Water scooter","points":85,"aliases":["sea scooter"],"source":"Open English WordNet"},
   {"name":"Weather ship","points":85,"source":"Open English WordNet"},
   {"name":"Bathyscaphe","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

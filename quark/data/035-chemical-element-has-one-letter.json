@@ -18,5 +18,6 @@
   {"name":"Iodine","points":85,"aliases":["I"],"source":"editorial"},
   {"name":"Vanadium","points":85,"aliases":["V"],"source":"editorial"},
   {"name":"Yttrium","points":100,"aliases":["Y"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

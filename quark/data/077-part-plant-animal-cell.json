@@ -83,5 +83,6 @@
   {"name":"Cell sap","points":85,"source":"editorial"},
   {"name":"Cell plate","points":85,"source":"editorial"},
   {"name":"Kinetochore","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

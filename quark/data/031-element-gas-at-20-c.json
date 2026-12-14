@@ -15,5 +15,6 @@
   {"name":"Xenon","points":85,"aliases":["Xe"],"source":"editorial"},
   {"name":"Fluorine","points":85,"aliases":["F","F2"],"source":"editorial"},
   {"name":"Radon","points":100,"aliases":["Rn"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

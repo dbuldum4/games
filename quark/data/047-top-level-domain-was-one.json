@@ -11,5 +11,6 @@
   {"name":"gov","points":60,"source":"editorial"},
   {"name":"mil","points":85,"source":"editorial"},
   {"name":"arpa","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

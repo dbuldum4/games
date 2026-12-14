@@ -11,5 +11,6 @@
   {"name":"Statue of Zeus at Olympia","points":60,"aliases":["Statue of Zeus","Zeus","Olympia"],"source":"editorial"},
   {"name":"Temple of Artemis","points":85,"aliases":["Temple of Artemis at Ephesus","Artemis","Ephesus"],"source":"editorial"},
   {"name":"Mausoleum at Halicarnassus","points":100,"aliases":["Mausoleum of Halicarnassus","Mausoleum","Halicarnassus","Tomb of Mausolus"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

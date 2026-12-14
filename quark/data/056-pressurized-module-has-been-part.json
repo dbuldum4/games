@@ -22,5 +22,6 @@
   {"name":"BEAM","points":85,"aliases":["Bigelow expandable activity module","bigelowexpandableactivity"],"source":"editorial"},
   {"name":"Bishop","points":85,"aliases":["Bishop airlock"],"source":"editorial"},
   {"name":"Nauka","points":100,"aliases":["MLM"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -176,5 +176,6 @@
   {"name":"uvvi","points":85,"source":"mime-db"},
   {"name":"xif","points":85,"source":"mime-db"},
   {"name":"qoi","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

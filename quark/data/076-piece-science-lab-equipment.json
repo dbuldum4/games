@@ -69,7 +69,7 @@
   {"name":"Mass spectrometer","points":85,"source":"editorial"},
   {"name":"Chromatograph","points":85,"source":"editorial"},
   {"name":"Gas chromatograph","points":85,"source":"editorial"},
-  {"name":"Electron microscope","points":85,"source":"editorial"},
+  {"name":"Electron microscope","points":60,"source":"editorial"},
   {"name":"Scanning electron microscope","points":85,"source":"editorial"},
   {"name":"Transmission electron microscope","points":85,"source":"editorial"},
   {"name":"Atomic force microscope","points":85,"source":"editorial"},
@@ -121,5 +121,6 @@
   {"name":"Viscometer","points":85,"source":"editorial"},
   {"name":"Thermocouple","points":85,"source":"editorial"},
   {"name":"Cloud chamber","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

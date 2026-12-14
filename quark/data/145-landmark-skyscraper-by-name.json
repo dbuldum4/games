@@ -7,12 +7,12 @@
   {"name":"Burj Khalifa","points":10,"source":"editorial"},
   {"name":"Empire State Building","points":10,"source":"editorial"},
   {"name":"One World Trade Center","points":10,"aliases":["Freedom Tower"],"source":"editorial"},
-  {"name":"Shanghai Tower","points":10,"source":"editorial"},
+  {"name":"Shanghai Tower","points":15,"source":"editorial"},
   {"name":"Taipei 101","points":10,"source":"editorial"},
   {"name":"Willis Tower","points":10,"aliases":["Sears Tower"],"source":"editorial"},
   {"name":"Chrysler Building","points":10,"source":"editorial"},
   {"name":"Petronas Towers","points":10,"aliases":["Petronas Twin Towers"],"source":"editorial"},
-  {"name":"Burj Al Arab","points":10,"source":"editorial"},
+  {"name":"Burj Al Arab","points":15,"source":"editorial"},
   {"name":"The Shard","points":15,"source":"editorial"},
   {"name":"Trump Tower","points":15,"source":"editorial"},
   {"name":"World Trade Center","points":15,"aliases":["Twin Towers"],"source":"editorial"},
@@ -66,9 +66,10 @@
   {"name":"Tianjin CTF Finance Centre","points":85,"source":"editorial"},
   {"name":"Guangzhou International Finance Center","points":85,"source":"editorial"},
   {"name":"Kingkey 100","points":85,"aliases":["KK100"],"source":"editorial"},
-  {"name":"One57","points":85,"source":"editorial"},
+  {"name":"One57","points":60,"source":"editorial"},
   {"name":"One Chicago","points":85,"source":"editorial"},
   {"name":"Vista Tower","points":85,"aliases":["St Regis Chicago"],"source":"editorial"},
   {"name":"Monadnock Building","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -6,10 +6,10 @@
  "answers": [
   {"name":"Monty Hall problem","points":10,"aliases":["Monty Hall"],"source":"editorial"},
   {"name":"Birthday paradox","points":10,"aliases":["Birthday"],"source":"editorial"},
-  {"name":"Barber paradox","points":10,"aliases":["Barber"],"source":"editorial"},
+  {"name":"Barber paradox","points":15,"aliases":["Barber"],"source":"editorial"},
   {"name":"Russell’s paradox","points":10,"aliases":["Russell"],"source":"editorial"},
   {"name":"Zeno’s paradox","points":10,"aliases":["Zeno"],"source":"editorial"},
-  {"name":"Banach Tarski paradox","points":10,"aliases":["Banach Tarski"],"source":"editorial"},
+  {"name":"Banach Tarski paradox","points":15,"aliases":["Banach Tarski"],"source":"editorial"},
   {"name":"Simpson’s paradox","points":15,"aliases":["Simpson"],"source":"editorial"},
   {"name":"Prisoner’s dilemma","points":15,"source":"editorial"},
   {"name":"Liars paradox","points":15,"aliases":["Liars"],"source":"editorial"},
@@ -49,5 +49,6 @@
   {"name":"Ellsberg paradox","points":85,"aliases":["Ellsberg"],"source":"editorial"},
   {"name":"Allais paradox","points":85,"aliases":["Allais"],"source":"editorial"},
   {"name":"Braess’s paradox","points":100,"aliases":["Braess"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

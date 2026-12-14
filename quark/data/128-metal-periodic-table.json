@@ -97,5 +97,6 @@
   {"name":"Livermorium","points":85,"aliases":["Lv"],"source":"editorial"},
   {"name":"Tennessine","points":85,"aliases":["Ts"],"source":"editorial"},
   {"name":"Indium","points":100,"aliases":["In"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

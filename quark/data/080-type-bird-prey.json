@@ -137,5 +137,6 @@
   {"name":"Tiercel","points":85,"aliases":["tercel","tercelet"],"source":"Open English WordNet"},
   {"name":"White-tailed kite","points":85,"aliases":["Elanus leucurus"],"source":"Open English WordNet"},
   {"name":"Bearded vulture","points":100,"aliases":["lammergeier","lammergeyer","Gypaetus barbatus"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -111,5 +111,6 @@
   {"name":"Accent grave","points":85,"aliases":["grave","grave accent"],"source":"editorial"},
   {"name":"Application","points":85,"aliases":["apps"],"source":"editorial"},
   {"name":"SysRq","points":100,"aliases":["system request"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

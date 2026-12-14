@@ -149,5 +149,6 @@
   {"name":"Vanadium steel","points":85,"source":"Open English WordNet"},
   {"name":"White metal","points":85,"aliases":["bearing metal"],"source":"Open English WordNet"},
   {"name":"Tumbaga","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -10,7 +10,7 @@
   {"name":"Android","points":15,"source":"editorial"},
   {"name":"iOS","points":30,"source":"editorial"},
   {"name":"Ubuntu","points":30,"source":"editorial"},
-  {"name":"Unix","points":30,"source":"editorial"},
+  {"name":"Unix","points":15,"source":"editorial"},
   {"name":"Chrome OS","points":30,"aliases":["ChromeOS Flex"],"source":"editorial"},
   {"name":"DOS","points":30,"aliases":["MS DOS"],"source":"editorial"},
   {"name":"Debian","points":30,"source":"editorial"},
@@ -18,7 +18,7 @@
   {"name":"Windows 11","points":30,"source":"editorial"},
   {"name":"Windows XP","points":30,"source":"editorial"},
   {"name":"Windows 7","points":30,"source":"editorial"},
-  {"name":"Kali Linux","points":30,"aliases":["Kali"],"source":"editorial"},
+  {"name":"Kali Linux","points":60,"aliases":["Kali"],"source":"editorial"},
   {"name":"Fedora","points":60,"source":"editorial"},
   {"name":"Arch Linux","points":60,"aliases":["Arch"],"source":"editorial"},
   {"name":"FreeBSD","points":60,"source":"editorial"},
@@ -131,5 +131,6 @@
   {"name":"OS 9","points":85,"source":"editorial"},
   {"name":"Windows 2000 Professional","points":85,"source":"editorial"},
   {"name":"Haiku","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

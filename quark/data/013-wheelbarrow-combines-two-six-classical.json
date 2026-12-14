@@ -10,5 +10,6 @@
   {"name":"Inclined plane","points":60,"aliases":["ramp"],"source":"editorial"},
   {"name":"Wedge","points":85,"source":"editorial"},
   {"name":"Screw","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

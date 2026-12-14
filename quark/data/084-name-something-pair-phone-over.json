@@ -113,5 +113,6 @@
   {"name":"Coffee maker","points":85,"source":"editorial"},
   {"name":"Weather station","points":85,"source":"editorial"},
   {"name":"Bicycle tire pressure sensor","points":100,"aliases":["tire pressure sensor","bike tire pressure sensor","tyre pressure sensor"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

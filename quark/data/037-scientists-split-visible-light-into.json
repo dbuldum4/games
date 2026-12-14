@@ -5,11 +5,12 @@
  "fact": "Visible light forms a continuous spectrum. Newton divided it into seven color bands, including indigo.",
  "answers": [
   {"name":"Red","points":10,"source":"editorial"},
-  {"name":"Blue","points":10,"source":"editorial"},
-  {"name":"Indigo","points":15,"source":"editorial"},
-  {"name":"Green","points":30,"source":"editorial"},
-  {"name":"Yellow","points":60,"source":"editorial"},
-  {"name":"Orange","points":85,"source":"editorial"},
+  {"name":"Blue","points":15,"source":"editorial"},
+  {"name":"Indigo","points":30,"source":"editorial"},
+  {"name":"Green","points":15,"source":"editorial"},
+  {"name":"Yellow","points":10,"source":"editorial"},
+  {"name":"Orange","points":10,"source":"editorial"},
   {"name":"Violet","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -125,5 +125,6 @@
   {"name":"OSCAR","points":85,"source":"editorial"},
   {"name":"DTLS","points":85,"source":"editorial"},
   {"name":"Gemini","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

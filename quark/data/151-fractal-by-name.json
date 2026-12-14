@@ -8,16 +8,16 @@
   {"name":"Julia set","points":10,"aliases":["Julia"],"source":"editorial"},
   {"name":"Sierpinski triangle","points":10,"aliases":["Sierpinski gasket"],"source":"editorial"},
   {"name":"Koch snowflake","points":10,"source":"editorial"},
-  {"name":"Koch curve","points":10,"source":"editorial"},
-  {"name":"Cantor set","points":10,"aliases":["Cantor"],"source":"editorial"},
+  {"name":"Koch curve","points":15,"source":"editorial"},
+  {"name":"Cantor set","points":15,"aliases":["Cantor"],"source":"editorial"},
   {"name":"Menger sponge","points":15,"source":"editorial"},
   {"name":"Sierpinski carpet","points":15,"source":"editorial"},
   {"name":"Dragon curve","points":15,"aliases":["Heighway dragon"],"source":"editorial"},
   {"name":"Barnsley fern","points":15,"source":"editorial"},
   {"name":"Hilbert curve","points":15,"source":"editorial"},
   {"name":"Peano curve","points":15,"source":"editorial"},
-  {"name":"Apollonian gasket","points":15,"source":"editorial"},
-  {"name":"Newton fractal","points":15,"aliases":["Newton"],"source":"editorial"},
+  {"name":"Apollonian gasket","points":30,"source":"editorial"},
+  {"name":"Newton fractal","points":30,"aliases":["Newton"],"source":"editorial"},
   {"name":"Burning Ship fractal","points":30,"aliases":["Burning Ship"],"source":"editorial"},
   {"name":"Pythagoras tree","points":30,"source":"editorial"},
   {"name":"Lévy C curve","points":30,"source":"editorial"},
@@ -48,5 +48,6 @@
   {"name":"Box fractal","points":85,"aliases":["Box"],"source":"editorial"},
   {"name":"Haferman carpet","points":85,"source":"editorial"},
   {"name":"Blancmange curve","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

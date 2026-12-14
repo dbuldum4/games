@@ -9,5 +9,6 @@
   {"name":"Tetrahedron","points":30,"aliases":["regular tetrahedron"],"source":"editorial"},
   {"name":"Octahedron","points":30,"aliases":["regular octahedron"],"source":"editorial"},
   {"name":"Icosahedron","points":100,"aliases":["regular icosahedron"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

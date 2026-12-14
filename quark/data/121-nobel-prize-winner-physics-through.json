@@ -17,8 +17,8 @@
   {"name":"Roger Penrose","points":15,"aliases":["Penrose"],"source":"editorial"},
   {"name":"Geoffrey Hinton","points":15,"aliases":["Geoff Hinton","Hinton"],"source":"editorial"},
   {"name":"John Hopfield","points":15,"aliases":["Hopfield"],"source":"editorial"},
-  {"name":"Max Born","points":15,"aliases":["Born"],"source":"editorial"},
-  {"name":"James Chadwick","points":15,"aliases":["Chadwick"],"source":"editorial"},
+  {"name":"Max Born","points":30,"aliases":["Born"],"source":"editorial"},
+  {"name":"James Chadwick","points":30,"aliases":["Chadwick"],"source":"editorial"},
   {"name":"Wilhelm Röntgen","points":15,"aliases":["Röntgen"],"source":"editorial"},
   {"name":"JJ Thomson","points":30,"source":"editorial"},
   {"name":"Hideki Yukawa","points":30,"aliases":["Yukawa"],"source":"editorial"},
@@ -238,5 +238,6 @@
   {"name":"Yoichiro Nambu","points":85,"aliases":["Nambu"],"source":"editorial"},
   {"name":"Zhores I. Alferov","points":85,"aliases":["Zhores Alferov","Alferov"],"source":"editorial"},
   {"name":"Maria Goeppert Mayer","points":100,"aliases":["Mayer","Maria Mayer"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

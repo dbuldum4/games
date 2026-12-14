@@ -9,7 +9,7 @@
   {"name":"Cirrus","points":10,"aliases":["cirrus cloud"],"source":"editorial"},
   {"name":"Cumulonimbus","points":10,"aliases":["cumulonimbus cloud","thundercloud"],"source":"editorial"},
   {"name":"Nimbus","points":10,"aliases":["nimbus cloud","rain cloud"],"source":"editorial"},
-  {"name":"Altocumulus","points":10,"aliases":["altocumulus cloud"],"source":"editorial"},
+  {"name":"Altocumulus","points":15,"aliases":["altocumulus cloud"],"source":"editorial"},
   {"name":"Altostratus","points":15,"aliases":["altostratus cloud"],"source":"editorial"},
   {"name":"Stratocumulus","points":15,"source":"editorial"},
   {"name":"Cirrostratus","points":15,"aliases":["cirrostratus cloud"],"source":"editorial"},
@@ -57,5 +57,6 @@
   {"name":"Storm cloud","points":85,"aliases":["Storm"],"source":"Open English WordNet"},
   {"name":"Thunderhead","points":85,"source":"Open English WordNet"},
   {"name":"Kelvin Helmholtz","points":100,"aliases":["fluctus"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

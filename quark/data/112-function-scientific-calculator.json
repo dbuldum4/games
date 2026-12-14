@@ -78,5 +78,6 @@
   {"name":"Arcsecant","points":85,"source":"editorial"},
   {"name":"Binomial distribution","points":85,"source":"editorial"},
   {"name":"Gamma function","points":100,"aliases":["Gamma"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

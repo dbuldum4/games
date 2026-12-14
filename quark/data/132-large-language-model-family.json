@@ -28,8 +28,8 @@
   {"name":"Kimi","points":30,"source":"editorial"},
   {"name":"Code Llama","points":30,"source":"editorial"},
   {"name":"MiniMax","points":30,"source":"editorial"},
-  {"name":"MusicGen","points":30,"source":"editorial"},
-  {"name":"Whisper","points":30,"source":"editorial"},
+  {"name":"MusicGen","points":85,"source":"editorial"},
+  {"name":"Whisper","points":85,"source":"editorial"},
   {"name":"Yi","points":60,"source":"editorial"},
   {"name":"DBRX","points":60,"source":"editorial"},
   {"name":"OLMo","points":60,"source":"editorial"},
@@ -230,5 +230,6 @@
   {"name":"Zamba2","points":85,"source":"editorial"},
   {"name":"ZAYA","points":85,"source":"editorial"},
   {"name":"Cerebras-GPT","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

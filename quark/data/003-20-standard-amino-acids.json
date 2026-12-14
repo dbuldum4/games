@@ -24,5 +24,6 @@
   {"name":"Threonine","points":85,"aliases":["Thr","T"],"source":"editorial"},
   {"name":"Histidine","points":85,"aliases":["His","H"],"source":"editorial"},
   {"name":"Asparagine","points":100,"aliases":["Asn","N"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

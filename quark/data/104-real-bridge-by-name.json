@@ -70,7 +70,7 @@
   {"name":"Pont des Arts","points":85,"source":"editorial"},
   {"name":"Ponte Sant Angelo","points":85,"source":"editorial"},
   {"name":"Helix Bridge","points":85,"aliases":["Helix"],"source":"editorial"},
-  {"name":"Humber Bridge","points":85,"aliases":["humber"],"source":"editorial"},
+  {"name":"Humber Bridge","points":60,"aliases":["humber"],"source":"editorial"},
   {"name":"Tay Bridge","points":85,"aliases":["tay"],"source":"editorial"},
   {"name":"Forth Road Bridge","points":85,"aliases":["forthroad"],"source":"editorial"},
   {"name":"Queensferry Crossing","points":85,"source":"editorial"},
@@ -111,5 +111,6 @@
   {"name":"New River Gorge Bridge","points":85,"aliases":["newrivergorge"],"source":"editorial"},
   {"name":"London Bridge Arizona","points":85,"source":"editorial"},
   {"name":"Gateshead Millennium Bridge","points":100,"aliases":["gatesheadmillennium","Gateshead tilt bridge","gatesheadtilt"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

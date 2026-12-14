@@ -85,5 +85,6 @@
   {"name":"Wind turbine","points":85,"source":"Open English WordNet"},
   {"name":"Wiper motor","points":85,"source":"Open English WordNet"},
   {"name":"Homopolar motor","points":100,"aliases":["Homopolar"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -10,10 +10,10 @@
   {"name":"body","points":10,"source":"editorial"},
   {"name":"head","points":10,"source":"editorial"},
   {"name":"h1","points":10,"source":"editorial"},
-  {"name":"canvas","points":15,"source":"editorial"},
-  {"name":"a","points":30,"source":"editorial"},
-  {"name":"img","points":30,"source":"editorial"},
-  {"name":"span","points":30,"source":"editorial"},
+  {"name":"canvas","points":30,"source":"editorial"},
+  {"name":"a","points":15,"source":"editorial"},
+  {"name":"img","points":15,"source":"editorial"},
+  {"name":"span","points":15,"source":"editorial"},
   {"name":"button","points":30,"source":"editorial"},
   {"name":"br","points":30,"source":"editorial"},
   {"name":"title","points":30,"source":"editorial"},
@@ -90,7 +90,7 @@
   {"name":"progress","points":60,"source":"editorial"},
   {"name":"output","points":60,"source":"editorial"},
   {"name":"picture","points":60,"source":"editorial"},
-  {"name":"svg","points":60,"source":"editorial"},
+  {"name":"svg","points":30,"source":"editorial"},
   {"name":"math","points":60,"source":"editorial"},
   {"name":"col","points":85,"source":"editorial"},
   {"name":"colgroup","points":85,"source":"editorial"},
@@ -119,5 +119,6 @@
   {"name":"rp","points":85,"source":"editorial"},
   {"name":"selectedcontent","points":85,"source":"editorial"},
   {"name":"wbr","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

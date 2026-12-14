@@ -8,9 +8,9 @@
   {"name":"Centi","points":10,"source":"editorial"},
   {"name":"Milli","points":10,"source":"editorial"},
   {"name":"Nano","points":15,"source":"editorial"},
-  {"name":"Mega","points":30,"source":"editorial"},
-  {"name":"Giga","points":30,"source":"editorial"},
-  {"name":"Micro","points":30,"source":"editorial"},
+  {"name":"Mega","points":15,"source":"editorial"},
+  {"name":"Giga","points":15,"source":"editorial"},
+  {"name":"Micro","points":15,"source":"editorial"},
   {"name":"Tera","points":30,"source":"editorial"},
   {"name":"Deci","points":30,"source":"editorial"},
   {"name":"Deca","points":30,"aliases":["Deka"],"source":"editorial"},
@@ -28,5 +28,6 @@
   {"name":"Quetta","points":85,"source":"editorial"},
   {"name":"Ronto","points":85,"source":"editorial"},
   {"name":"Quecto","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

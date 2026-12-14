@@ -75,5 +75,6 @@
   {"name":"Mixture","points":85,"source":"editorial"},
   {"name":"Negative exponential","points":85,"source":"editorial"},
   {"name":"Wigner semicircle","points":100,"aliases":["semicircle law"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

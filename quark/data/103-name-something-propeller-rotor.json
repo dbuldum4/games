@@ -71,7 +71,7 @@
   {"name":"Scuba scooter","points":85,"source":"editorial"},
   {"name":"Submersible","points":85,"source":"editorial"},
   {"name":"Personal watercraft","points":85,"source":"editorial"},
-  {"name":"Jet ski","points":85,"source":"editorial"},
+  {"name":"Jet ski","points":60,"source":"editorial"},
   {"name":"Snowblower","points":85,"source":"editorial"},
   {"name":"Leaf blower","points":85,"source":"editorial"},
   {"name":"Compressor","points":85,"source":"editorial"},
@@ -100,5 +100,6 @@
   {"name":"Rubber band airplane","points":85,"source":"editorial"},
   {"name":"Propeller hat","points":85,"source":"editorial"},
   {"name":"Ingenuity","points":100,"aliases":["Mars helicopter"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

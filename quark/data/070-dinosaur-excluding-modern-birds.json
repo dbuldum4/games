@@ -162,5 +162,6 @@
   {"name":"Titanosaur","points":85,"aliases":["titanosaurian"],"source":"Open English WordNet"},
   {"name":"Trachodon","points":85,"aliases":["trachodont"],"source":"Open English WordNet"},
   {"name":"Therizinosaurus","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

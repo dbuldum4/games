@@ -9,8 +9,8 @@
   {"name":"iMovie","points":10,"source":"editorial"},
   {"name":"Canva","points":10,"source":"editorial"},
   {"name":"Paint","points":15,"aliases":["MS Paint"],"source":"editorial"},
-  {"name":"Premiere Pro","points":30,"aliases":["Premiere","Adobe Premiere Pro"],"source":"editorial"},
-  {"name":"Lightroom","points":30,"aliases":["Adobe Lightroom"],"source":"editorial"},
+  {"name":"Premiere Pro","points":15,"aliases":["Premiere","Adobe Premiere Pro"],"source":"editorial"},
+  {"name":"Lightroom","points":15,"aliases":["Adobe Lightroom"],"source":"editorial"},
   {"name":"DaVinci Resolve","points":30,"aliases":["Resolve"],"source":"editorial"},
   {"name":"Final Cut Pro","points":30,"aliases":["Final Cut"],"source":"editorial"},
   {"name":"GIMP","points":30,"source":"editorial"},
@@ -59,7 +59,7 @@
   {"name":"Keynote","points":60,"source":"editorial"},
   {"name":"ImageMagick","points":85,"source":"editorial"},
   {"name":"GraphicsMagick","points":85,"source":"editorial"},
-  {"name":"Pixelmator","points":85,"source":"editorial"},
+  {"name":"Pixelmator","points":60,"source":"editorial"},
   {"name":"Pixelmator Pro","points":85,"source":"editorial"},
   {"name":"Adobe Camera Raw","points":85,"source":"editorial"},
   {"name":"ACDSee","points":85,"source":"editorial"},
@@ -72,11 +72,11 @@
   {"name":"PhotoDirector","points":85,"source":"editorial"},
   {"name":"Preview","points":85,"source":"editorial"},
   {"name":"Affinity Designer","points":85,"source":"editorial"},
-  {"name":"Inkscape","points":85,"source":"editorial"},
+  {"name":"Inkscape","points":60,"source":"editorial"},
   {"name":"PaintShop Pro","points":85,"source":"editorial"},
   {"name":"CorelDRAW","points":85,"source":"editorial"},
   {"name":"XnView","points":85,"source":"editorial"},
-  {"name":"IrfanView","points":85,"source":"editorial"},
+  {"name":"IrfanView","points":60,"source":"editorial"},
   {"name":"Magix Movie Edit Pro","points":85,"source":"editorial"},
   {"name":"VideoPad","points":85,"source":"editorial"},
   {"name":"VideoStudio","points":85,"source":"editorial"},
@@ -108,5 +108,6 @@
   {"name":"QuickTime","points":85,"source":"editorial"},
   {"name":"HandBrake","points":85,"source":"editorial"},
   {"name":"FFmpeg","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

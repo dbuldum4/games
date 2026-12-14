@@ -92,9 +92,9 @@
   {"name":"Deep Space 1","points":85,"source":"editorial"},
   {"name":"ISEE 3","points":85,"source":"editorial"},
   {"name":"Genesis","points":85,"source":"editorial"},
-  {"name":"SOHO","points":85,"source":"editorial"},
+  {"name":"SOHO","points":60,"source":"editorial"},
   {"name":"Solar Orbiter","points":85,"source":"editorial"},
-  {"name":"Gaia","points":85,"source":"editorial"},
+  {"name":"Gaia","points":60,"source":"editorial"},
   {"name":"Euclid","points":85,"source":"editorial"},
   {"name":"TESS","points":85,"source":"editorial"},
   {"name":"WISE","points":85,"source":"editorial"},
@@ -105,7 +105,7 @@
   {"name":"COBE","points":85,"source":"editorial"},
   {"name":"IRAS","points":85,"source":"editorial"},
   {"name":"Akatsuki","points":85,"source":"editorial"},
-  {"name":"Hayabusa2","points":85,"source":"editorial"},
+  {"name":"Hayabusa2","points":60,"source":"editorial"},
   {"name":"Luna 2","points":85,"source":"editorial"},
   {"name":"Luna 3","points":85,"source":"editorial"},
   {"name":"Luna 9","points":85,"source":"editorial"},
@@ -193,5 +193,6 @@
   {"name":"ACE","points":85,"source":"editorial"},
   {"name":"Cassini Huygens","points":85,"source":"editorial"},
   {"name":"Hayabusa","points":100,"aliases":["Hayabusa 1"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

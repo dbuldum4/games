@@ -13,5 +13,6 @@
   {"name":"Cheetah","points":85,"source":"editorial"},
   {"name":"Puma","points":85,"source":"editorial"},
   {"name":"Panther","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -14,5 +14,6 @@
   {"name":"Tungsten","points":60,"aliases":["W"],"source":"editorial"},
   {"name":"Tin","points":85,"aliases":["Sn"],"source":"editorial"},
   {"name":"Antimony","points":100,"aliases":["Sb"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

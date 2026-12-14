@@ -24,5 +24,6 @@
   {"name":"Quetta","points":85,"aliases":["QB"],"source":"editorial"},
   {"name":"Robi","points":85,"aliases":["RiB"],"source":"editorial"},
   {"name":"Quebi","points":100,"aliases":["QiB"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -32,10 +32,10 @@
   {"name":"Clapper bridge","points":60,"aliases":["clapper"],"source":"editorial"},
   {"name":"Slab bridge","points":60,"aliases":["slab"],"source":"editorial"},
   {"name":"Rigid frame bridge","points":60,"aliases":["rigidframe"],"source":"editorial"},
-  {"name":"Rope bridge","points":60,"aliases":["Rope"],"source":"editorial"},
+  {"name":"Rope bridge","points":30,"aliases":["Rope"],"source":"editorial"},
   {"name":"Trestle bridge","points":60,"aliases":["trestle"],"source":"editorial"},
-  {"name":"Footbridge","points":60,"aliases":["Foot","overcrossing"],"source":"editorial"},
-  {"name":"Covered bridge","points":60,"aliases":["covered"],"source":"editorial"},
+  {"name":"Footbridge","points":30,"aliases":["Foot","overcrossing"],"source":"editorial"},
+  {"name":"Covered bridge","points":30,"aliases":["covered"],"source":"editorial"},
   {"name":"Lattice truss bridge","points":85,"aliases":["latticetruss"],"source":"editorial"},
   {"name":"King post bridge","points":85,"aliases":["kingpost"],"source":"editorial"},
   {"name":"Queen post bridge","points":85,"aliases":["queenpost","queen post truss"],"source":"editorial"},
@@ -110,5 +110,6 @@
   {"name":"Steel arch bridge","points":85,"source":"Open English WordNet"},
   {"name":"Toll bridge","points":85,"source":"Open English WordNet"},
   {"name":"Living root bridge","points":100,"aliases":["livingroot"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

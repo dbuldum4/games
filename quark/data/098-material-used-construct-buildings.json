@@ -178,5 +178,6 @@
   {"name":"Voussoir","points":85,"source":"Open English WordNet"},
   {"name":"Wattle and daub","points":85,"source":"Open English WordNet"},
   {"name":"Hempcrete","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

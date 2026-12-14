@@ -10,5 +10,6 @@
   {"name":"Volt","points":60,"aliases":["V","volts"],"source":"editorial"},
   {"name":"Ampere","points":85,"aliases":["amp","amps","amperes","a","milliamp","milliampere","milliamps","milliamperes","mA"],"source":"editorial"},
   {"name":"Ohm","points":100,"aliases":["ohms","Ω"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -29,5 +29,6 @@
   {"name":"Trapezoid","points":85,"source":"editorial"},
   {"name":"Triquetrum","points":85,"aliases":["triquetral"],"source":"editorial"},
   {"name":"Pisiform","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

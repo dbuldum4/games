@@ -10,5 +10,6 @@
   {"name":"Columbia","points":60,"source":"editorial"},
   {"name":"Atlantis","points":85,"source":"editorial"},
   {"name":"Endeavour","points":100,"aliases":["Endeavor"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

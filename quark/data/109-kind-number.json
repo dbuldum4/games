@@ -108,5 +108,6 @@
   {"name":"Centered square","points":85,"source":"editorial"},
   {"name":"Regular","points":85,"source":"editorial"},
   {"name":"Vampire number","points":100,"aliases":["vampire"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

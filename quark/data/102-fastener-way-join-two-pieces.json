@@ -164,5 +164,6 @@
   {"name":"Treenail","points":85,"source":"Open English WordNet"},
   {"name":"Wrist pin","points":85,"source":"Open English WordNet"},
   {"name":"Chicago screw","points":100,"aliases":["binding post","sex bolt"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

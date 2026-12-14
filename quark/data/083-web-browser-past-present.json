@@ -16,7 +16,7 @@
   {"name":"Chromium","points":30,"source":"editorial"},
   {"name":"Netscape","points":30,"aliases":["Netscape Navigator"],"source":"editorial"},
   {"name":"Vivaldi","points":60,"source":"editorial"},
-  {"name":"Arc","points":60,"source":"editorial"},
+  {"name":"Arc","points":30,"source":"editorial"},
   {"name":"Opera GX","points":60,"source":"editorial"},
   {"name":"Opera Mini","points":60,"source":"editorial"},
   {"name":"Samsung Internet","points":60,"source":"editorial"},
@@ -32,7 +32,7 @@
   {"name":"Orion","points":60,"source":"editorial"},
   {"name":"Firefox Developer Edition","points":60,"source":"editorial"},
   {"name":"LibreWolf","points":85,"source":"editorial"},
-  {"name":"Pale Moon","points":85,"source":"editorial"},
+  {"name":"Pale Moon","points":60,"source":"editorial"},
   {"name":"SeaMonkey","points":85,"source":"editorial"},
   {"name":"Konqueror","points":85,"source":"editorial"},
   {"name":"GNOME Web","points":85,"aliases":["Epiphany"],"source":"editorial"},
@@ -56,7 +56,7 @@
   {"name":"Cent Browser","points":85,"aliases":["cent"],"source":"editorial"},
   {"name":"Iridium Browser","points":85,"aliases":["Iridium"],"source":"editorial"},
   {"name":"Floorp","points":85,"source":"editorial"},
-  {"name":"Zen Browser","points":85,"aliases":["Zen"],"source":"editorial"},
+  {"name":"Zen Browser","points":60,"aliases":["Zen"],"source":"editorial"},
   {"name":"Thorium","points":85,"source":"editorial"},
   {"name":"qutebrowser","points":85,"aliases":["qute"],"source":"editorial"},
   {"name":"Min Browser","points":85,"aliases":["min"],"source":"editorial"},
@@ -87,5 +87,6 @@
   {"name":"BlackBerry Browser","points":85,"aliases":["BlackBerry"],"source":"editorial"},
   {"name":"Amaya","points":85,"source":"editorial"},
   {"name":"Lynx","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

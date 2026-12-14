@@ -92,5 +92,6 @@
   {"name":"Wormian bone","points":85,"aliases":["sutural bone","wormian"],"source":"Open English WordNet"},
   {"name":"Zygoma","points":85,"aliases":["zygomatic arch","arcus zygomaticus"],"source":"Open English WordNet"},
   {"name":"Pisiform","points":100,"aliases":["pisiform bone","os pisiforme"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

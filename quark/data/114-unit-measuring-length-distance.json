@@ -115,5 +115,6 @@
   {"name":"Two-line great primer","points":85,"source":"Open English WordNet"},
   {"name":"Vara","points":85,"source":"Open English WordNet"},
   {"name":"Smoot","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

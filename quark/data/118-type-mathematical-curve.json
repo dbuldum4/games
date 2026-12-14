@@ -79,5 +79,6 @@
   {"name":"Cornu spiral","points":85,"source":"editorial"},
   {"name":"Catmull Rom spline","points":85,"source":"editorial"},
   {"name":"Witch of Agnesi","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

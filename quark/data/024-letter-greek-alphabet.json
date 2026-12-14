@@ -28,5 +28,6 @@
   {"name":"Omicron","points":85,"aliases":["ο"],"source":"editorial"},
   {"name":"Iota","points":85,"aliases":["ι"],"source":"editorial"},
   {"name":"Upsilon","points":100,"aliases":["υ"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }
