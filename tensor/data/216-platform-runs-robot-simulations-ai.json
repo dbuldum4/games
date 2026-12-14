@@ -48,9 +48,9 @@
   {"name":"Flightmare","points":60,"source":"registry"},
   {"name":"FlightGear","points":60,"source":"registry"},
   {"name":"MetaWorld","points":60,"source":"registry"},
-  {"name":"RoboCasa","points":60,"source":"registry"},
-  {"name":"GraspIt","points":60,"source":"registry"},
-  {"name":"OmniGibson","points":60,"source":"registry"},
+  {"name":"RoboCasa","points":85,"source":"registry"},
+  {"name":"GraspIt","points":85,"source":"registry"},
+  {"name":"OmniGibson","points":85,"source":"registry"},
   {"name":"ManiSkill","points":100,"source":"editorial"}
  ],
  "reviewed": "2026-12-14"

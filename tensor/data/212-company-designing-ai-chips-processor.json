@@ -35,9 +35,9 @@
   {"name":"VeriSilicon","points":60,"source":"registry"},
   {"name":"Amlogic","points":60,"source":"registry"},
   {"name":"NXP","points":30,"source":"registry"},
-  {"name":"Sanechips","points":60,"source":"registry"},
+  {"name":"Sanechips","points":85,"source":"registry"},
   {"name":"Alibaba T Head","points":60,"source":"registry"},
-  {"name":"Semidrive","points":60,"source":"registry"},
+  {"name":"Semidrive","points":85,"source":"registry"},
   {"name":"Bitmain","points":60,"source":"registry"},
   {"name":"Baidu","points":60,"source":"registry"},
   {"name":"Ambarella","points":60,"source":"registry"},
@@ -54,8 +54,8 @@
   {"name":"Analog Devices","points":30,"source":"registry"},
   {"name":"Alif Semiconductor","points":60,"source":"registry"},
   {"name":"Syntiant","points":60,"source":"registry"},
-  {"name":"Gyrfalcon Technology","points":60,"source":"registry"},
-  {"name":"Eta Compute","points":60,"source":"registry"},
+  {"name":"Gyrfalcon Technology","points":85,"source":"registry"},
+  {"name":"Eta Compute","points":85,"source":"registry"},
   {"name":"CEVA","points":100,"source":"editorial"}
  ],
  "reviewed": "2026-12-14"
