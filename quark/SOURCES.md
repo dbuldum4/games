@@ -4,16 +4,17 @@ Every round scores guesses locally against the same published snapshot. Daily an
 
 ## Preparing a release
 
-From the repo root with Python 3.10+, PyYAML and Node installed, run
+Answers live in [data/](data), one JSON file per prompt. [index.html](index.html) is generated from them and [page.html](page.html). See [tools/README.md](../tools/README.md) for the file format and the full workflow. From the repo root with Python 3.10+, PyYAML and Node installed, run
 
     python quark/prepare.py --report review.json
+    node tools/trivia.cjs build quark
     node quark/check.cjs
 
-The script reads the pinned revisions in [inputs.json](inputs.json) and replaces the prepared catalog in [index.html](index.html). To replay a snapshot without downloads, add `--offline DIR` and put each raw input in DIR under its manifest key. The report is for review and stays out of the game.
+The script reads the pinned revisions in [inputs.json](inputs.json) and merges new names and spellings into the data files. To replay a snapshot without downloads, add `--offline DIR` and put each raw input in DIR under its manifest key. The report is for review and stays out of the game.
 
-Start with the question's scope. For a new category, choose a relevant registry or a specific dictionary sense in [prepare.py](prepare.py). Check the report for missing branches, ambiguous abbreviations, near duplicates and terms outside that scope. Record additional names, tiers and aliases in [curation.json](curation.json) using `Name~alias~another alias`. Put unwanted imports in [exclude.json](exclude.json). To refresh a source, update its revision, rebuild, review the changes and commit the inputs and generated HTML together.
+Start with the question's scope. For a new category, choose a relevant registry or a specific dictionary sense in [prepare.py](prepare.py). Check the report for missing branches, ambiguous abbreviations, near duplicates and terms outside that scope. Edit names, points and aliases directly in the prompt's data file. Put unwanted imports in [exclude.json](exclude.json) so the next run doesn't add them back. To refresh a source, update its revision, run the script, review the diff of the data files and commit the inputs, data and generated HTML together.
 
-Existing answers keep their scores. Editorial entries take priority over imports. A common-word list helps assign tiers to new ordinary words. Other imports default to 85 points. Aliases use the canonical score. Each category retains one 100-point answer.
+Existing answers keep their points when sources are refreshed. New imports default to 85 points, or to a guess from a common-word list for ordinary words. Aliases score as their answer. Each prompt keeps one 100-point answer. Points follow the rubric in [tools/README.md](../tools/README.md).
 
 ## Data credits
 

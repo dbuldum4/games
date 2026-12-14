@@ -4,7 +4,10 @@
 //   node tools/trivia.cjs build [quark|tensor]     data/*.json + page.html -> index.html
 //   node tools/trivia.cjs build --check            fail if an index.html is out of date
 //
-// See tools/README.md for the data format and the curation workflow.
+//   node tools/trivia.cjs review quark --next 10    prompts to tier next (see README)
+//   node tools/trivia.cjs set quark 79 60 Laki      move answers to a points level
+//
+// See tools/README.md for the data format, the tier rubric and the curation workflow.
 const fs=require('fs'),path=require('path')
 const ROOT=path.resolve(__dirname,'..')
 const GAMES=['quark','tensor']
@@ -101,10 +104,76 @@ function build(args){
  if(stale)process.exitCode=1
 }
 
-module.exports={ROOT,GAMES,POINTS,engine,readPrompts,writePrompt,validate,compile}
+// Signs that a prompt's points need a look against the rubric in tools/README.md.
+function spreadWarnings(p){
+ const n=p.answers.filter(a=>a.points!==100).length,count=pts=>p.answers.filter(a=>a.points===pts).length
+ const out=[]
+ if(!count(10))out.push('no 10-point answers')
+ if(count(10)>Math.max(8,n*0.15))out.push(count(10)+' answers at 10 points (crowd favorites should be few)')
+ const imported=p.answers.filter(a=>a.points===85&&a.source!=='editorial').length
+ if(!p.reviewed&&n>=40&&imported>n*0.5)out.push(imported+' imported answers sit at the 85-point default; promote the well-known ones')
+ return out
+}
+
+// Print prompts for a tier review, compactly enough for an agent run to read.
+//   review quark --next 10      the next unreviewed prompts, lowest id first
+//   review quark --prompt 79    one prompt
+//   review quark --stale        every prompt with spread warnings
+//   review quark --done 79 80   record today as the review date
+function review(args){
+ const game=args.find(a=>GAMES.includes(a))
+ if(!game)throw Error('Usage: node tools/trivia.cjs review quark|tensor [--next N | --prompt ID | --stale | --done ID...]')
+ const prompts=readPrompts(game).sort((a,b)=>a.id-b.id),at=f=>args.indexOf(f)
+ if(at('--done')>=0){
+  const ids=new Set(args.slice(at('--done')+1).map(Number)),today=new Date().toISOString().slice(0,10)
+  for(const p of prompts)if(ids.has(p.id)){p.reviewed=today;writePrompt(p);console.log('Reviewed',game,p.id,p.title)}
+  return
+ }
+ let chosen
+ if(at('--prompt')>=0)chosen=prompts.filter(p=>p.id===Number(args[at('--prompt')+1]))
+ else if(at('--stale')>=0)chosen=prompts.filter(p=>spreadWarnings(p).length)
+ else{
+  const todo=prompts.filter(p=>!p.reviewed)
+  console.log(todo.length+' of '+prompts.length+' '+game+' prompts not yet reviewed.\n')
+  chosen=todo.slice(0,Number(args[at('--next')+1])||5)
+ }
+ for(const p of chosen){
+  console.log('## '+p.id+' '+p.title+'  ('+p.file+(p.reviewed?', reviewed '+p.reviewed:'')+')')
+  for(const w of spreadWarnings(p))console.log('! '+w)
+  for(const pts of POINTS){
+   const names=p.answers.filter(a=>a.points===pts).map(a=>a.name+(a.source==='editorial'?'':'*'))
+   if(names.length)console.log(pts+' ('+names.length+'): '+names.join(', '))
+  }
+  console.log('')
+ }
+ console.log('* imported, not hand-picked. Edit points in the data files, then run review --done <ids>.')
+}
+
+// Move answers to a points level by name or alias, without hand-editing a long file.
+//   set quark 79 60 "Nyiragongo" "Erta Ale"
+function set(args){
+ const [game,id,pts,...names]=args
+ if(!GAMES.includes(game)||!POINTS.includes(Number(pts))||!names.length)throw Error('Usage: node tools/trivia.cjs set quark|tensor ID POINTS NAME...')
+ const {clean}=engine(game),p=readPrompts(game).find(p=>p.id===Number(id))
+ if(!p)throw Error('No '+game+' prompt '+id)
+ const byForm=new Map()
+ for(const a of p.answers)for(const form of [a.name,...(a.aliases||[])])byForm.set(clean(form),a)
+ const missing=[]
+ for(const name of names){
+  const a=byForm.get(clean(name))
+  if(!a){missing.push(name);continue}
+  if(a.points===100)throw Error(a.name+' is the 100-point answer; move it by hand')
+  a.points=Number(pts)
+ }
+ if(missing.length)throw Error('Not answers to '+game+' '+id+', nothing written: '+missing.join(', '))
+ writePrompt(p)
+ console.log('Set',names.length,'answers in',game,id,'to',pts)
+}
+
+module.exports={ROOT,GAMES,POINTS,engine,readPrompts,writePrompt,validate,compile,spreadWarnings}
 if(require.main===module){
  const [cmd,...args]=process.argv.slice(2)
- const commands={build}
- if(!commands[cmd]){console.error('Usage: node tools/trivia.cjs build [quark|tensor] [--check]');process.exit(2)}
+ const commands={build,review,set}
+ if(!commands[cmd]){console.error('Usage: node tools/trivia.cjs build [quark|tensor] [--check]\n       node tools/trivia.cjs review quark|tensor [--next N | --prompt ID | --stale | --done ID...]\n       node tools/trivia.cjs set quark|tensor ID POINTS NAME...');process.exit(2)}
  try{commands[cmd](args)}catch(e){console.error(e.message);process.exitCode=1}
 }

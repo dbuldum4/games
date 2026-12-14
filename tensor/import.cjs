@@ -15,7 +15,7 @@ const {ROOT,POINTS,engine,readPrompts,writePrompt}=require('../tools/trivia.cjs'
 const args=process.argv.slice(2),offline=args.includes('--offline')?args[args.indexOf('--offline')+1]:null,dryRun=args.includes('--dry-run')
 const sources=JSON.parse(fs.readFileSync(path.join(__dirname,'sources.json'),'utf8'))
 const excluded=JSON.parse(fs.readFileSync(path.join(__dirname,'exclude.json'),'utf8'))
-const cleanKey=engine('tensor').clean
+const {clean:cleanKey,subjects}=engine('tensor')
 const spelled=new Map()
 function clean(t){const k=cleanKey(t);if(k&&!spelled.has(k))spelled.set(k,String(t).trim());return k}
 function describe(){}
@@ -29,10 +29,11 @@ const bank=prompts.map(p=>{
   tiers[hit[1]].push(a.name)
   for(const form of [a.name,...(a.aliases||[])])dict.set(clean(form),hit)
  }
- return {id:p.id,title:p.title,sub:['AI World','Models','Training','AI Lab'].indexOf(p.subject),dict,tiers}
+ return {id:p.id,title:p.title,sub:subjects.indexOf(p.subject),dict,tiers}
 })
 const before=bank.map(q=>({names:new Set(q.tiers.flat()),keys:new Set(q.dict.keys())}))
-const blocked=bank.map(q=>new Set((excluded[q.id]||[]).map(cleanKey)))
+// exclude.json: {"<prompt id>": "Name|Other name"}, as in quark/exclude.json.
+const blocked=bank.map(q=>new Set(String(excluded[q.id]||'').split('|').filter(Boolean).map(cleanKey)))
 
 // Feed adapters and category tags. Each row is [name, tags]; tags map to prompt ids.
 const catalogTags={
