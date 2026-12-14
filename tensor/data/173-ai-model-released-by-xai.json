@@ -13,10 +13,10 @@
   {"name":"Grok 3 Mini","points":60,"aliases":["xAI Grok 3 Mini"],"source":"editorial"},
   {"name":"Grok 2 Mini","points":60,"aliases":["xAI Grok 2 Mini"],"source":"editorial"},
   {"name":"Grok Imagine","points":60,"aliases":["xAI Grok Imagine"],"source":"editorial"},
-  {"name":"Grok 4 Fast","points":85,"aliases":["xAI Grok 4 Fast"],"source":"editorial"},
-  {"name":"Grok Code Fast 1","points":85,"aliases":["xAI Grok Code Fast 1"],"source":"editorial"},
-  {"name":"Grok 4 Heavy","points":85,"aliases":["xAI Grok 4 Heavy"],"source":"editorial"},
-  {"name":"Grok 1.5V","points":85,"aliases":["xAI Grok 1.5V"],"source":"editorial"},
+  {"name":"Grok 4 Fast","points":30,"aliases":["xAI Grok 4 Fast"],"source":"editorial"},
+  {"name":"Grok Code Fast 1","points":30,"aliases":["xAI Grok Code Fast 1"],"source":"editorial"},
+  {"name":"Grok 4 Heavy","points":30,"aliases":["xAI Grok 4 Heavy"],"source":"editorial"},
+  {"name":"Grok 1.5V","points":30,"aliases":["xAI Grok 1.5V"],"source":"editorial"},
   {"name":"grok-4.3","points":85,"source":"benchmark index snapshot"},
   {"name":"grok-4.6","points":85,"source":"benchmark index snapshot"},
   {"name":"grok-4-20-reasoning","points":85,"source":"benchmark index snapshot"},
@@ -72,5 +72,6 @@
   {"name":"grok_imagine_1_5","points":85,"source":"benchmark index snapshot"},
   {"name":"grok_imagine_1_5_lite","points":85,"source":"benchmark index snapshot"},
   {"name":"Aurora","points":100,"aliases":["xAI Aurora"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -16,11 +16,11 @@
   {"name":"Gemini 1.0 Pro","points":60,"aliases":["Google Gemini 1.0 Pro"],"source":"editorial"},
   {"name":"Gemini 1.5 Flash","points":60,"aliases":["Google Gemini 1.5 Flash"],"source":"editorial"},
   {"name":"Gemini 3 Pro","points":60,"aliases":["Google Gemini 3 Pro"],"source":"editorial"},
-  {"name":"Gemini 3 Flash","points":85,"aliases":["Google Gemini 3 Flash"],"source":"editorial"},
-  {"name":"Gemini 2.5 Flash Lite","points":85,"aliases":["Google Gemini 2.5 Flash Lite"],"source":"editorial"},
-  {"name":"Gemini Live","points":85,"aliases":["Google Gemini Live"],"source":"editorial"},
-  {"name":"Gemini Robotics","points":85,"aliases":["Google Gemini Robotics"],"source":"editorial"},
-  {"name":"Gemini Deep Think","points":85,"aliases":["Google Gemini Deep Think"],"source":"editorial"},
+  {"name":"Gemini 3 Flash","points":30,"aliases":["Google Gemini 3 Flash"],"source":"editorial"},
+  {"name":"Gemini 2.5 Flash Lite","points":30,"aliases":["Google Gemini 2.5 Flash Lite"],"source":"editorial"},
+  {"name":"Gemini Live","points":30,"aliases":["Google Gemini Live"],"source":"editorial"},
+  {"name":"Gemini Robotics","points":30,"aliases":["Google Gemini Robotics"],"source":"editorial"},
+  {"name":"Gemini Deep Think","points":30,"aliases":["Google Gemini Deep Think"],"source":"editorial"},
   {"name":"gemini-25-flash-image","points":85,"source":"benchmark index snapshot"},
   {"name":"gemini-3-pro-image","points":85,"source":"benchmark index snapshot"},
   {"name":"gemini-3-pro-image-preview","points":85,"source":"benchmark index snapshot"},
@@ -97,5 +97,6 @@
   {"name":"gemini-transcribe-1","points":85,"source":"benchmark index snapshot"},
   {"name":"gemini-transcribe-live-1","points":85,"source":"benchmark index snapshot"},
   {"name":"Gemini Robotics ER","points":100,"aliases":["Google Gemini Robotics ER"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

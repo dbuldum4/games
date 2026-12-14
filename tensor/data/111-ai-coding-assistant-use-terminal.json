@@ -22,12 +22,12 @@
   {"name":"Continue CLI","points":60,"aliases":["Continue"],"source":"editorial"},
   {"name":"Devin CLI","points":60,"source":"editorial"},
   {"name":"Factory Droid","points":60,"aliases":["Droid"],"source":"editorial"},
-  {"name":"Open Interpreter","points":85,"source":"editorial"},
-  {"name":"OpenClaw","points":85,"source":"editorial"},
-  {"name":"Pi","points":85,"aliases":["Pi coding agent"],"source":"editorial"},
-  {"name":"Grok CLI","points":85,"source":"editorial"},
-  {"name":"Warp","points":85,"source":"editorial"},
-  {"name":"Augment CLI","points":85,"source":"editorial"},
+  {"name":"Open Interpreter","points":60,"source":"editorial"},
+  {"name":"OpenClaw","points":60,"source":"editorial"},
+  {"name":"Pi","points":60,"aliases":["Pi coding agent"],"source":"editorial"},
+  {"name":"Grok CLI","points":60,"source":"editorial"},
+  {"name":"Warp","points":60,"source":"editorial"},
+  {"name":"Augment CLI","points":60,"source":"editorial"},
   {"name":"BBARIT","points":85,"source":"benchmark index snapshot"},
   {"name":"Rovo Dev","points":85,"source":"benchmark index snapshot"},
   {"name":"cc-code","points":85,"source":"benchmark index snapshot"},
@@ -69,8 +69,8 @@
   {"name":"GPT-5","points":85,"source":"benchmark index snapshot"},
   {"name":"outsourcerer","points":85,"source":"benchmark index snapshot"},
   {"name":"Silos","points":85,"source":"benchmark index snapshot"},
-  {"name":"Amazon Q Developer CLI","points":85,"aliases":["qdevelopercli"],"source":"benchmark index snapshot"},
-  {"name":"Mentat","points":85,"source":"benchmark index snapshot"},
+  {"name":"Amazon Q Developer CLI","points":60,"aliases":["qdevelopercli"],"source":"benchmark index snapshot"},
+  {"name":"Mentat","points":60,"source":"benchmark index snapshot"},
   {"name":"VibePod","points":85,"source":"benchmark index snapshot"},
   {"name":"AI Badger","points":85,"source":"benchmark index snapshot"},
   {"name":"Crab Code","points":85,"source":"benchmark index snapshot"},
@@ -131,5 +131,6 @@
   {"name":"Chab","points":85,"source":"benchmark index snapshot"},
   {"name":"poorcoder","points":85,"source":"benchmark index snapshot"},
   {"name":"Plandex","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

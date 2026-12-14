@@ -20,11 +20,11 @@
   {"name":"GPT-4V","points":60,"source":"editorial"},
   {"name":"GPT-5 mini","points":60,"source":"editorial"},
   {"name":"GPT-5 nano","points":60,"source":"editorial"},
-  {"name":"GPT-4.1 nano","points":85,"source":"editorial"},
-  {"name":"GPT-5 Codex","points":85,"source":"editorial"},
-  {"name":"GPT-4 32k","points":85,"source":"editorial"},
-  {"name":"GPT-3 Ada","points":85,"aliases":["Ada"],"source":"editorial"},
-  {"name":"GPT-3 Davinci","points":85,"aliases":["Davinci"],"source":"editorial"},
+  {"name":"GPT-4.1 nano","points":30,"source":"editorial"},
+  {"name":"GPT-5 Codex","points":30,"source":"editorial"},
+  {"name":"GPT-4 32k","points":30,"source":"editorial"},
+  {"name":"GPT-3 Ada","points":30,"aliases":["Ada"],"source":"editorial"},
+  {"name":"GPT-3 Davinci","points":30,"aliases":["Davinci"],"source":"editorial"},
   {"name":"gpt-6-astra","points":85,"source":"benchmark index snapshot"},
   {"name":"gpt-6-luna","points":85,"source":"benchmark index snapshot"},
   {"name":"gpt-6-sol","points":85,"source":"benchmark index snapshot"},
@@ -91,5 +91,6 @@
   {"name":"gpt-6-astra-law","points":85,"source":"benchmark index snapshot"},
   {"name":"gpt-6.2-astra-law","points":85,"source":"benchmark index snapshot"},
   {"name":"InstructGPT","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

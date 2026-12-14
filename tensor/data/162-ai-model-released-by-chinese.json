@@ -28,15 +28,15 @@
   {"name":"Janus","points":60,"source":"editorial"},
   {"name":"DeepSeek VL","points":60,"source":"editorial"},
   {"name":"Pangu","points":60,"source":"editorial"},
-  {"name":"StepFun","points":85,"source":"editorial"},
-  {"name":"Doubao","points":85,"source":"editorial"},
-  {"name":"MiniCPM","points":85,"source":"editorial"},
-  {"name":"SenseNova","points":85,"source":"editorial"},
-  {"name":"Hailuo","points":85,"source":"editorial"},
-  {"name":"ChatGLM 2","points":85,"source":"editorial"},
-  {"name":"CodeGeeX","points":85,"source":"editorial"},
+  {"name":"StepFun","points":60,"source":"editorial"},
+  {"name":"Doubao","points":60,"source":"editorial"},
+  {"name":"MiniCPM","points":60,"source":"editorial"},
+  {"name":"SenseNova","points":60,"source":"editorial"},
+  {"name":"Hailuo","points":60,"source":"editorial"},
+  {"name":"ChatGLM 2","points":60,"source":"editorial"},
+  {"name":"CodeGeeX","points":60,"source":"editorial"},
   {"name":"Emu3","points":85,"source":"editorial"},
-  {"name":"Skywork","points":85,"source":"editorial"},
+  {"name":"Skywork","points":60,"source":"editorial"},
   {"name":"deepseek-v3.2","points":85,"source":"benchmark index snapshot"},
   {"name":"deepseek-v3.2-speciale","points":85,"source":"benchmark index snapshot"},
   {"name":"deepseek-v4-pro","points":85,"source":"benchmark index snapshot"},
@@ -332,5 +332,6 @@
   {"name":"wan-2.1-t2v-720p","points":85,"source":"benchmark index snapshot"},
   {"name":"deepseek-v4.1-flash-1017-maas","points":85,"source":"benchmark index snapshot"},
   {"name":"OceanGPT","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

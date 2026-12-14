@@ -18,14 +18,14 @@
   {"name":"Command R+","points":60,"source":"editorial"},
   {"name":"Grok 3","points":60,"source":"editorial"},
   {"name":"Kimi K2","points":60,"source":"editorial"},
-  {"name":"Claude 3.5 Sonnet","points":85,"aliases":["Claude Sonnet 3.5","3.5 Sonnet","Sonnet 3.5"],"source":"editorial"},
-  {"name":"GPT-4.1","points":85,"source":"editorial"},
-  {"name":"GPT OSS","points":85,"source":"editorial"},
-  {"name":"Hermes 3","points":85,"source":"editorial"},
-  {"name":"OpenAI o3","points":85,"source":"editorial"},
-  {"name":"DeepSeek Coder","points":85,"source":"benchmark index snapshot"},
-  {"name":"Codestral","points":85,"source":"benchmark index snapshot"},
-  {"name":"Phi-4","points":85,"source":"benchmark index snapshot"},
+  {"name":"Claude 3.5 Sonnet","points":30,"aliases":["Claude Sonnet 3.5","3.5 Sonnet","Sonnet 3.5"],"source":"editorial"},
+  {"name":"GPT-4.1","points":30,"source":"editorial"},
+  {"name":"GPT OSS","points":30,"source":"editorial"},
+  {"name":"Hermes 3","points":30,"source":"editorial"},
+  {"name":"OpenAI o3","points":30,"source":"editorial"},
+  {"name":"DeepSeek Coder","points":60,"source":"benchmark index snapshot"},
+  {"name":"Codestral","points":60,"source":"benchmark index snapshot"},
+  {"name":"Phi-4","points":60,"source":"benchmark index snapshot"},
   {"name":"nova-lite-v1","points":85,"source":"benchmark index snapshot"},
   {"name":"nova-2-lite-v1","points":85,"source":"benchmark index snapshot"},
   {"name":"nova-2-pro-preview","points":85,"source":"benchmark index snapshot"},
@@ -499,5 +499,6 @@
   {"name":"mai-code-2","points":85,"source":"benchmark index snapshot"},
   {"name":"deepseek-v4.1-flash-1017-maas","points":85,"source":"benchmark index snapshot"},
   {"name":"NexusRaven","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

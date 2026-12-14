@@ -15,10 +15,10 @@
   {"name":"Ministral","points":60,"source":"editorial"},
   {"name":"Devstral","points":60,"source":"editorial"},
   {"name":"Voxtral","points":60,"source":"editorial"},
-  {"name":"Mixtral 8x22B","points":85,"source":"editorial"},
-  {"name":"Mistral Nemo","points":85,"source":"editorial"},
-  {"name":"Mathstral","points":85,"source":"editorial"},
-  {"name":"Pixtral Large","points":85,"source":"editorial"},
+  {"name":"Mixtral 8x22B","points":60,"source":"editorial"},
+  {"name":"Mistral Nemo","points":60,"source":"editorial"},
+  {"name":"Mathstral","points":60,"source":"editorial"},
+  {"name":"Pixtral Large","points":60,"source":"editorial"},
   {"name":"Mistral-7B-Instruct-v0.1","points":85,"source":"benchmark index snapshot"},
   {"name":"Mixtral-8x22B-Instruct-v0.1","points":85,"source":"benchmark index snapshot"},
   {"name":"Mixtral-8x7B-Instruct-v0.1","points":85,"source":"benchmark index snapshot"},
@@ -108,5 +108,6 @@
   {"name":"voxtral-mini-realtime","points":85,"source":"benchmark index snapshot"},
   {"name":"mistral-small-4","points":85,"source":"benchmark index snapshot"},
   {"name":"Codestral Mamba","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

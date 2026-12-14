@@ -26,14 +26,14 @@
   {"name":"CogVLM","points":60,"source":"editorial"},
   {"name":"VisualBERT","points":60,"source":"editorial"},
   {"name":"ViLT","points":60,"source":"editorial"},
-  {"name":"DeepSeek VL","points":85,"source":"editorial"},
-  {"name":"Florence 2","points":85,"source":"editorial"},
-  {"name":"MiniCPM V","points":85,"source":"editorial"},
-  {"name":"Emu","points":85,"source":"editorial"},
-  {"name":"Idefics2","points":85,"source":"editorial"},
-  {"name":"PaLI X","points":85,"source":"editorial"},
-  {"name":"OFA","points":85,"source":"editorial"},
-  {"name":"GiT","points":85,"source":"editorial"},
+  {"name":"DeepSeek VL","points":60,"source":"editorial"},
+  {"name":"Florence 2","points":60,"source":"editorial"},
+  {"name":"MiniCPM V","points":60,"source":"editorial"},
+  {"name":"Emu","points":60,"source":"editorial"},
+  {"name":"Idefics2","points":60,"source":"editorial"},
+  {"name":"PaLI X","points":60,"source":"editorial"},
+  {"name":"OFA","points":60,"source":"editorial"},
+  {"name":"GiT","points":60,"source":"editorial"},
   {"name":"nova-lite-v1","points":85,"source":"benchmark index snapshot"},
   {"name":"nova-2-lite-v1","points":85,"source":"benchmark index snapshot"},
   {"name":"nova-2-pro-preview","points":85,"source":"benchmark index snapshot"},
@@ -334,5 +334,6 @@
   {"name":"mai-code-2","points":85,"source":"benchmark index snapshot"},
   {"name":"deepseek-v4.1-flash-1017-maas","points":85,"source":"benchmark index snapshot"},
   {"name":"SmolVLM","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

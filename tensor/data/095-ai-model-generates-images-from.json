@@ -28,14 +28,14 @@
   {"name":"Chroma","points":60,"source":"editorial"},
   {"name":"Kolors","points":60,"source":"editorial"},
   {"name":"Seedream","points":60,"source":"editorial"},
-  {"name":"HunyuanImage","points":85,"source":"editorial"},
-  {"name":"Qwen Image","points":85,"source":"editorial"},
-  {"name":"MAI Image","points":85,"source":"editorial"},
-  {"name":"Ernie ViLG","points":85,"source":"editorial"},
-  {"name":"Emu","points":85,"source":"editorial"},
-  {"name":"Aurora","points":85,"source":"editorial"},
-  {"name":"Imagen 2","points":85,"source":"editorial"},
-  {"name":"Stable Diffusion 3","points":85,"source":"editorial"},
+  {"name":"HunyuanImage","points":60,"source":"editorial"},
+  {"name":"Qwen Image","points":60,"source":"editorial"},
+  {"name":"MAI Image","points":60,"source":"editorial"},
+  {"name":"Ernie ViLG","points":60,"source":"editorial"},
+  {"name":"Emu","points":60,"source":"editorial"},
+  {"name":"Aurora","points":60,"source":"editorial"},
+  {"name":"Imagen 2","points":60,"source":"editorial"},
+  {"name":"Stable Diffusion 3","points":60,"source":"editorial"},
   {"name":"flux-pro","points":85,"source":"benchmark index snapshot"},
   {"name":"flux-realism","points":85,"source":"benchmark index snapshot"},
   {"name":"gpt-image-2","points":85,"source":"benchmark index snapshot"},
@@ -206,5 +206,6 @@
   {"name":"MAI-Image-2.7-Flash","points":85,"source":"benchmark index snapshot"},
   {"name":"gemini-nano-banana-3","points":85,"source":"benchmark index snapshot"},
   {"name":"Würstchen","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

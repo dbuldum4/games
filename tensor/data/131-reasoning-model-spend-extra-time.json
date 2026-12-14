@@ -29,14 +29,14 @@
   {"name":"Claude Opus 4","points":60,"aliases":["Claude 4 Opus","Opus 4","4 Opus"],"source":"editorial"},
   {"name":"Gemini 2.5 Flash","points":60,"source":"editorial"},
   {"name":"Gemini 3 Pro","points":60,"source":"editorial"},
-  {"name":"Magistral","points":85,"aliases":["Magistral Small"],"source":"editorial"},
-  {"name":"Magistral Medium","points":85,"source":"editorial"},
-  {"name":"GLM 4.5","points":85,"source":"editorial"},
-  {"name":"MiniMax M1","points":85,"source":"editorial"},
-  {"name":"OpenAI o1 preview","points":85,"aliases":["O1-preview"],"source":"editorial"},
+  {"name":"Magistral","points":60,"aliases":["Magistral Small"],"source":"editorial"},
+  {"name":"Magistral Medium","points":60,"source":"editorial"},
+  {"name":"GLM 4.5","points":60,"source":"editorial"},
+  {"name":"MiniMax M1","points":60,"source":"editorial"},
+  {"name":"OpenAI o1 preview","points":60,"aliases":["O1-preview"],"source":"editorial"},
   {"name":"MAI Thinking 1","points":85,"source":"editorial"},
-  {"name":"Hunyuan T1","points":85,"source":"editorial"},
-  {"name":"DeepSeek R1 Distill","points":85,"source":"editorial"},
+  {"name":"Hunyuan T1","points":60,"source":"editorial"},
+  {"name":"DeepSeek R1 Distill","points":60,"source":"editorial"},
   {"name":"nova-2-lite-v1","points":85,"source":"benchmark index snapshot"},
   {"name":"nova-2-pro-preview","points":85,"source":"benchmark index snapshot"},
   {"name":"claude-haiku-4-5","points":85,"aliases":["Claude 4.5 Haiku","Haiku 4.5","4.5 Haiku"],"source":"benchmark index snapshot"},
@@ -56,7 +56,7 @@
   {"name":"codex-mini","points":85,"source":"benchmark index snapshot"},
   {"name":"claude-opus-4-6","points":85,"aliases":["Claude 4.6 Opus","Opus 4.6","4.6 Opus"],"source":"benchmark index snapshot"},
   {"name":"claude-mythos-5-1","points":85,"aliases":["Claude 5.1 Mythos","Mythos 5.1","5.1 Mythos"],"source":"benchmark index snapshot"},
-  {"name":"gpt-oss-120b","points":85,"source":"benchmark index snapshot"},
+  {"name":"gpt-oss-120b","points":60,"source":"benchmark index snapshot"},
   {"name":"gpt-6-astra","points":85,"source":"benchmark index snapshot"},
   {"name":"gpt-6-luna","points":85,"source":"benchmark index snapshot"},
   {"name":"gpt-6-sol","points":85,"source":"benchmark index snapshot"},
@@ -313,5 +313,6 @@
   {"name":"mai-code-2","points":85,"source":"benchmark index snapshot"},
   {"name":"deepseek-v4.1-flash-1017-maas","points":85,"source":"benchmark index snapshot"},
   {"name":"QVQ","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }
