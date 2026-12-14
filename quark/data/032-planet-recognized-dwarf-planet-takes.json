@@ -1,0 +1,18 @@
+{
+ "id": 32,
+ "subject": "Science",
+ "title": "Which planet or recognized dwarf planet takes longer than Earth to orbit the Sun?",
+ "fact": "Ceres circles the Sun in the asteroid belt. A year there lasts about 4.6 Earth years.",
+ "answers": [
+  {"name":"Mars","points":10,"source":"editorial","fact":"Mars has two small moons, Phobos and Deimos."},
+  {"name":"Jupiter","points":10,"source":"editorial"},
+  {"name":"Pluto","points":15,"source":"editorial"},
+  {"name":"Saturn","points":30,"source":"editorial"},
+  {"name":"Neptune","points":30,"source":"editorial"},
+  {"name":"Uranus","points":60,"source":"editorial"},
+  {"name":"Ceres","points":60,"source":"editorial"},
+  {"name":"Eris","points":85,"source":"editorial"},
+  {"name":"Haumea","points":85,"source":"editorial"},
+  {"name":"Makemake","points":100,"source":"editorial"}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": 55,
+ "subject": "Engineering",
+ "title": "A beam bends, twists or stretches under load. What type of stress or deformation might an engineer study?",
+ "fact": "A slender column can buckle sideways under compression even if the material itself has yet to crush.",
+ "answers": [
+  {"name":"Tension","points":10,"aliases":["tensile","tensile stress"],"source":"editorial"},
+  {"name":"Compression","points":15,"aliases":["compressive stress","compressive"],"source":"editorial"},
+  {"name":"Bending","points":30,"aliases":["flexure","bending stress"],"source":"editorial"},
+  {"name":"Shear","points":60,"aliases":["shear stress","shearing"],"source":"editorial"},
+  {"name":"Torsion","points":85,"aliases":["twisting","torsional stress"],"source":"editorial"},
+  {"name":"Strain","points":85,"aliases":["tensile strain","normal strain","deformation"],"source":"editorial"},
+  {"name":"Deflection","points":85,"aliases":["displacement"],"source":"editorial"},
+  {"name":"Elongation","points":85,"aliases":["extension","stretching"],"source":"editorial"},
+  {"name":"Normal stress","points":85,"source":"editorial"},
+  {"name":"Stress","points":85,"source":"editorial"},
+  {"name":"Flexural stress","points":85,"source":"editorial"},
+  {"name":"Buckling","points":100,"source":"editorial"}
+ ]
+}

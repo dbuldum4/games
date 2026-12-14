@@ -1,0 +1,15 @@
+{
+ "id": 60,
+ "subject": "Math",
+ "title": "Which whole number from 1 to 300 has exactly three positive factors?",
+ "fact": "Only squares of primes qualify. For example, the only positive factors of 289 are 1, 17 and 289.",
+ "answers": [
+  {"name":"4","points":10,"source":"editorial"},
+  {"name":"9","points":15,"source":"editorial"},
+  {"name":"25","points":30,"source":"editorial"},
+  {"name":"49","points":60,"source":"editorial"},
+  {"name":"121","points":85,"source":"editorial"},
+  {"name":"169","points":85,"source":"editorial"},
+  {"name":"289","points":100,"source":"editorial"}
+ ]
+}

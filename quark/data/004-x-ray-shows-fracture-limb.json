@@ -1,0 +1,33 @@
+{
+ "id": 4,
+ "subject": "Science",
+ "title": "An X-ray shows a fracture in a limb. Which bone in an arm, hand, leg or foot could it be?",
+ "fact": "The eight carpal bones make up the wrist. The tiny, pea-shaped pisiform is one of them.",
+ "answers": [
+  {"name":"Femur","points":10,"aliases":["thigh bone","thigh"],"source":"editorial"},
+  {"name":"Humerus","points":10,"source":"editorial"},
+  {"name":"Tibia","points":10,"aliases":["shin bone","shin"],"source":"editorial"},
+  {"name":"Patella","points":15,"aliases":["kneecap"],"source":"editorial"},
+  {"name":"Radius","points":30,"source":"editorial"},
+  {"name":"Ulna","points":30,"source":"editorial"},
+  {"name":"Fibula","points":30,"source":"editorial"},
+  {"name":"Phalanx","points":30,"aliases":["phalanges","proximal phalanx","middle phalanx","distal phalanx"],"source":"editorial"},
+  {"name":"Metacarpal","points":30,"aliases":["metacarpals"],"source":"editorial"},
+  {"name":"Metatarsal","points":30,"aliases":["metatarsals"],"source":"editorial"},
+  {"name":"Carpal","points":30,"aliases":["carpals"],"source":"editorial"},
+  {"name":"Tarsal","points":30,"aliases":["tarsals"],"source":"editorial"},
+  {"name":"Calcaneus","points":30,"aliases":["heel bone","heel"],"source":"editorial"},
+  {"name":"Talus","points":60,"source":"editorial"},
+  {"name":"Scaphoid","points":60,"source":"editorial"},
+  {"name":"Navicular","points":60,"source":"editorial"},
+  {"name":"Cuboid","points":60,"source":"editorial"},
+  {"name":"Trapezium","points":60,"source":"editorial"},
+  {"name":"Lunate","points":60,"source":"editorial"},
+  {"name":"Cuneiform","points":60,"aliases":["medial cuneiform","intermediate cuneiform","lateral cuneiform"],"source":"editorial"},
+  {"name":"Hamate","points":85,"source":"editorial"},
+  {"name":"Capitate","points":85,"source":"editorial"},
+  {"name":"Trapezoid","points":85,"source":"editorial"},
+  {"name":"Triquetrum","points":85,"aliases":["triquetral"],"source":"editorial"},
+  {"name":"Pisiform","points":100,"source":"editorial"}
+ ]
+}

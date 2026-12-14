@@ -1,0 +1,19 @@
+{
+ "id": 31,
+ "subject": "Science",
+ "title": "Which element is a gas at 20 °C and normal atmospheric pressure?",
+ "fact": "Eleven elements are gases at room temperature. Six belong to the noble gases, including radioactive radon.",
+ "answers": [
+  {"name":"Oxygen","points":10,"aliases":["O","O2"],"source":"editorial","fact":"Oxygen makes up about a fifth of Earth’s atmosphere by volume."},
+  {"name":"Hydrogen","points":10,"aliases":["H","h2"],"source":"editorial"},
+  {"name":"Helium","points":15,"aliases":["He"],"source":"editorial"},
+  {"name":"Nitrogen","points":30,"aliases":["N","N2"],"source":"editorial"},
+  {"name":"Neon","points":30,"aliases":["Ne"],"source":"editorial"},
+  {"name":"Chlorine","points":60,"aliases":["Cl","Cl2"],"source":"editorial"},
+  {"name":"Argon","points":60,"aliases":["Ar"],"source":"editorial"},
+  {"name":"Krypton","points":85,"aliases":["Kr"],"source":"editorial"},
+  {"name":"Xenon","points":85,"aliases":["Xe"],"source":"editorial"},
+  {"name":"Fluorine","points":85,"aliases":["F","F2"],"source":"editorial"},
+  {"name":"Radon","points":100,"aliases":["Rn"],"source":"editorial"}
+ ]
+}

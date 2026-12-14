@@ -1,0 +1,15 @@
+{
+ "id": 53,
+ "subject": "Engineering",
+ "title": "Which unit is one of the seven building blocks of the International System of Units (SI)?",
+ "fact": "The candela measures luminous intensity in a given direction. A lumen also accounts for the solid angle the light covers.",
+ "answers": [
+  {"name":"Meter","points":10,"aliases":["metre","M"],"source":"editorial"},
+  {"name":"Second","points":10,"aliases":["S"],"source":"editorial"},
+  {"name":"Kilogram","points":15,"aliases":["kg"],"source":"editorial"},
+  {"name":"Ampere","points":30,"aliases":["amp","a"],"source":"editorial"},
+  {"name":"Kelvin","points":60,"aliases":["K"],"source":"editorial"},
+  {"name":"Mole","points":85,"aliases":["mol"],"source":"editorial"},
+  {"name":"Candela","points":100,"aliases":["Cd"],"source":"editorial"}
+ ]
+}

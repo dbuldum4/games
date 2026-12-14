@@ -74,9 +74,13 @@ equivalent(116,'FLT','Fermat’s Last Theorem')
 assert.notDeepEqual(match(bank[144],'fusion'),match(bank[144],'fission'))
 assert.notDeepEqual(match(bank[116],'Riemann Hypothesis'),match(bank[116],'Riemann Mapping Theorem'))
 for(const [i,bad] of [[100,'ice'],[100,'boat'],[116,'theorem'],[116,'Hodge conjecture'],[144,'electricity'],[100,'fusion'],[116,'frigate']])assert(!match(bank[i],bad),bad)
-for(const [id,rows] of Object.entries(preparedCatalog)){
- for(const [name,tier,...forms] of rows)for(const form of [name,...forms]){
+// Every name and alias in the data must score as its own answer.
+let forms=0
+DATA.forEach(([,,,answers],id)=>{
+ for(const [name,tier,aliases=[]] of answers)for(const form of [name,...aliases]){
+  forms++
   assert.deepEqual(match(bank[id],form),[name,tier],id+' '+form)
  }
-}
-console.log('Cross-category coverage and offline aliases passed.')
+})
+assert(!/fetch\(|XMLHttpRequest/.test(parts.join('\n')))
+console.log('Cross-category coverage and',forms,'names and aliases passed.')

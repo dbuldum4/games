@@ -1,0 +1,16 @@
+{
+ "id": 33,
+ "subject": "Science",
+ "title": "Which of the eight main blood types could be printed on a donor card? Include the + or − sign.",
+ "fact": "The ABO system gives four groups. Adding the positive or negative Rh factor doubles the number to eight.",
+ "answers": [
+  {"name":"O positive","points":10,"aliases":["O+","O pos","0+"],"source":"editorial"},
+  {"name":"O negative","points":15,"aliases":["O-","O neg","0-"],"source":"editorial"},
+  {"name":"A positive","points":30,"aliases":["A+","A pos"],"source":"editorial"},
+  {"name":"B positive","points":30,"aliases":["B+","B pos"],"source":"editorial"},
+  {"name":"AB positive","points":60,"aliases":["AB+","AB pos"],"source":"editorial"},
+  {"name":"A negative","points":60,"aliases":["A-","A neg"],"source":"editorial"},
+  {"name":"B negative","points":85,"aliases":["B-","B neg"],"source":"editorial"},
+  {"name":"AB negative","points":100,"aliases":["AB-","AB neg"],"source":"editorial"}
+ ]
+}

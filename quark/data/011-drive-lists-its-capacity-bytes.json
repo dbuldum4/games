@@ -1,0 +1,28 @@
+{
+ "id": 11,
+ "subject": "Technology",
+ "title": "A drive lists its capacity in bytes. Which prefix could come before “byte”?",
+ "fact": "A kilobyte is 1,000 bytes. A kibibyte is 1,024 bytes.",
+ "answers": [
+  {"name":"Kilo","points":10,"aliases":["KB"],"source":"editorial"},
+  {"name":"Mega","points":10,"aliases":["MB"],"source":"editorial"},
+  {"name":"Giga","points":10,"aliases":["GB"],"source":"editorial"},
+  {"name":"Tera","points":15,"aliases":["Tb"],"source":"editorial"},
+  {"name":"Peta","points":30,"aliases":["Pb"],"source":"editorial"},
+  {"name":"Exa","points":30,"aliases":["EB"],"source":"editorial"},
+  {"name":"Zetta","points":30,"aliases":["ZB"],"source":"editorial"},
+  {"name":"Yotta","points":30,"aliases":["Yb"],"source":"editorial"},
+  {"name":"Kibi","points":60,"aliases":["KiB"],"source":"editorial"},
+  {"name":"Mebi","points":60,"aliases":["MiB"],"source":"editorial"},
+  {"name":"Gibi","points":60,"aliases":["GiB"],"source":"editorial"},
+  {"name":"Tebi","points":60,"aliases":["TiB"],"source":"editorial"},
+  {"name":"Pebi","points":85,"aliases":["PiB"],"source":"editorial"},
+  {"name":"Exbi","points":85,"aliases":["EiB"],"source":"editorial"},
+  {"name":"Zebi","points":85,"aliases":["ZiB"],"source":"editorial"},
+  {"name":"Yobi","points":85,"aliases":["YiB"],"source":"editorial"},
+  {"name":"Ronna","points":85,"aliases":["Rb"],"source":"editorial"},
+  {"name":"Quetta","points":85,"aliases":["QB"],"source":"editorial"},
+  {"name":"Robi","points":85,"aliases":["RiB"],"source":"editorial"},
+  {"name":"Quebi","points":100,"aliases":["QiB"],"source":"editorial"}
+ ]
+}

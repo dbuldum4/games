@@ -1,0 +1,32 @@
+{
+ "id": 18,
+ "subject": "Engineering",
+ "title": "Name an SI prefix.",
+ "fact": "Quecto means a factor of ten to the power of minus thirty.",
+ "answers": [
+  {"name":"Kilo","points":10,"source":"editorial"},
+  {"name":"Centi","points":10,"source":"editorial"},
+  {"name":"Milli","points":10,"source":"editorial"},
+  {"name":"Nano","points":15,"source":"editorial"},
+  {"name":"Mega","points":30,"source":"editorial"},
+  {"name":"Giga","points":30,"source":"editorial"},
+  {"name":"Micro","points":30,"source":"editorial"},
+  {"name":"Tera","points":30,"source":"editorial"},
+  {"name":"Deci","points":30,"source":"editorial"},
+  {"name":"Deca","points":30,"aliases":["Deka"],"source":"editorial"},
+  {"name":"Hecto","points":30,"source":"editorial"},
+  {"name":"Pico","points":30,"source":"editorial"},
+  {"name":"Femto","points":60,"source":"editorial"},
+  {"name":"Atto","points":60,"source":"editorial"},
+  {"name":"Peta","points":60,"source":"editorial"},
+  {"name":"Exa","points":60,"source":"editorial"},
+  {"name":"Zetta","points":60,"source":"editorial"},
+  {"name":"Yotta","points":60,"source":"editorial"},
+  {"name":"Zepto","points":85,"source":"editorial"},
+  {"name":"Yocto","points":85,"source":"editorial"},
+  {"name":"Ronna","points":85,"source":"editorial"},
+  {"name":"Quetta","points":85,"source":"editorial"},
+  {"name":"Ronto","points":85,"source":"editorial"},
+  {"name":"Quecto","points":100,"source":"editorial"}
+ ]
+}

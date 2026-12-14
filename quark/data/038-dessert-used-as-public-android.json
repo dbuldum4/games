@@ -1,0 +1,22 @@
+{
+ "id": 38,
+ "subject": "Technology",
+ "title": "Name a dessert used as a public Android version name through Android 9.",
+ "fact": "Froyo, short for frozen yogurt, was Android 2.2. Android 10 switched to numbers for public release names.",
+ "answers": [
+  {"name":"KitKat","points":10,"source":"editorial"},
+  {"name":"Ice Cream Sandwich","points":10,"source":"editorial"},
+  {"name":"Oreo","points":15,"source":"editorial"},
+  {"name":"Pie","points":30,"source":"editorial"},
+  {"name":"Lollipop","points":30,"source":"editorial"},
+  {"name":"Marshmallow","points":30,"source":"editorial"},
+  {"name":"Jelly Bean","points":60,"source":"editorial"},
+  {"name":"Cupcake","points":60,"source":"editorial"},
+  {"name":"Donut","points":60,"aliases":["Doughnut"],"source":"editorial"},
+  {"name":"Nougat","points":60,"source":"editorial"},
+  {"name":"Eclair","points":85,"source":"editorial"},
+  {"name":"Gingerbread","points":85,"source":"editorial"},
+  {"name":"Honeycomb","points":85,"source":"editorial"},
+  {"name":"Froyo","points":100,"aliases":["Frozen yogurt"],"source":"editorial"}
+ ]
+}

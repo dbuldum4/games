@@ -1,0 +1,14 @@
+{
+ "id": 34,
+ "subject": "Science",
+ "title": "Which planet in our solar system has at least one natural moon?",
+ "fact": "Only Mercury and Venus lack natural satellites. The five major moons of Uranus include Titania and Oberon.",
+ "answers": [
+  {"name":"Earth","points":10,"aliases":["Terra"],"source":"editorial","fact":"Earth is the only planet in our solar system with liquid oceans on its surface today."},
+  {"name":"Saturn","points":15,"source":"editorial"},
+  {"name":"Mars","points":30,"source":"editorial","fact":"Mars has two small moons, Phobos and Deimos."},
+  {"name":"Jupiter","points":60,"source":"editorial"},
+  {"name":"Neptune","points":85,"source":"editorial"},
+  {"name":"Uranus","points":100,"source":"editorial"}
+ ]
+}

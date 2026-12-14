@@ -1,0 +1,15 @@
+{
+ "id": 41,
+ "subject": "Technology",
+ "title": "Which two-letter internet domain belongs to a G7 country? Give the suffix or country.",
+ "fact": "Italy uses .it, while Germany uses .de, from Deutschland. Country domains often follow local names.",
+ "answers": [
+  {"name":"US","points":10,"aliases":["United States","USA"],"source":"editorial"},
+  {"name":"UK","points":15,"aliases":["United Kingdom","GB","Great Britain"],"source":"editorial"},
+  {"name":"CA","points":30,"aliases":["Canada"],"source":"editorial"},
+  {"name":"DE","points":60,"aliases":["Germany"],"source":"editorial"},
+  {"name":"FR","points":60,"aliases":["France"],"source":"editorial"},
+  {"name":"JP","points":85,"aliases":["Japan"],"source":"editorial"},
+  {"name":"IT","points":100,"aliases":["Italy"],"source":"editorial"}
+ ]
+}

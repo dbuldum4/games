@@ -1,0 +1,18 @@
+{
+ "id": 52,
+ "subject": "Engineering",
+ "title": "A resistor has colored stripes. Which color represents a digit in its value?",
+ "fact": "The resistor color code assigns black to 0 and white to 9. Violet represents 7. Gold and silver can indicate tolerance.",
+ "answers": [
+  {"name":"Red","points":10,"source":"editorial"},
+  {"name":"Black","points":10,"source":"editorial"},
+  {"name":"Blue","points":15,"source":"editorial"},
+  {"name":"Green","points":30,"source":"editorial"},
+  {"name":"Yellow","points":30,"source":"editorial"},
+  {"name":"Brown","points":30,"source":"editorial"},
+  {"name":"Orange","points":60,"source":"editorial"},
+  {"name":"White","points":60,"source":"editorial"},
+  {"name":"Gray","points":85,"aliases":["Grey"],"source":"editorial"},
+  {"name":"Violet","points":100,"aliases":["Purple"],"source":"editorial"}
+ ]
+}

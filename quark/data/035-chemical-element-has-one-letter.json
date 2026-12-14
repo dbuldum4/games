@@ -1,0 +1,22 @@
+{
+ "id": 35,
+ "subject": "Science",
+ "title": "Which chemical element has a one-letter symbol on the periodic table?",
+ "fact": "Only 14 element symbols use a single letter. The letter Y honors the village of Ytterby in Sweden.",
+ "answers": [
+  {"name":"Hydrogen","points":10,"aliases":["H"],"source":"editorial"},
+  {"name":"Oxygen","points":10,"aliases":["O"],"source":"editorial","fact":"Oxygen makes up about a fifth of Earth’s atmosphere by volume."},
+  {"name":"Carbon","points":10,"aliases":["C"],"source":"editorial"},
+  {"name":"Tungsten","points":15,"aliases":["W"],"source":"editorial"},
+  {"name":"Nitrogen","points":30,"aliases":["N"],"source":"editorial"},
+  {"name":"Sulfur","points":30,"aliases":["S","Sulphur"],"source":"editorial"},
+  {"name":"Potassium","points":30,"aliases":["K"],"source":"editorial"},
+  {"name":"Boron","points":60,"aliases":["B"],"source":"editorial"},
+  {"name":"Fluorine","points":60,"aliases":["F"],"source":"editorial"},
+  {"name":"Phosphorus","points":60,"aliases":["P"],"source":"editorial"},
+  {"name":"Uranium","points":60,"aliases":["U"],"source":"editorial"},
+  {"name":"Iodine","points":85,"aliases":["I"],"source":"editorial"},
+  {"name":"Vanadium","points":85,"aliases":["V"],"source":"editorial"},
+  {"name":"Yttrium","points":100,"aliases":["Y"],"source":"editorial"}
+ ]
+}

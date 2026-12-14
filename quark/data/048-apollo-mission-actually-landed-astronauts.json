@@ -1,0 +1,14 @@
+{
+ "id": 48,
+ "subject": "Engineering",
+ "title": "Which Apollo mission actually landed astronauts on the Moon?",
+ "fact": "Apollo 14 was the first successful lunar landing after Apollo 13. Alan Shepard even hit golf balls on the Moon.",
+ "answers": [
+  {"name":"Apollo 11","points":10,"aliases":["11","XI"],"source":"editorial"},
+  {"name":"Apollo 17","points":15,"aliases":["17","XVII"],"source":"editorial"},
+  {"name":"Apollo 12","points":30,"aliases":["12","XII"],"source":"editorial"},
+  {"name":"Apollo 15","points":60,"aliases":["15","XV"],"source":"editorial"},
+  {"name":"Apollo 16","points":85,"aliases":["16","XVI"],"source":"editorial"},
+  {"name":"Apollo 14","points":100,"aliases":["14","XIV"],"source":"editorial"}
+ ]
+}

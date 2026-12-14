@@ -1,0 +1,15 @@
+{
+ "id": 45,
+ "subject": "Technology",
+ "title": "Which main home console did Sega, Sony, Nintendo or Microsoft first release from 1998 to 2006?",
+ "fact": "Dreamcast was Sega’s last home console. It arrived before all six of the other systems here.",
+ "answers": [
+  {"name":"PlayStation 2","points":10,"aliases":["PS2","Sony PS2"],"source":"editorial"},
+  {"name":"Xbox","points":10,"aliases":["original Xbox","Microsoft Xbox"],"source":"editorial"},
+  {"name":"Wii","points":15,"aliases":["Nintendo Wii"],"source":"editorial"},
+  {"name":"PlayStation 3","points":30,"aliases":["PS3","Sony PS3"],"source":"editorial"},
+  {"name":"Xbox 360","points":60,"aliases":["360","Microsoft Xbox 360"],"source":"editorial"},
+  {"name":"GameCube","points":85,"aliases":["Nintendo GameCube","GCN"],"source":"editorial"},
+  {"name":"Dreamcast","points":100,"aliases":["Sega Dreamcast"],"source":"editorial"}
+ ]
+}

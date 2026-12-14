@@ -1,0 +1,14 @@
+{
+ "id": 36,
+ "subject": "Science",
+ "title": "Which moon orbits Mars or belongs to the four that Galileo spotted around Jupiter?",
+ "fact": "Phobos and Deimos orbit Mars. Galileo saw the four largest moons of Jupiter through a telescope in 1610.",
+ "answers": [
+  {"name":"Europa","points":10,"source":"editorial"},
+  {"name":"Io","points":15,"source":"editorial"},
+  {"name":"Ganymede","points":30,"source":"editorial"},
+  {"name":"Phobos","points":60,"source":"editorial"},
+  {"name":"Callisto","points":85,"source":"editorial"},
+  {"name":"Deimos","points":100,"source":"editorial"}
+ ]
+}

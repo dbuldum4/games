@@ -1,0 +1,24 @@
+{
+ "id": 40,
+ "subject": "Technology",
+ "title": "Which single character can follow the # in a hexadecimal color code?",
+ "fact": "Hexadecimal uses 16 symbols. In a six-digit color, each pair of symbols controls red, green or blue.",
+ "answers": [
+  {"name":"F","points":10,"source":"editorial"},
+  {"name":"0","points":10,"source":"editorial"},
+  {"name":"A","points":15,"source":"editorial"},
+  {"name":"1","points":30,"source":"editorial"},
+  {"name":"2","points":30,"source":"editorial"},
+  {"name":"3","points":30,"source":"editorial"},
+  {"name":"4","points":30,"source":"editorial"},
+  {"name":"5","points":30,"source":"editorial"},
+  {"name":"B","points":60,"source":"editorial"},
+  {"name":"C","points":60,"source":"editorial"},
+  {"name":"D","points":60,"source":"editorial"},
+  {"name":"E","points":60,"source":"editorial"},
+  {"name":"6","points":85,"source":"editorial"},
+  {"name":"7","points":85,"source":"editorial"},
+  {"name":"9","points":85,"source":"editorial"},
+  {"name":"8","points":100,"source":"editorial"}
+ ]
+}

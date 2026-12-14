@@ -1,0 +1,26 @@
+{
+ "id": 56,
+ "subject": "Engineering",
+ "title": "Which pressurized module has been part of the International Space Station?",
+ "fact": "The first piece of the station was Zarya. It went into orbit in 1998, nearly two years before the first long-term crew arrived.",
+ "answers": [
+  {"name":"Destiny","points":10,"aliases":["US lab","Destiny laboratory"],"source":"editorial"},
+  {"name":"Cupola","points":15,"source":"editorial"},
+  {"name":"Unity","points":30,"aliases":["node 1"],"source":"editorial"},
+  {"name":"Harmony","points":30,"aliases":["node 2"],"source":"editorial"},
+  {"name":"Tranquility","points":30,"aliases":["tranquillity","node 3"],"source":"editorial"},
+  {"name":"Columbus","points":60,"source":"editorial"},
+  {"name":"Kibo","points":60,"aliases":["JEM","Japanese experiment module","japaneseexperiment"],"source":"editorial"},
+  {"name":"Quest","points":60,"aliases":["Quest airlock"],"source":"editorial"},
+  {"name":"Zarya","points":85,"aliases":["FGB"],"source":"editorial"},
+  {"name":"Zvezda","points":85,"aliases":["service module","service"],"source":"editorial"},
+  {"name":"Leonardo","points":85,"aliases":["PMM"],"source":"editorial"},
+  {"name":"Pirs","points":85,"source":"editorial"},
+  {"name":"Poisk","points":85,"aliases":["MRM2"],"source":"editorial"},
+  {"name":"Rassvet","points":85,"aliases":["MRM1"],"source":"editorial"},
+  {"name":"Prichal","points":85,"aliases":["UM"],"source":"editorial"},
+  {"name":"BEAM","points":85,"aliases":["Bigelow expandable activity module","bigelowexpandableactivity"],"source":"editorial"},
+  {"name":"Bishop","points":85,"aliases":["Bishop airlock"],"source":"editorial"},
+  {"name":"Nauka","points":100,"aliases":["MLM"],"source":"editorial"}
+ ]
+}

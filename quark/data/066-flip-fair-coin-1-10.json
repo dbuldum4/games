@@ -1,0 +1,18 @@
+{
+ "id": 66,
+ "subject": "Math",
+ "title": "Flip a fair coin 1 to 10 times. The chance of all heads is 1 in what number?",
+ "fact": "Each extra win doubles the denominator. Ten heads in a row with a fair coin has probability 1 in 1,024.",
+ "answers": [
+  {"name":"2","points":10,"source":"editorial"},
+  {"name":"4","points":15,"source":"editorial"},
+  {"name":"8","points":30,"source":"editorial"},
+  {"name":"16","points":30,"source":"editorial"},
+  {"name":"32","points":60,"source":"editorial"},
+  {"name":"64","points":60,"source":"editorial"},
+  {"name":"128","points":85,"source":"editorial"},
+  {"name":"256","points":85,"source":"editorial"},
+  {"name":"512","points":85,"source":"editorial"},
+  {"name":"1024","points":100,"source":"editorial"}
+ ]
+}

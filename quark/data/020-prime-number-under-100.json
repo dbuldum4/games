@@ -1,0 +1,33 @@
+{
+ "id": 20,
+ "subject": "Math",
+ "title": "Name a prime number under 100.",
+ "fact": "83 is both a prime and the sum of three consecutive primes, 23, 29 and 31.",
+ "answers": [
+  {"name":"2","points":10,"source":"editorial"},
+  {"name":"3","points":10,"source":"editorial"},
+  {"name":"5","points":10,"source":"editorial"},
+  {"name":"7","points":10,"source":"editorial"},
+  {"name":"97","points":15,"source":"editorial"},
+  {"name":"11","points":30,"source":"editorial"},
+  {"name":"13","points":30,"source":"editorial"},
+  {"name":"17","points":30,"source":"editorial"},
+  {"name":"19","points":30,"source":"editorial"},
+  {"name":"23","points":30,"source":"editorial"},
+  {"name":"29","points":30,"source":"editorial"},
+  {"name":"31","points":30,"source":"editorial"},
+  {"name":"37","points":30,"source":"editorial"},
+  {"name":"41","points":30,"source":"editorial"},
+  {"name":"43","points":30,"source":"editorial"},
+  {"name":"47","points":30,"source":"editorial"},
+  {"name":"53","points":60,"source":"editorial"},
+  {"name":"59","points":60,"source":"editorial"},
+  {"name":"61","points":60,"source":"editorial"},
+  {"name":"71","points":60,"source":"editorial"},
+  {"name":"73","points":60,"source":"editorial"},
+  {"name":"67","points":85,"source":"editorial"},
+  {"name":"79","points":85,"source":"editorial"},
+  {"name":"89","points":85,"source":"editorial"},
+  {"name":"83","points":100,"source":"editorial"}
+ ]
+}

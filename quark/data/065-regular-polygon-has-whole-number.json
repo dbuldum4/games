@@ -1,0 +1,16 @@
+{
+ "id": 65,
+ "subject": "Math",
+ "title": "A regular polygon has a whole-number interior angle and at most 12 sides. How many sides could it have?",
+ "fact": "Each exterior angle equals 360° divided by the number of sides. A regular nine-sided polygon has interior angles of 140°.",
+ "answers": [
+  {"name":"3","points":10,"source":"editorial"},
+  {"name":"4","points":10,"source":"editorial"},
+  {"name":"6","points":15,"source":"editorial"},
+  {"name":"5","points":30,"source":"editorial"},
+  {"name":"8","points":60,"source":"editorial"},
+  {"name":"12","points":85,"source":"editorial"},
+  {"name":"10","points":85,"source":"editorial"},
+  {"name":"9","points":100,"source":"editorial"}
+ ]
+}

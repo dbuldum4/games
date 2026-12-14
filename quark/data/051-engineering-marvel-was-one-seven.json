@@ -1,0 +1,15 @@
+{
+ "id": 51,
+ "subject": "Engineering",
+ "title": "Which engineering marvel was one of the Seven Wonders of the Ancient World?",
+ "fact": "The oldest wonder, the Great Pyramid of Giza, is the only one still standing. The tomb of Mausolus gave us the word mausoleum.",
+ "answers": [
+  {"name":"Great Pyramid of Giza","points":10,"aliases":["Pyramids","Pyramid","Great Pyramid","Pyramid of Giza","Giza","Giza pyramids","Pyramids of Giza","Khufu"],"source":"editorial"},
+  {"name":"Hanging Gardens of Babylon","points":15,"aliases":["Hanging gardens","Babylon"],"source":"editorial"},
+  {"name":"Colossus of Rhodes","points":30,"aliases":["Colossus","Rhodes"],"source":"editorial"},
+  {"name":"Lighthouse of Alexandria","points":60,"aliases":["Pharos","Lighthouse","Pharos of Alexandria","Alexandria"],"source":"editorial"},
+  {"name":"Statue of Zeus at Olympia","points":60,"aliases":["Statue of Zeus","Zeus","Olympia"],"source":"editorial"},
+  {"name":"Temple of Artemis","points":85,"aliases":["Temple of Artemis at Ephesus","Artemis","Ephesus"],"source":"editorial"},
+  {"name":"Mausoleum at Halicarnassus","points":100,"aliases":["Mausoleum of Halicarnassus","Mausoleum","Halicarnassus","Tomb of Mausolus"],"source":"editorial"}
+ ]
+}

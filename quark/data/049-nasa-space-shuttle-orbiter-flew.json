@@ -1,0 +1,14 @@
+{
+ "id": 49,
+ "subject": "Engineering",
+ "title": "Which NASA space shuttle orbiter flew in space or in the 1977 landing tests?",
+ "fact": "Enterprise glided to Earth in landing tests after a modified Boeing 747 carried it aloft. The other five orbiters flew in space.",
+ "answers": [
+  {"name":"Challenger","points":10,"source":"editorial"},
+  {"name":"Enterprise","points":15,"source":"editorial"},
+  {"name":"Discovery","points":30,"source":"editorial"},
+  {"name":"Columbia","points":60,"source":"editorial"},
+  {"name":"Atlantis","points":85,"source":"editorial"},
+  {"name":"Endeavour","points":100,"aliases":["Endeavor"],"source":"editorial"}
+ ]
+}

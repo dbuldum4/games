@@ -1,0 +1,15 @@
+{
+ "id": 47,
+ "subject": "Technology",
+ "title": "Which top-level domain was one of the original seven on the internet?",
+ "fact": "The original seven included .arpa, which still serves technical infrastructure such as reverse DNS lookups.",
+ "answers": [
+  {"name":"com","points":10,"source":"editorial"},
+  {"name":"org","points":15,"source":"editorial"},
+  {"name":"net","points":30,"source":"editorial"},
+  {"name":"edu","points":60,"source":"editorial"},
+  {"name":"gov","points":60,"source":"editorial"},
+  {"name":"mil","points":85,"source":"editorial"},
+  {"name":"arpa","points":100,"source":"editorial"}
+ ]
+}

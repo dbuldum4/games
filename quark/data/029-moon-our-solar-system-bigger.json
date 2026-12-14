@@ -1,0 +1,15 @@
+{
+ "id": 29,
+ "subject": "Science",
+ "title": "Which moon in our solar system is bigger than Pluto by diameter?",
+ "fact": "Seven moons outsize Pluto. Two of them, Ganymede and Titan, are even wider than Mercury.",
+ "answers": [
+  {"name":"Moon","points":10,"aliases":["Earth’s moon","Luna","our moon"],"source":"editorial","fact":"The Moon rotates once per orbit, so nearly the same side always faces Earth."},
+  {"name":"Titan","points":15,"source":"editorial"},
+  {"name":"Europa","points":30,"source":"editorial"},
+  {"name":"Ganymede","points":30,"source":"editorial"},
+  {"name":"Io","points":60,"source":"editorial"},
+  {"name":"Callisto","points":85,"source":"editorial"},
+  {"name":"Triton","points":100,"source":"editorial"}
+ ]
+}

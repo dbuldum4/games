@@ -1,0 +1,32 @@
+{
+ "id": 25,
+ "subject": "Math",
+ "title": "Name a positive factor of 360.",
+ "fact": "The prime factorization of 360 is 2³ × 3² × 5. That gives it 24 positive factors.",
+ "answers": [
+  {"name":"1","points":10,"source":"editorial"},
+  {"name":"2","points":10,"source":"editorial"},
+  {"name":"3","points":10,"source":"editorial"},
+  {"name":"5","points":10,"source":"editorial"},
+  {"name":"10","points":10,"source":"editorial"},
+  {"name":"360","points":10,"source":"editorial"},
+  {"name":"4","points":15,"source":"editorial"},
+  {"name":"6","points":15,"source":"editorial"},
+  {"name":"9","points":15,"source":"editorial"},
+  {"name":"12","points":15,"source":"editorial"},
+  {"name":"30","points":15,"source":"editorial"},
+  {"name":"60","points":15,"source":"editorial"},
+  {"name":"8","points":30,"source":"editorial"},
+  {"name":"15","points":30,"source":"editorial"},
+  {"name":"18","points":30,"source":"editorial"},
+  {"name":"20","points":30,"source":"editorial"},
+  {"name":"36","points":30,"source":"editorial"},
+  {"name":"90","points":30,"source":"editorial"},
+  {"name":"180","points":30,"source":"editorial"},
+  {"name":"24","points":60,"source":"editorial"},
+  {"name":"40","points":60,"source":"editorial"},
+  {"name":"45","points":85,"source":"editorial"},
+  {"name":"120","points":85,"source":"editorial"},
+  {"name":"72","points":100,"source":"editorial"}
+ ]
+}

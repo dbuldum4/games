@@ -1,0 +1,17 @@
+{
+ "id": 43,
+ "subject": "Technology",
+ "title": "Which standard HTTP method might a browser send to a web server?",
+ "fact": "HEAD asks for the same headers as GET without returning the body of the response.",
+ "answers": [
+  {"name":"GET","points":10,"source":"editorial"},
+  {"name":"POST","points":10,"source":"editorial"},
+  {"name":"DELETE","points":15,"source":"editorial"},
+  {"name":"PUT","points":30,"source":"editorial"},
+  {"name":"PATCH","points":60,"source":"editorial"},
+  {"name":"HEAD","points":60,"source":"editorial"},
+  {"name":"OPTIONS","points":85,"source":"editorial"},
+  {"name":"CONNECT","points":85,"source":"editorial"},
+  {"name":"TRACE","points":100,"source":"editorial"}
+ ]
+}

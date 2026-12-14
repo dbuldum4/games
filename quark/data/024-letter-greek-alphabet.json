@@ -1,0 +1,32 @@
+{
+ "id": 24,
+ "subject": "Math",
+ "title": "Name a letter of the Greek alphabet.",
+ "fact": "The lowercase Greek letter upsilon resembles a curved v.",
+ "answers": [
+  {"name":"Pi","points":10,"aliases":["π"],"source":"editorial"},
+  {"name":"Alpha","points":10,"aliases":["α"],"source":"editorial"},
+  {"name":"Beta","points":10,"aliases":["β"],"source":"editorial"},
+  {"name":"Omega","points":15,"aliases":["Ω"],"source":"editorial"},
+  {"name":"Delta","points":30,"aliases":["δ"],"source":"editorial"},
+  {"name":"Gamma","points":30,"aliases":["γ"],"source":"editorial"},
+  {"name":"Theta","points":30,"aliases":["θ"],"source":"editorial"},
+  {"name":"Sigma","points":30,"aliases":["σ","ς","∑"],"source":"editorial"},
+  {"name":"Lambda","points":30,"aliases":["λ"],"source":"editorial"},
+  {"name":"Mu","points":30,"aliases":["μ"],"source":"editorial"},
+  {"name":"Phi","points":30,"aliases":["φ","ϕ"],"source":"editorial"},
+  {"name":"Epsilon","points":30,"aliases":["ε"],"source":"editorial"},
+  {"name":"Tau","points":30,"aliases":["τ"],"source":"editorial"},
+  {"name":"Rho","points":30,"aliases":["ρ"],"source":"editorial"},
+  {"name":"Chi","points":60,"aliases":["χ"],"source":"editorial"},
+  {"name":"Psi","points":60,"aliases":["ψ"],"source":"editorial"},
+  {"name":"Eta","points":60,"aliases":["η"],"source":"editorial"},
+  {"name":"Zeta","points":60,"aliases":["ζ"],"source":"editorial"},
+  {"name":"Kappa","points":60,"aliases":["κ"],"source":"editorial"},
+  {"name":"Nu","points":60,"aliases":["ν"],"source":"editorial"},
+  {"name":"Xi","points":85,"aliases":["ξ"],"source":"editorial"},
+  {"name":"Omicron","points":85,"aliases":["ο"],"source":"editorial"},
+  {"name":"Iota","points":85,"aliases":["ι"],"source":"editorial"},
+  {"name":"Upsilon","points":100,"aliases":["υ"],"source":"editorial"}
+ ]
+}

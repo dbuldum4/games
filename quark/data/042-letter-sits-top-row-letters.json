@@ -1,0 +1,18 @@
+{
+ "id": 42,
+ "subject": "Technology",
+ "title": "Which letter sits in the top row of letters on a standard US keyboard?",
+ "fact": "The first six letters name the layout. Y sits at the end of that familiar sequence, with U, I, O and P to its right.",
+ "answers": [
+  {"name":"Q","points":10,"source":"editorial"},
+  {"name":"W","points":10,"source":"editorial"},
+  {"name":"Y","points":15,"source":"editorial"},
+  {"name":"E","points":30,"source":"editorial"},
+  {"name":"R","points":30,"source":"editorial"},
+  {"name":"T","points":30,"source":"editorial"},
+  {"name":"U","points":60,"source":"editorial"},
+  {"name":"I","points":60,"source":"editorial"},
+  {"name":"P","points":85,"source":"editorial"},
+  {"name":"O","points":100,"source":"editorial"}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": 59,
+ "subject": "Math",
+ "title": "A tabletop gamer has a standard seven-die set. How many faces could one of those dice have?",
+ "fact": "The set has two ten-sided dice so players can roll percentages. The twelve-sided die is usually a regular dodecahedron.",
+ "answers": [
+  {"name":"6","points":10,"aliases":["d6","six"],"source":"editorial"},
+  {"name":"20","points":15,"aliases":["d20","twenty"],"source":"editorial"},
+  {"name":"4","points":30,"aliases":["d4","four"],"source":"editorial"},
+  {"name":"8","points":60,"aliases":["d8","eight"],"source":"editorial"},
+  {"name":"10","points":85,"aliases":["d10","ten"],"source":"editorial"},
+  {"name":"12","points":100,"aliases":["d12","twelve"],"source":"editorial"}
+ ]
+}

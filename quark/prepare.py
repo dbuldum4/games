@@ -1,6 +1,7 @@
-"""Build the offline answer index before release. Python 3.10+, PyYAML, Node.
-Run python quark/prepare.py, inspect the diff, then node quark/check.cjs.
-Change upstream revisions in inputs.json, never in the deployed JavaScript.
+"""Merge imported answers into quark/data before release. Python 3.10+, PyYAML.
+Run python quark/prepare.py, review the diff of quark/data, then rebuild with
+node tools/trivia.cjs build quark and run node quark/check.cjs.
+Change upstream revisions in inputs.json. Existing answers keep their points.
 """
 import argparse
 import ast
@@ -8,7 +9,6 @@ import csv
 import io
 import json
 import re
-import subprocess
 import unicodedata
 import urllib.request
 from collections import defaultdict
@@ -33,19 +33,22 @@ def read(name):
 def records(name):
     return yaml.load(read(name), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
 
-page = HERE/"index.html"
-html = page.read_text()
-start, end = "// BEGIN prepared catalog", "// END prepared catalog"
-base, rest = html.split(start)
-_, after = rest.split(end)
-# Use the game's dictionary, including all hand-picked aliases, as the authority on ties.
-inspect = r"""
-const fs=require('fs'),vm=require('vm')
-const html=fs.readFileSync(0,'utf8')
-for(const m of [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].slice(1,4))vm.runInThisContext(m[1])
-console.log(JSON.stringify(bank.map(q=>[q.title,Object.fromEntries(q.dict)])))
-"""
-questions = json.loads(subprocess.check_output(["node","-e",inspect],input=(base+"const preparedCatalog={}"+after).encode()))
+def key(s):
+    s = unicodedata.normalize("NFD",re.sub("[‐‑‒–—−]", "-", s.lower().strip()))
+    return re.sub(r"([a-z])-+(?=[a-z0-9])",r"\1",re.sub(r"[̀-ͯ\s_’.',()<>/]", "",re.sub("^the +","",s))).replace("–","").replace("—","")
+
+# The data files, including every hand-picked alias, are the authority on ties.
+POINTS = [10,15,30,60,85,100]
+files = {}
+questions = {}
+for path in sorted((HERE/"data").glob("*.json")):
+    doc = json.loads(path.read_text())
+    files[doc["id"]] = (path, doc)
+    index = {}
+    for a in doc["answers"]:
+        for form in [a["name"], *a.get("aliases", [])]:
+            index.setdefault(key(form), [a["name"], POINTS.index(a["points"])])
+    questions[doc["id"]] = (doc["title"], index)
 pending = defaultdict(list)
 def record(q, origin, name, *aliases, tier=None):
     def valid(s):
@@ -147,10 +150,6 @@ for code,label,*_ in ast.literal_eval(data[1].replace('pd.NA', 'None').replace('
     record(144,"EIA "+code,label.replace("_"," "))
 
 
-def key(s):
-    s = unicodedata.normalize("NFD",re.sub("[‐‑‒–—−]", "-", s.lower().strip()))
-    return re.sub(r"([a-z])-+(?=[a-z0-9])",r"\1",re.sub(r"[\u0300-\u036f\s_’.',()<>/]", "",re.sub("^the +","",s))).replace("–","").replace("—","")
-
 # Keep existing tiers and the sole 100-point answer. Resolve alternate
 # spellings before assigning points to a new name. A frequency rank is
 # useful for ordinary words, not a measure of familiarity with acronyms.
@@ -159,13 +158,6 @@ def rank(name,q):
     if q not in (7,10,46,78,79,138) and len(name)>3 and name.lower() in common:
         return 2 if common[name.lower()]<3000 else 3
     return 4
-edits = json.loads((HERE/"curation.json").read_text())
-for q,groups in edits.items():
-    for points,names in groups.items():
-        for entry in names.split(","):
-            name,*aliases = entry.split("~")
-            record(int(q),"editorial",name,*aliases,tier=[10,15,30,60,85].index(int(points)))
-
 denied = json.loads((HERE/"exclude.json").read_text())
 catalog = {}
 review = {}
@@ -220,15 +212,39 @@ for q,rows in sorted(pending.items()):
     print(q,len([n for n in updated if key(n) not in orig]),title)
 if args.report:
     args.report.write_text(json.dumps(review,ensure_ascii=False,indent=2)+"\n")
-lines = ["const preparedCatalog={"]
-for q,rows in catalog.items():
-    lines.append(str(q)+":[")
-    for i in range(0,len(rows),8):
-        lines.append(" "+json.dumps(rows[i:i+8],ensure_ascii=False,separators=(',',':'))[1:-1]+",")
-    lines.append("],")
-lines.append("}")
-result=base+start+"\n"+"\n".join(lines)+"\n"+end+after
-if result.count("</script>")!=6:
-    raise ValueError("Unexpected script tag")
-page.write_text(result)
+
+# Append new names and spellings, one answer per line as tools/trivia.cjs writes them.
+def write(path, doc):
+    lines = []
+    for k, v in doc.items():
+        if k == "answers":
+            rows = ",\n".join("  "+json.dumps(a,ensure_ascii=False,separators=(",",":")) for a in v)
+            lines.append(' "answers": [\n'+rows+'\n ]')
+        else:
+            lines.append(" "+json.dumps(k)+": "+json.dumps(v,ensure_ascii=False))
+    path.write_text("{\n"+",\n".join(lines)+"\n}\n")
+
+def origin(source):
+    return re.sub(r"^(Open English WordNet|mime-db|EIA|Volcano DB|1000\+) .*$", r"\1", source)
+
+changed = 0
+for q, rows in catalog.items():
+    if not rows:
+        continue
+    path, doc = files[q]
+    answers = {a["name"]: a for a in doc["answers"]}
+    for name, tier, *forms in rows:
+        if name in answers:
+            a = answers[name]
+            a["aliases"] = list(dict.fromkeys(a.get("aliases", []) + forms))
+        else:
+            a = {"name": name, "points": POINTS[tier]}
+            if forms:
+                a["aliases"] = forms
+            a["source"] = ", ".join(dict.fromkeys(map(origin, review[q][name]["sources"])))
+            answers[name] = a
+    doc["answers"] = list(answers.values())
+    write(path, doc)
+    changed += 1
+print(changed, "prompt files updated")
 

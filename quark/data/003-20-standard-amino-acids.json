@@ -1,0 +1,28 @@
+{
+ "id": 3,
+ "subject": "Science",
+ "title": "Name one of the 20 standard amino acids.",
+ "fact": "Asparagine was first isolated from asparagus.",
+ "answers": [
+  {"name":"Glycine","points":10,"aliases":["Gly","G"],"source":"editorial"},
+  {"name":"Alanine","points":10,"aliases":["Ala","a"],"source":"editorial"},
+  {"name":"Tryptophan","points":15,"aliases":["Trp","W"],"source":"editorial"},
+  {"name":"Leucine","points":30,"aliases":["Leu","L"],"source":"editorial"},
+  {"name":"Lysine","points":30,"aliases":["Lys","K"],"source":"editorial"},
+  {"name":"Valine","points":30,"aliases":["Val","V"],"source":"editorial"},
+  {"name":"Glutamine","points":30,"aliases":["Gln","Q"],"source":"editorial"},
+  {"name":"Glutamic acid","points":30,"aliases":["Glu","Glutamate","E"],"source":"editorial"},
+  {"name":"Arginine","points":30,"aliases":["Arg","R"],"source":"editorial"},
+  {"name":"Proline","points":30,"aliases":["Pro","P"],"source":"editorial"},
+  {"name":"Serine","points":30,"aliases":["Ser","S"],"source":"editorial"},
+  {"name":"Cysteine","points":60,"aliases":["Cys","C"],"source":"editorial"},
+  {"name":"Tyrosine","points":60,"aliases":["Tyr","Y"],"source":"editorial"},
+  {"name":"Isoleucine","points":60,"aliases":["Ile","I"],"source":"editorial"},
+  {"name":"Aspartic acid","points":60,"aliases":["Asp","Aspartate","D"],"source":"editorial"},
+  {"name":"Methionine","points":60,"aliases":["Met","M"],"source":"editorial"},
+  {"name":"Phenylalanine","points":85,"aliases":["Phe","F"],"source":"editorial"},
+  {"name":"Threonine","points":85,"aliases":["Thr","T"],"source":"editorial"},
+  {"name":"Histidine","points":85,"aliases":["His","H"],"source":"editorial"},
+  {"name":"Asparagine","points":100,"aliases":["Asn","N"],"source":"editorial"}
+ ]
+}

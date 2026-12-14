@@ -79,36 +79,29 @@ assert(answerFact(bank[2],{name:'IBM Bob'}).includes('Bob Shell'))
 assert(!answerFact(bank[2],{name:'IBM Bob'}).includes('Aider'))
 assert.equal(answerFact(bank[2],{name:'No such product'}),'')
 console.log('Mode boundaries, question quality, aliases, model versions and answer-specific facts passed.')
-// A new release should reach every applicable prompt, even without a new build.
-const storage=new Map()
-global.localStorage={getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)}
-global.document={querySelector:()=>null}
-const mockCalls=[]
-global.fetch=async url=>{
- mockCalls.push(url)
- assert(url.startsWith('https://raw.githubusercontent.com/'))
- if(url.includes('litellm'))return {ok:true,text:async()=>JSON.stringify({'gpt-42-labtest':{mode:'chat',supports_video_input:true,supports_vision:true},'azure_ai/MAI-Code-99.8':{mode:'chat'}})}
- if(url.includes('awesome-llm-agents'))return {ok:true,text:async()=>'## Core Frameworks\n| [NewTestName](https://example.org) | a framework for agents |\n| [<bad>](https://example.org) | agent framework |'}
- throw Error('unavailable')
-}
-async function checkRefresh(){
- const prev=match(bank[2],'Bob')
- await updateCatalog()
- same([14,16,24,134,161],['gpt-42-labtest'])
- same([2,25,130],['MAI-Code-99.8'])
- same([121],['NewTestName'])
- assert(!match(bank[121],'bad'))
- assert(!match(bank[117],'gpt-42-labtest'))
- assert.deepEqual(match(bank[2],'Bob'),prev)
- const size=bank[121].tiers.flat().length
- await updateCatalog()
- assert.equal(mockCalls.filter(x=>x.includes('litellm')).length,1)
- assert.equal(bank[121].tiers.flat().length,size)
- console.log('Refresh, partial outages and cache passed.')
-}
-checkRefresh().catch(e=>{console.error(e);process.exitCode=1})
+// Catalog feeds are read at build time by tensor/import.cjs, never by the page.
+assert(!/fetch\(|XMLHttpRequest|raw\.githubusercontent|api\.datacite|api\.github/.test(parts.join('\n')))
+const importer=require('./import.cjs')
+console.log('No network requests from the page.')
 
-// Coverage is measured before optional online enrichment. Aliases never count.
+// Every open-ended prompt needs a deep enough list. Aliases never count.
+// A compact, closed set is permitted only when all members are accounted for.
+const closedRoster=new Map([[210,['Vaswani','Shazeer','Parmar','Uszkoreit','Jones','Gomez','Kaiser','Polosukhin']]])
+function coverageIssues(questions){
+ const issues=[]
+ for(const q of questions){
+  const names=q.tiers.flat(),count=new Set(names.map(clean)).size
+  const roster=closedRoster.get(q.id)
+  if(roster){
+   const hits=new Set(roster.map(n=>q.dict.get(clean(n))?.[0]))
+   if(count!==roster.length||hits.size!==count||hits.has(undefined))issues.push(q.title+' incomplete roster')
+   continue
+  }
+  const floor=/benchmark/i.test(q.title)?(q.title.includes('AI agents')?200:60):30
+  if(count<floor)issues.push(q.title+' '+count+' of '+floor+' required names')
+ }
+ return issues
+}
 assert.deepStrictEqual(coverageIssues(bank),[])
 assert.equal(coverageIssues([{...bank[218],tiers:bank[218].tiers.map(g=>g.slice(0,3))}]).length,1)
 assert.equal(coverageIssues([{...bank[2],tiers:[Array(50).fill('one name')]}]).length,1)
@@ -119,21 +112,21 @@ assert(!match(bank[218],'ChatGPT'))
 assert(!match(bank[218],'Epoch AI Benchmarking Hub'))
 assert(!match(bank[97],'TheoPhysEval'))
 assert(catalogProof.get('218-theophyseval').endsWith('2610.16733'))
-assert(supported(bank[218],paperRecord('NewTestEval: Assessing autonomous agents at planning','', '10.48550/arXiv.2610.12345')))
-assert(!supported(bank[218],paperRecord('NewTestEval: Evaluating image generation quality','', '10.48550/arXiv.2610.12345')))
-assert(!queryAllowed(bank[218],'a@b.com'))
-assert(!queryAllowed(bank[218],'sk-secret-value'))
-assert(!queryAllowed(bank[210],'Someone else'))
-for(const feed of Object.keys(indexes))assert.deepEqual(parseCatalog(feed,'# No items\n\n| A |'),[])
-const fixture=parseCatalog('rdi','## Coding\n- **TestCodeAgentBench** *(Feb 2026)*')
+for(const feed of Object.keys(importer.indexes))assert.deepEqual(importer.parseCatalog(feed,'# No items\n\n| A |'),[])
+const fixture=importer.parseCatalog('rdi','## Coding\n- **TestCodeAgentBench** *(Feb 2026)*')
 assert(fixture.length===1&&fixture[0][1].includes('codeEval')&&fixture[0][1].includes('agentEval'))
-assert.deepEqual(parseCatalog('rdi','## Coding\n- **<bad>** *(Feb 2026)*'),[])
+assert.deepEqual(importer.parseCatalog('rdi','## Coding\n- **<bad>** *(Feb 2026)*'),[])
+const models=importer.parseCatalog('models',JSON.stringify({'gpt-42-labtest':{mode:'chat',supports_video_input:true,supports_vision:true},'azure_ai/MAI-Code-99.8':{mode:'chat'}}))
+assert(models.some(([n,t])=>n==='gpt-42-labtest'&&t.includes('videoInput')))
+assert(models.some(([n,t])=>n==='MAI-Code-99.8'&&t.includes('codingModel')))
+const agents=importer.parseCatalog('agents','## Core Frameworks\n| [NewTestName](https://example.org) | a framework for agents |\n| [<bad>](https://example.org) | agent framework |')
+assert.deepEqual(agents,[['NewTestName',['agent']]])
 console.log('Coverage audit passed for',bank.length,'prompts,',bank[218].tiers.flat().length,'agent benchmarks')
 
 // Keep the game about AI trivia. Catalog imports must not silently repopulate
 // a retired product category when its numeric slot is reused.
 for(const q of bank)assert(!/improving prompts|generating software documentation|retrieval-augmented generation|AI tool (for|that) (generat.*logo|creat.*slide)|meeting assistant|writing advertising copy|drafting emails|^Name a function in /i.test(q.title), q.title)
-for(const ids of Object.values(catalogTags))assert(ids.every(i=>!triviaIds.has(i)))
+for(const ids of Object.values(importer.catalogTags))assert(ids.every(i=>!importer.triviaIds.has(i)))
 same([51],['NIPS','NeurIPS','Neural Information Processing Systems'])
 same([51],['ICML','International Conference on Machine Learning'])
 same([140],['ResNet','Deep Residual Learning for Image Recognition'])
@@ -141,7 +134,7 @@ same([142],['Llama','Meta Llama'])
 same([154],['Hinton','Geoffrey Hinton'])
 same([152],['Vaswani','Ashish Vaswani'])
 for(const [i,guess] of [[141,'Colab'],[144,'Vancouver'],[145,'GLaDOS'],[154,'Barto'],[203,'Gym'],[206,'SVD'],[151,'GGUF']])assert(match(bank[i],guess),guess)
-for(const k of ['docs','slides','prompt','mail','tutoring','agentMemory','logo','editing'])assert.deepEqual(catalogTags[k],[])
+for(const k of ['docs','slides','prompt','mail','tutoring','agentMemory','logo','editing'])assert.deepEqual(importer.catalogTags[k],[])
 console.log('Trivia examples, conference names and catalog boundaries passed.')
 
 same([159],['DeepSeek'])

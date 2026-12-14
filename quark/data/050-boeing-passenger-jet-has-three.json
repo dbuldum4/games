@@ -1,0 +1,17 @@
+{
+ "id": 50,
+ "subject": "Engineering",
+ "title": "Which Boeing passenger jet has a three-digit model number that starts and ends in 7?",
+ "fact": "The Boeing 717 began as the McDonnell Douglas MD-95. It acquired its Boeing name after the companies merged in 1997.",
+ "answers": [
+  {"name":"747","points":10,"aliases":["B747"],"source":"editorial"},
+  {"name":"777","points":15,"aliases":["B777"],"source":"editorial"},
+  {"name":"737","points":30,"aliases":["B737"],"source":"editorial"},
+  {"name":"787","points":30,"aliases":["B787","Dreamliner"],"source":"editorial"},
+  {"name":"707","points":60,"aliases":["B707"],"source":"editorial"},
+  {"name":"767","points":60,"aliases":["B767"],"source":"editorial"},
+  {"name":"757","points":85,"aliases":["B757"],"source":"editorial"},
+  {"name":"727","points":85,"aliases":["B727"],"source":"editorial"},
+  {"name":"717","points":100,"aliases":["B717"],"source":"editorial"}
+ ]
+}

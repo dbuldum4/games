@@ -1,0 +1,17 @@
+{
+ "id": 67,
+ "subject": "Math",
+ "title": "Which two-digit number reads the same backward and forward?",
+ "fact": "All nine two-digit palindromes are multiples of 11. In fact, every palindrome with an even number of digits is divisible by 11.",
+ "answers": [
+  {"name":"11","points":10,"source":"editorial"},
+  {"name":"99","points":15,"source":"editorial"},
+  {"name":"22","points":30,"source":"editorial"},
+  {"name":"33","points":30,"source":"editorial"},
+  {"name":"44","points":60,"source":"editorial"},
+  {"name":"55","points":60,"source":"editorial"},
+  {"name":"66","points":85,"source":"editorial"},
+  {"name":"88","points":85,"source":"editorial"},
+  {"name":"77","points":100,"source":"editorial"}
+ ]
+}

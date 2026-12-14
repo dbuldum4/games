@@ -1,0 +1,20 @@
+{
+ "id": 30,
+ "subject": "Science",
+ "title": "Which astronaut left bootprints on the Moon during an Apollo mission?",
+ "fact": "Harrison Schmitt was the only professional geologist among the twelve people who walked on the Moon.",
+ "answers": [
+  {"name":"Neil Armstrong","points":10,"aliases":["Armstrong"],"source":"editorial","fact":"Neil Armstrong was the first person to step onto the Moon."},
+  {"name":"Buzz Aldrin","points":15,"aliases":["Aldrin","Edwin Aldrin"],"source":"editorial"},
+  {"name":"Alan Shepard","points":30,"aliases":["Shepard"],"source":"editorial"},
+  {"name":"Pete Conrad","points":30,"aliases":["Conrad","Charles Conrad"],"source":"editorial"},
+  {"name":"Gene Cernan","points":60,"aliases":["Cernan","Eugene Cernan"],"source":"editorial"},
+  {"name":"John Young","points":60,"aliases":["Young"],"source":"editorial"},
+  {"name":"David Scott","points":60,"aliases":["Dave Scott","Scott"],"source":"editorial"},
+  {"name":"Alan Bean","points":85,"aliases":["Bean"],"source":"editorial"},
+  {"name":"Edgar Mitchell","points":85,"aliases":["Mitchell"],"source":"editorial"},
+  {"name":"James Irwin","points":85,"aliases":["Jim Irwin","Irwin"],"source":"editorial"},
+  {"name":"Charlie Duke","points":85,"aliases":["Charles Duke","Duke"],"source":"editorial"},
+  {"name":"Harrison Schmitt","points":100,"aliases":["Schmitt","Jack Schmitt"],"source":"editorial"}
+ ]
+}

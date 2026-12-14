@@ -1,0 +1,14 @@
+{
+ "id": 61,
+ "subject": "Math",
+ "title": "Which positive multiple of 10 can you score with one dart on a standard dartboard?",
+ "fact": "The bullseye scores 50. A triple 20 scores 60, the most a single dart can earn.",
+ "answers": [
+  {"name":"20","points":10,"source":"editorial"},
+  {"name":"50","points":15,"source":"editorial"},
+  {"name":"10","points":30,"source":"editorial"},
+  {"name":"60","points":60,"source":"editorial"},
+  {"name":"40","points":85,"source":"editorial"},
+  {"name":"30","points":100,"source":"editorial"}
+ ]
+}

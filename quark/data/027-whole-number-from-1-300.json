@@ -1,0 +1,28 @@
+{
+ "id": 27,
+ "subject": "Math",
+ "title": "Name a whole number from 1 to 300 divisible by both 3 and 5.",
+ "fact": "A number divisible by both 3 and 5 must be a multiple of 15 because 3 and 5 have no common factor above 1.",
+ "answers": [
+  {"name":"15","points":10,"source":"editorial"},
+  {"name":"30","points":10,"source":"editorial"},
+  {"name":"45","points":10,"source":"editorial"},
+  {"name":"60","points":15,"source":"editorial"},
+  {"name":"75","points":15,"source":"editorial"},
+  {"name":"90","points":15,"source":"editorial"},
+  {"name":"150","points":15,"source":"editorial"},
+  {"name":"300","points":15,"source":"editorial"},
+  {"name":"105","points":30,"source":"editorial"},
+  {"name":"120","points":30,"source":"editorial"},
+  {"name":"135","points":30,"source":"editorial"},
+  {"name":"180","points":30,"source":"editorial"},
+  {"name":"165","points":60,"source":"editorial"},
+  {"name":"195","points":60,"source":"editorial"},
+  {"name":"210","points":60,"source":"editorial"},
+  {"name":"225","points":60,"source":"editorial"},
+  {"name":"240","points":60,"source":"editorial"},
+  {"name":"255","points":85,"source":"editorial"},
+  {"name":"270","points":85,"source":"editorial"},
+  {"name":"285","points":100,"source":"editorial"}
+ ]
+}

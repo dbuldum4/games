@@ -1,0 +1,21 @@
+{
+ "id": 64,
+ "subject": "Math",
+ "title": "Name a positive triangular number under 100.",
+ "fact": "91 is the sum of the first 13 positive integers.",
+ "answers": [
+  {"name":"10","points":10,"source":"editorial"},
+  {"name":"1","points":10,"source":"editorial"},
+  {"name":"3","points":15,"source":"editorial"},
+  {"name":"6","points":30,"source":"editorial"},
+  {"name":"15","points":30,"source":"editorial"},
+  {"name":"21","points":60,"source":"editorial"},
+  {"name":"28","points":60,"source":"editorial"},
+  {"name":"36","points":60,"source":"editorial"},
+  {"name":"45","points":85,"source":"editorial"},
+  {"name":"55","points":85,"source":"editorial"},
+  {"name":"66","points":85,"source":"editorial"},
+  {"name":"78","points":85,"source":"editorial"},
+  {"name":"91","points":100,"source":"editorial"}
+ ]
+}

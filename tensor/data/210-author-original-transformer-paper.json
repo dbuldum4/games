@@ -1,0 +1,16 @@
+{
+ "id": 210,
+ "subject": "AI Lab",
+ "title": "Name an author of the original Transformer paper.",
+ "fact": "The eight authors of Attention Is All You Need are credited with equal contributions.",
+ "answers": [
+  {"name":"Ashish Vaswani","points":10,"aliases":["Vaswani"],"source":"editorial"},
+  {"name":"Noam Shazeer","points":10,"aliases":["Shazeer"],"source":"editorial"},
+  {"name":"Illia Polosukhin","points":15,"aliases":["Polosukhin","Ilya Polosukhin"],"source":"editorial"},
+  {"name":"Niki Parmar","points":30,"aliases":["Parmar"],"source":"editorial"},
+  {"name":"Jakob Uszkoreit","points":60,"aliases":["Uszkoreit"],"source":"editorial"},
+  {"name":"Aidan N Gomez","points":85,"aliases":["Gomez","Aidan Gomez"],"source":"editorial"},
+  {"name":"Llion Jones","points":85,"aliases":["Jones"],"source":"editorial"},
+  {"name":"Lukasz Kaiser","points":100,"aliases":["Kaiser","Łukasz Kaiser"],"source":"editorial"}
+ ]
+}

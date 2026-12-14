@@ -1,0 +1,19 @@
+{
+ "id": 57,
+ "subject": "Math",
+ "title": "Roll two ordinary six-sided dice. What total could you get?",
+ "fact": "Only two ordered rolls make 11. Seven has six possible rolls, more than any other total.",
+ "answers": [
+  {"name":"7","points":10,"source":"editorial"},
+  {"name":"12","points":15,"source":"editorial"},
+  {"name":"2","points":30,"source":"editorial"},
+  {"name":"6","points":30,"source":"editorial"},
+  {"name":"8","points":30,"source":"editorial"},
+  {"name":"4","points":60,"source":"editorial"},
+  {"name":"5","points":60,"source":"editorial"},
+  {"name":"9","points":60,"source":"editorial"},
+  {"name":"3","points":85,"source":"editorial"},
+  {"name":"10","points":85,"source":"editorial"},
+  {"name":"11","points":100,"source":"editorial"}
+ ]
+}

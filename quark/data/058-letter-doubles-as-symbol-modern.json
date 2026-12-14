@@ -1,0 +1,15 @@
+{
+ "id": 58,
+ "subject": "Math",
+ "title": "Which letter doubles as a symbol in the modern Roman numeral system?",
+ "fact": "D stands for 500. In the usual modern notation, CD represents 400 and DC represents 600.",
+ "answers": [
+  {"name":"I","points":10,"source":"editorial"},
+  {"name":"X","points":10,"source":"editorial"},
+  {"name":"V","points":15,"source":"editorial"},
+  {"name":"M","points":30,"source":"editorial"},
+  {"name":"C","points":60,"source":"editorial"},
+  {"name":"L","points":85,"source":"editorial"},
+  {"name":"D","points":100,"source":"editorial"}
+ ]
+}

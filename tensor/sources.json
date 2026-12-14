@@ -1,0 +1,18 @@
+{
+ "agents": ["kaushikb11/awesome-llm-agents", "f13aada3ea489a016f5a0d0d36290685386197f8", "README.md"],
+ "frameworks": ["awelist/awesome-ai-agents", "24de893bfdc247b99689d7a3a28901bcb8e1f382", "README.md"],
+ "sdk": ["Awesome-llms-labs/awesome-ai-agents", "90685bdc9255a652dff90366b7807360ece0ff9a", "README.md"],
+ "runtimes": ["ikaijua/Awesome-AITools", "95dd79371e07a914b379ec6a94b49f5cfeaefd7e", "README.md"],
+ "dev": ["ai-for-developers/awesome-ai-coding-tools", "c2116b74dbfdc0c5e0d944744bedad20035c49b3", "README.md"],
+ "products": ["tankvn/awesome-ai-tools", "175df95e99b80bf52799e9317f85d01b805055a6", "README.md"],
+ "models": ["BerriAI/litellm", "54a35000e666f70f64a7d9167afd6189ebbe079e", "model_prices_and_context_window.json"],
+ "guide": ["huggingface/evaluation-guidebook", "e09b159dddd03498e44929fc45bd581c94c13c7f", "contents/automated-benchmarks/some-evaluation-datasets.md"],
+ "impact": ["serenakeyitan/awesome-ai-agent-benchmarks", "b9ee4009cbf2a5f0ecfd292e0fbe00e89a87faad", "README.md"],
+ "frontier": ["gray311/awesome-agentic-benchmarks", "9ddf444502ba1c8faf94c3e266896a8e4e4bb35a", "README.md"],
+ "science": ["subinium/Awesome-Scientific-LLM-Benchmarks", "1906ab8c0944f8e4f551f98fe4c092c4af3929f1", "README.md"],
+ "rdi": ["RDI-Foundation/awesome-agent-benchmarks", "de378bf319f88d851931fe258248387e35bb814d", "README.md"],
+ "evals": ["onishimura/awesome-ai-agent-evals", "fc16a6682821d06a152218db2ae33be747124363", "README.md"],
+ "tasks": ["yichao-liang/awesome-agent-benchmarks", "e36596d38f4bdc8080a6ba278b902f11150cfb3a", "README.md"],
+ "overview": ["BenchGecko/awesome-llm-benchmarks", "faae40e9a7c4f6a659cf242533240325a74468ae", "README.md"],
+ "tracing": ["aglio-lab/ai-evaluation-tools", "51b57a0b913c3a0f27d84a795d331f25ab9288ef", "README.md"]
+}

@@ -1,0 +1,17 @@
+{
+ "id": 39,
+ "subject": "Technology",
+ "title": "Which big cat gave its name to an Apple operating system from OS X 10.0 through 10.8?",
+ "fact": "Panther was Mac OS X 10.3. After Mountain Lion, Apple switched to California place names.",
+ "answers": [
+  {"name":"Lion","points":10,"source":"editorial"},
+  {"name":"Tiger","points":10,"source":"editorial"},
+  {"name":"Snow Leopard","points":15,"source":"editorial"},
+  {"name":"Leopard","points":30,"source":"editorial"},
+  {"name":"Mountain Lion","points":30,"source":"editorial"},
+  {"name":"Jaguar","points":60,"source":"editorial"},
+  {"name":"Cheetah","points":85,"source":"editorial"},
+  {"name":"Puma","points":85,"source":"editorial"},
+  {"name":"Panther","points":100,"source":"editorial"}
+ ]
+}

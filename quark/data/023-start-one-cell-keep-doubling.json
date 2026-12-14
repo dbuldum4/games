@@ -1,0 +1,25 @@
+{
+ "id": 23,
+ "subject": "Math",
+ "title": "Start with one cell and keep doubling. What population below 100,000 could you see, including the start?",
+ "fact": "Doubling 1 sixteen times gives 65,536. That’s how many distinct values fit in 16 bits.",
+ "answers": [
+  {"name":"2","points":10,"source":"editorial"},
+  {"name":"4","points":10,"source":"editorial"},
+  {"name":"8","points":10,"source":"editorial"},
+  {"name":"16","points":10,"source":"editorial"},
+  {"name":"1","points":15,"source":"editorial"},
+  {"name":"32","points":30,"source":"editorial"},
+  {"name":"64","points":30,"source":"editorial"},
+  {"name":"128","points":30,"source":"editorial"},
+  {"name":"256","points":30,"source":"editorial"},
+  {"name":"512","points":30,"source":"editorial"},
+  {"name":"1024","points":30,"source":"editorial"},
+  {"name":"2048","points":60,"source":"editorial"},
+  {"name":"4096","points":60,"source":"editorial"},
+  {"name":"8192","points":60,"source":"editorial"},
+  {"name":"16384","points":85,"source":"editorial"},
+  {"name":"65536","points":85,"source":"editorial"},
+  {"name":"32768","points":100,"source":"editorial"}
+ ]
+}

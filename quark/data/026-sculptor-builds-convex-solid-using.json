@@ -1,0 +1,13 @@
+{
+ "id": 26,
+ "subject": "Math",
+ "title": "A sculptor builds a convex solid using identical regular faces with the same number at each corner. Which Platonic solid could it be?",
+ "fact": "Icosahedrons have 20 triangular faces. You may have seen one as a 20-sided die.",
+ "answers": [
+  {"name":"Cube","points":10,"aliases":["hexahedron","regular hexahedron"],"source":"editorial"},
+  {"name":"Dodecahedron","points":15,"aliases":["regular dodecahedron"],"source":"editorial"},
+  {"name":"Tetrahedron","points":30,"aliases":["regular tetrahedron"],"source":"editorial"},
+  {"name":"Octahedron","points":30,"aliases":["regular octahedron"],"source":"editorial"},
+  {"name":"Icosahedron","points":100,"aliases":["regular icosahedron"],"source":"editorial"}
+ ]
+}

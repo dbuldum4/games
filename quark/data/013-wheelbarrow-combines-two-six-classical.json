@@ -1,0 +1,14 @@
+{
+ "id": 13,
+ "subject": "Engineering",
+ "title": "A wheelbarrow combines two of the six classical simple machines. What’s any one of the six?",
+ "fact": "A screw works like an inclined plane wrapped around a cylinder.",
+ "answers": [
+  {"name":"Lever","points":10,"source":"editorial"},
+  {"name":"Pulley","points":15,"source":"editorial"},
+  {"name":"Wheel and axle","points":30,"aliases":["wheel","axle"],"source":"editorial"},
+  {"name":"Inclined plane","points":60,"aliases":["ramp"],"source":"editorial"},
+  {"name":"Wedge","points":85,"source":"editorial"},
+  {"name":"Screw","points":100,"source":"editorial"}
+ ]
+}

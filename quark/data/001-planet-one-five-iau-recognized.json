@@ -1,0 +1,21 @@
+{
+ "id": 1,
+ "subject": "Science",
+ "title": "Name a planet or one of the five IAU-recognized dwarf planets in our solar system.",
+ "fact": "Haumea spins so fast that it has an elongated shape.",
+ "answers": [
+  {"name":"Earth","points":10,"aliases":["Terra"],"source":"editorial","fact":"Earth is the only planet in our solar system with liquid oceans on its surface today."},
+  {"name":"Mars","points":10,"source":"editorial","fact":"Mars has two small moons, Phobos and Deimos."},
+  {"name":"Venus","points":15,"source":"editorial"},
+  {"name":"Jupiter","points":15,"source":"editorial"},
+  {"name":"Saturn","points":15,"source":"editorial"},
+  {"name":"Pluto","points":15,"source":"editorial"},
+  {"name":"Mercury","points":30,"source":"editorial"},
+  {"name":"Uranus","points":30,"source":"editorial"},
+  {"name":"Neptune","points":30,"source":"editorial"},
+  {"name":"Eris","points":60,"source":"editorial"},
+  {"name":"Ceres","points":60,"source":"editorial"},
+  {"name":"Makemake","points":85,"source":"editorial"},
+  {"name":"Haumea","points":100,"source":"editorial"}
+ ]
+}

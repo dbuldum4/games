@@ -1,0 +1,14 @@
+{
+ "id": 63,
+ "subject": "Math",
+ "title": "A calculator turns upside down. Which digit still looks like a digit on a seven-segment display?",
+ "fact": "The digits 0, 2, 5 and 8 rotate into themselves. The digits 6 and 9 exchange places.",
+ "answers": [
+  {"name":"8","points":10,"source":"editorial"},
+  {"name":"0","points":15,"source":"editorial"},
+  {"name":"6","points":30,"source":"editorial"},
+  {"name":"9","points":60,"source":"editorial"},
+  {"name":"2","points":85,"source":"editorial"},
+  {"name":"5","points":100,"source":"editorial"}
+ ]
+}

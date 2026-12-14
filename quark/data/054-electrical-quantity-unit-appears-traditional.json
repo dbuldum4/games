@@ -1,0 +1,14 @@
+{
+ "id": 54,
+ "subject": "Engineering",
+ "title": "Which electrical quantity or unit appears on a traditional three-function multimeter?",
+ "fact": "A traditional volt-ohm-milliammeter combines three instruments. Ohms measure how strongly a component resists electric current.",
+ "answers": [
+  {"name":"Voltage","points":10,"aliases":["electric potential difference","potential difference"],"source":"editorial"},
+  {"name":"Current","points":15,"aliases":["electric current","amperage"],"source":"editorial"},
+  {"name":"Resistance","points":30,"aliases":["electrical resistance"],"source":"editorial"},
+  {"name":"Volt","points":60,"aliases":["V","volts"],"source":"editorial"},
+  {"name":"Ampere","points":85,"aliases":["amp","amps","amperes","a","milliamp","milliampere","milliamps","milliamperes","mA"],"source":"editorial"},
+  {"name":"Ohm","points":100,"aliases":["ohms","Ω"],"source":"editorial"}
+ ]
+}

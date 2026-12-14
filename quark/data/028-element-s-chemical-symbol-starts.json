@@ -1,0 +1,18 @@
+{
+ "id": 28,
+ "subject": "Science",
+ "title": "Which element’s chemical symbol starts with a different letter than its English name?",
+ "fact": "Antimony gets Sb from stibium, its Latin name. The same pattern gives gold Au from aurum and iron Fe from ferrum.",
+ "answers": [
+  {"name":"Gold","points":10,"aliases":["Au"],"source":"editorial"},
+  {"name":"Iron","points":10,"aliases":["Fe"],"source":"editorial"},
+  {"name":"Sodium","points":15,"aliases":["Na"],"source":"editorial"},
+  {"name":"Silver","points":30,"aliases":["Ag"],"source":"editorial"},
+  {"name":"Lead","points":30,"aliases":["Pb"],"source":"editorial"},
+  {"name":"Potassium","points":30,"aliases":["K"],"source":"editorial"},
+  {"name":"Mercury","points":60,"aliases":["Hg"],"source":"editorial"},
+  {"name":"Tungsten","points":60,"aliases":["W"],"source":"editorial"},
+  {"name":"Tin","points":85,"aliases":["Sn"],"source":"editorial"},
+  {"name":"Antimony","points":100,"aliases":["Sb"],"source":"editorial"}
+ ]
+}
