@@ -9,10 +9,10 @@
   {"name":"Parquet","points":10,"aliases":["Apache Parquet"],"source":"editorial"},
   {"name":"TSV","points":10,"source":"editorial"},
   {"name":"JSON Lines","points":10,"aliases":["JSONL","ndjson"],"source":"editorial"},
-  {"name":"TXT","points":10,"aliases":["text"],"source":"editorial"},
-  {"name":"Excel","points":10,"aliases":["XLSX"],"source":"editorial"},
-  {"name":"HDF5","points":10,"aliases":["h5"],"source":"editorial"},
-  {"name":"NumPy","points":10,"aliases":["NPY"],"source":"editorial"},
+  {"name":"TXT","points":15,"aliases":["text"],"source":"editorial"},
+  {"name":"Excel","points":15,"aliases":["XLSX"],"source":"editorial"},
+  {"name":"HDF5","points":15,"aliases":["h5"],"source":"editorial"},
+  {"name":"NumPy","points":15,"aliases":["NPY"],"source":"editorial"},
   {"name":"NPZ","points":15,"source":"editorial"},
   {"name":"Pickle","points":15,"aliases":["pkl"],"source":"editorial"},
   {"name":"TFRecord","points":15,"source":"editorial"},
@@ -69,5 +69,6 @@
   {"name":"RDS","points":85,"source":"editorial"},
   {"name":"Delta Lake","points":85,"source":"editorial"},
   {"name":"Lance","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -58,5 +58,6 @@
   {"name":"Byte fallback","points":85,"source":"editorial"},
   {"name":"CharCNN","points":85,"source":"editorial"},
   {"name":"Character n-grams","points":100,"aliases":["character ngram"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

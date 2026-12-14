@@ -47,5 +47,6 @@
   {"name":"Bayesian target encoding","points":85,"source":"registry","aliases":["bayesiantarget"]},
   {"name":"One versus all encoding","points":85,"source":"registry","aliases":["oneversusall"]},
   {"name":"James Stein encoding","points":100,"aliases":["jamesstein"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

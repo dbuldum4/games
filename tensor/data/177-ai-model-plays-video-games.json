@@ -50,5 +50,6 @@
   {"name":"GTrXL","points":85,"source":"registry"},
   {"name":"Dreamer 4","points":85,"source":"registry"},
   {"name":"EfficientZero","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -68,7 +68,7 @@
   {"name":"OpenCLIP","points":85,"source":"editorial"},
   {"name":"Cerebras GPT","points":85,"source":"editorial"},
   {"name":"Zephyr","points":85,"source":"editorial"},
-  {"name":"Vicuna","points":85,"source":"editorial"},
+  {"name":"Vicuna","points":30,"source":"editorial"},
   {"name":"WizardLM","points":85,"source":"editorial"},
   {"name":"DeepSeek VL","points":85,"source":"editorial"},
   {"name":"InternVL","points":85,"source":"editorial"},
@@ -80,7 +80,8 @@
   {"name":"BLOOMZ","points":85,"source":"editorial"},
   {"name":"MiniCPM","points":85,"source":"editorial"},
   {"name":"OLMoE","points":85,"source":"editorial"},
-  {"name":"DistilBERT","points":85,"source":"editorial"},
+  {"name":"DistilBERT","points":30,"source":"editorial"},
   {"name":"OLMo 2","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

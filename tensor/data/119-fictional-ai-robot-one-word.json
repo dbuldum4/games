@@ -53,8 +53,8 @@
   {"name":"Lore","points":85,"source":"editorial"},
   {"name":"Soji","points":85,"source":"editorial"},
   {"name":"Brainiac","points":85,"source":"editorial"},
-  {"name":"Kryten","points":85,"source":"editorial"},
-  {"name":"Robbie","points":85,"source":"editorial"},
+  {"name":"Kryten","points":60,"source":"editorial"},
+  {"name":"Robbie","points":60,"source":"editorial"},
   {"name":"Box","points":85,"source":"editorial"},
   {"name":"Jane","points":85,"source":"editorial"},
   {"name":"Jocasta","points":85,"source":"editorial"},
@@ -63,7 +63,7 @@
   {"name":"Orac","points":85,"source":"editorial"},
   {"name":"Norman","points":85,"source":"editorial"},
   {"name":"AIDAN","points":85,"source":"editorial"},
-  {"name":"Multivac","points":85,"source":"editorial"},
+  {"name":"Multivac","points":60,"source":"editorial"},
   {"name":"Minds","points":85,"source":"editorial"},
   {"name":"Gerty","points":85,"source":"editorial"},
   {"name":"Durandal","points":85,"source":"editorial"},
@@ -74,7 +74,8 @@
   {"name":"Codsworth","points":85,"source":"editorial"},
   {"name":"Eddie","points":85,"source":"editorial"},
   {"name":"Cylon","points":85,"aliases":["Cylons"],"source":"editorial"},
-  {"name":"Holly","points":85,"source":"editorial"},
+  {"name":"Holly","points":60,"source":"editorial"},
   {"name":"Wintermute","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

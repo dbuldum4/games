@@ -7,7 +7,7 @@
   {"name":"LMArena","points":10,"aliases":["Chatbot Arena","Arena","LMSYS"],"source":"editorial"},
   {"name":"Hugging Face Open LLM Leaderboard","points":10,"aliases":["Open LLM Leaderboard"],"source":"editorial"},
   {"name":"Artificial Analysis","points":10,"source":"editorial"},
-  {"name":"OpenRouter","points":10,"source":"editorial"},
+  {"name":"OpenRouter","points":15,"source":"editorial"},
   {"name":"SWE bench","points":15,"source":"editorial"},
   {"name":"LiveBench","points":15,"source":"editorial"},
   {"name":"HELM","points":15,"source":"editorial"},
@@ -39,7 +39,7 @@
   {"name":"Open ASR Leaderboard","points":85,"source":"editorial"},
   {"name":"OpenRouter Rankings","points":85,"source":"editorial"},
   {"name":"SuperGLUE","points":85,"source":"editorial"},
-  {"name":"GLUE","points":85,"source":"editorial"},
+  {"name":"GLUE","points":60,"source":"editorial"},
   {"name":"Open LLM Perf Leaderboard","points":85,"source":"editorial"},
   {"name":"Artificial Analysis Coding Agent Index","points":85,"source":"benchmark index snapshot"},
   {"name":"BFCL V4 Leaderboard","points":85,"source":"benchmark index snapshot"},
@@ -56,5 +56,6 @@
   {"name":"SEAL Leaderboards","points":85,"source":"benchmark index snapshot"},
   {"name":"Vellum LLM Leaderboard","points":85,"source":"benchmark index snapshot"},
   {"name":"EvalPlus","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

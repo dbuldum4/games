@@ -57,5 +57,6 @@
   {"name":"Procrustes distance","points":85,"aliases":["procrustes"],"source":"editorial"},
   {"name":"Vector norm","points":85,"source":"editorial"},
   {"name":"Chebyshev distance","points":100,"aliases":["Chebyshev"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

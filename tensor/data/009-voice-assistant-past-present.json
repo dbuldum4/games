@@ -70,5 +70,6 @@
   {"name":"Mycroft Mark I","points":85,"source":"editorial"},
   {"name":"Samsung Galaxy AI","points":85,"source":"editorial"},
   {"name":"S Voice","points":100,"aliases":["Samsung S Voice"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

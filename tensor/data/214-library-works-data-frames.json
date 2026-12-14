@@ -6,16 +6,16 @@
  "answers": [
   {"name":"pandas","points":10,"source":"editorial"},
   {"name":"Polars","points":10,"source":"editorial"},
-  {"name":"NumPy","points":10,"source":"editorial"},
-  {"name":"PySpark","points":10,"aliases":["Spark"],"source":"editorial"},
-  {"name":"Dask","points":10,"source":"editorial"},
-  {"name":"PyArrow","points":10,"aliases":["Arrow"],"source":"editorial"},
-  {"name":"scikit learn","points":15,"aliases":["sklearn"],"source":"editorial"},
-  {"name":"Matplotlib","points":15,"source":"editorial"},
-  {"name":"Seaborn","points":15,"source":"editorial"},
-  {"name":"Plotly","points":15,"source":"editorial"},
-  {"name":"TensorFlow","points":15,"source":"editorial"},
-  {"name":"PyTorch","points":15,"source":"editorial"},
+  {"name":"NumPy","points":15,"source":"editorial"},
+  {"name":"PySpark","points":15,"aliases":["Spark"],"source":"editorial"},
+  {"name":"Dask","points":15,"source":"editorial"},
+  {"name":"PyArrow","points":15,"aliases":["Arrow"],"source":"editorial"},
+  {"name":"scikit learn","points":30,"aliases":["sklearn"],"source":"editorial"},
+  {"name":"Matplotlib","points":30,"source":"editorial"},
+  {"name":"Seaborn","points":30,"source":"editorial"},
+  {"name":"Plotly","points":30,"source":"editorial"},
+  {"name":"TensorFlow","points":30,"source":"editorial"},
+  {"name":"PyTorch","points":30,"source":"editorial"},
   {"name":"ggplot2","points":15,"source":"editorial"},
   {"name":"dplyr","points":15,"source":"editorial"},
   {"name":"tidyverse","points":15,"source":"editorial"},
@@ -52,5 +52,6 @@
   {"name":"PyJanitor","points":85,"source":"editorial"},
   {"name":"Pandas API on Spark","points":85,"source":"editorial"},
   {"name":"Narwhals","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

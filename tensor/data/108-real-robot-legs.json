@@ -8,12 +8,12 @@
   {"name":"Atlas","points":10,"aliases":["Boston Dynamics Atlas"],"source":"editorial"},
   {"name":"Optimus","points":10,"aliases":["Tesla Bot"],"source":"editorial"},
   {"name":"ASIMO","points":10,"source":"editorial"},
-  {"name":"Digit","points":10,"source":"editorial"},
-  {"name":"Unitree G1","points":10,"source":"editorial"},
-  {"name":"Unitree Go1","points":10,"source":"editorial"},
-  {"name":"Unitree Go2","points":10,"source":"editorial"},
+  {"name":"Digit","points":15,"source":"editorial"},
+  {"name":"Unitree G1","points":15,"source":"editorial"},
+  {"name":"Unitree Go1","points":15,"source":"editorial"},
+  {"name":"Unitree Go2","points":15,"source":"editorial"},
   {"name":"BigDog","points":10,"source":"editorial"},
-  {"name":"LittleDog","points":10,"source":"editorial"},
+  {"name":"LittleDog","points":15,"source":"editorial"},
   {"name":"SpotMini","points":15,"source":"editorial"},
   {"name":"Cheetah","points":15,"source":"editorial"},
   {"name":"MIT Cheetah","points":15,"source":"editorial"},
@@ -79,5 +79,6 @@
   {"name":"Optimus Gen 2","points":85,"source":"editorial"},
   {"name":"Atlas Electric","points":85,"source":"editorial"},
   {"name":"Ascento","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

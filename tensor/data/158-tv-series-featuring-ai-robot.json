@@ -7,14 +7,14 @@
   {"name":"Black Mirror","points":10,"source":"editorial"},
   {"name":"Westworld","points":10,"source":"editorial"},
   {"name":"Star Trek","points":10,"source":"editorial"},
-  {"name":"Doctor Who","points":10,"source":"editorial"},
+  {"name":"Doctor Who","points":15,"source":"editorial"},
   {"name":"Futurama","points":10,"source":"editorial"},
-  {"name":"The Simpsons","points":10,"source":"editorial"},
-  {"name":"Rick and Morty","points":10,"source":"editorial"},
+  {"name":"The Simpsons","points":15,"source":"editorial"},
+  {"name":"Rick and Morty","points":15,"source":"editorial"},
   {"name":"Battlestar Galactica","points":10,"source":"editorial"},
   {"name":"Person of Interest","points":10,"source":"editorial"},
   {"name":"Star Trek The Next Generation","points":10,"aliases":["TNG"],"source":"editorial"},
-  {"name":"Lost in Space","points":10,"source":"editorial"},
+  {"name":"Lost in Space","points":15,"source":"editorial"},
   {"name":"The Mandalorian","points":15,"source":"editorial"},
   {"name":"Star Wars The Clone Wars","points":15,"source":"editorial"},
   {"name":"Star Wars Rebels","points":15,"source":"editorial"},
@@ -88,5 +88,6 @@
   {"name":"Buck Rogers in the 25th Century","points":85,"source":"editorial"},
   {"name":"Max Headroom","points":85,"source":"editorial"},
   {"name":"Caprica","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -55,5 +55,6 @@
   {"name":"Hinge loss","points":85,"aliases":["Hinge"],"source":"editorial"},
   {"name":"Calibration error","points":85,"source":"editorial"},
   {"name":"DOR","points":100,"aliases":["diagnostic odds ratio"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

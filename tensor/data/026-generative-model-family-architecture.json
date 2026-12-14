@@ -85,8 +85,8 @@
   {"name":"MAF","points":85,"source":"editorial"},
   {"name":"IAF","points":85,"source":"editorial"},
   {"name":"NICE","points":85,"source":"editorial"},
-  {"name":"StyleGAN2","points":85,"source":"editorial"},
-  {"name":"StyleGAN3","points":85,"source":"editorial"},
+  {"name":"StyleGAN2","points":60,"source":"editorial"},
+  {"name":"StyleGAN3","points":60,"source":"editorial"},
   {"name":"ProGAN","points":85,"source":"editorial"},
   {"name":"StarGAN","points":85,"source":"editorial"},
   {"name":"InfoGAN","points":85,"source":"editorial"},
@@ -145,5 +145,6 @@
   {"name":"RNN Transducer","points":85,"source":"editorial"},
   {"name":"BigGAN Deep","points":85,"source":"editorial"},
   {"name":"GLOW-TTS","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

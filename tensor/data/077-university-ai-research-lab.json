@@ -44,12 +44,12 @@
   {"name":"USC","points":60,"aliases":["uscuniversity"],"source":"editorial"},
   {"name":"Duke","points":60,"aliases":["dukeuniversity"],"source":"editorial"},
   {"name":"Brown","points":85,"aliases":["brownuniversity"],"source":"editorial"},
-  {"name":"Purdue","points":85,"aliases":["purdueuniversity"],"source":"editorial"},
+  {"name":"Purdue","points":60,"aliases":["purdueuniversity"],"source":"editorial"},
   {"name":"University of Sydney","points":85,"aliases":["Sydney"],"source":"editorial"},
   {"name":"University of Melbourne","points":85,"aliases":["melbourne"],"source":"editorial"},
-  {"name":"University of Chicago","points":85,"aliases":["chicago"],"source":"editorial"},
-  {"name":"Johns Hopkins","points":85,"aliases":["johnshopkinsuniversity"],"source":"editorial"},
-  {"name":"University of Wisconsin Madison","points":85,"aliases":["wisconsinmadison"],"source":"editorial"},
+  {"name":"University of Chicago","points":60,"aliases":["chicago"],"source":"editorial"},
+  {"name":"Johns Hopkins","points":60,"aliases":["johnshopkinsuniversity"],"source":"editorial"},
+  {"name":"University of Wisconsin Madison","points":60,"aliases":["wisconsinmadison"],"source":"editorial"},
   {"name":"University of Illinois","points":85,"aliases":["illinois"],"source":"editorial"},
   {"name":"University of British Columbia","points":85,"aliases":["UBC","britishcolumbia","ubcuniversity"],"source":"editorial"},
   {"name":"University of Manchester","points":85,"aliases":["manchester"],"source":"editorial"},
@@ -57,5 +57,6 @@
   {"name":"University of Oxford","points":85,"source":"editorial"},
   {"name":"University of Cambridge","points":85,"source":"editorial"},
   {"name":"Saarland University","points":100,"aliases":["saarland","saarlanduniversityuniversity"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -154,7 +154,7 @@
   {"name":"IKAROS","points":85,"source":"editorial"},
   {"name":"Cygnus","points":85,"source":"editorial"},
   {"name":"Progress","points":85,"source":"editorial"},
-  {"name":"New Shepard","points":85,"source":"editorial"},
+  {"name":"New Shepard","points":30,"source":"editorial"},
   {"name":"SpaceShipOne","points":85,"source":"editorial"},
   {"name":"SpaceShipTwo","points":85,"source":"editorial"},
   {"name":"Sputnik 2","points":85,"source":"editorial"},

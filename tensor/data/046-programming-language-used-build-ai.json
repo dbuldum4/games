@@ -74,5 +74,6 @@
   {"name":"CUDA PTX","points":85,"source":"editorial"},
   {"name":"Perl 6","points":85,"source":"editorial"},
   {"name":"POP-11","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

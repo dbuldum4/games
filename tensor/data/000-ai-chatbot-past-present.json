@@ -24,8 +24,8 @@
   {"name":"ChatSonic","points":30,"source":"editorial"},
   {"name":"Le Chat","points":30,"aliases":["Mistral","Mistral Le Chat"],"source":"editorial"},
   {"name":"Qwen Chat","points":30,"aliases":["Qwen"],"source":"editorial"},
-  {"name":"Amazon Q Developer","points":30,"aliases":["qdeveloper"],"source":"editorial"},
-  {"name":"OpenAI Codex","points":30,"aliases":["Codex"],"source":"editorial"},
+  {"name":"Amazon Q Developer","points":60,"aliases":["qdeveloper"],"source":"editorial"},
+  {"name":"OpenAI Codex","points":60,"aliases":["Codex"],"source":"editorial"},
   {"name":"HuggingChat","points":60,"aliases":["Hugging Face Chat","huggingface"],"source":"editorial"},
   {"name":"Ernie Bot","points":60,"aliases":["Ernie","Wenxin Yiyan"],"source":"editorial"},
   {"name":"Kimi","points":60,"aliases":["Moonshot Kimi"],"source":"editorial"},
@@ -64,9 +64,9 @@
   {"name":"AICamp","points":85,"source":"editorial"},
   {"name":"Gali Chat","points":85,"source":"editorial"},
   {"name":"Dmwithme","points":85,"source":"editorial"},
-  {"name":"Claude Haiku","points":85,"source":"editorial"},
-  {"name":"Claude Sonnet","points":85,"source":"editorial"},
-  {"name":"Claude Opus","points":85,"source":"editorial"},
+  {"name":"Claude Haiku","points":30,"source":"editorial"},
+  {"name":"Claude Sonnet","points":30,"source":"editorial"},
+  {"name":"Claude Opus","points":30,"source":"editorial"},
   {"name":"Claude Cowork","points":85,"source":"editorial"},
   {"name":"Claude Desktop","points":85,"source":"editorial"},
   {"name":"ChatGLM3","points":85,"source":"editorial"},
@@ -173,5 +173,6 @@
   {"name":"WizyChat","points":85,"source":"benchmark index snapshot"},
   {"name":"Whismer","points":85,"source":"benchmark index snapshot"},
   {"name":"PARRY","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

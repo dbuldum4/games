@@ -7,8 +7,8 @@
   {"name":"LibriSpeech","points":10,"source":"editorial"},
   {"name":"Common Voice","points":10,"aliases":["Mozilla Common Voice"],"source":"editorial"},
   {"name":"AudioSet","points":10,"source":"editorial"},
-  {"name":"Speech Commands","points":10,"aliases":["Google Speech Commands"],"source":"editorial"},
-  {"name":"LJSpeech","points":10,"source":"editorial"},
+  {"name":"Speech Commands","points":15,"aliases":["Google Speech Commands"],"source":"editorial"},
+  {"name":"LJSpeech","points":15,"source":"editorial"},
   {"name":"VCTK","points":15,"source":"editorial"},
   {"name":"TIMIT","points":15,"source":"editorial"},
   {"name":"VoxCeleb","points":15,"source":"editorial"},
@@ -58,5 +58,6 @@
   {"name":"xtreme_s","points":85,"source":"editorial"},
   {"name":"yes_no","points":85,"source":"editorial"},
   {"name":"TinySOL","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -87,7 +87,7 @@
   {"name":"Study Mode","points":85,"source":"editorial"},
   {"name":"Agent Builder","points":85,"source":"editorial"},
   {"name":"ChatKit","points":85,"source":"editorial"},
-  {"name":"OpenAI Agents SDK","points":85,"aliases":["Agents SDK"],"source":"editorial"},
+  {"name":"OpenAI Agents SDK","points":30,"aliases":["Agents SDK"],"source":"editorial"},
   {"name":"Realtime API","points":85,"source":"editorial"},
   {"name":"Assistants API","points":85,"source":"editorial"},
   {"name":"Responses API","points":85,"source":"editorial"},
@@ -99,10 +99,10 @@
   {"name":"ChatGPT for Mac","points":85,"source":"editorial"},
   {"name":"GPT-4o Realtime","points":85,"source":"editorial"},
   {"name":"GPT-4o Audio","points":85,"source":"editorial"},
-  {"name":"GPT-4o Transcribe","points":85,"source":"editorial"},
+  {"name":"GPT-4o Transcribe","points":60,"source":"editorial"},
   {"name":"GPT-4o mini transcribe","points":85,"source":"editorial"},
-  {"name":"GPT-4o mini TTS","points":85,"source":"editorial"},
-  {"name":"TTS-1","points":85,"source":"editorial"},
+  {"name":"GPT-4o mini TTS","points":60,"source":"editorial"},
+  {"name":"TTS-1","points":60,"source":"editorial"},
   {"name":"TTS-1 HD","points":85,"source":"editorial"},
   {"name":"Text Embedding Ada 002","points":85,"aliases":["ada002"],"source":"editorial"},
   {"name":"Text embedding 3 large","points":85,"source":"editorial"},
@@ -118,7 +118,7 @@
   {"name":"O1-preview","points":85,"source":"editorial"},
   {"name":"O3 Deep Research","points":85,"source":"editorial"},
   {"name":"O4-mini Deep Research","points":85,"source":"editorial"},
-  {"name":"GPT-3.5 Turbo","points":85,"source":"editorial"},
+  {"name":"GPT-3.5 Turbo","points":30,"source":"editorial"},
   {"name":"GPT-4 32k","points":85,"source":"editorial"},
   {"name":"Omni Moderation","points":85,"source":"editorial"},
   {"name":"OpenAI Safety Gym","points":85,"aliases":["Safety Gym"],"source":"editorial"},
@@ -256,5 +256,6 @@
   {"name":"gpt-6.2-astra-law","points":85,"source":"benchmark index snapshot"},
   {"name":"gpt-live-1.1","points":85,"source":"benchmark index snapshot"},
   {"name":"Sparse Transformer","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

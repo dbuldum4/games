@@ -30,9 +30,9 @@
   {"name":"Canadarm2","points":30,"source":"editorial"},
   {"name":"Dextre","points":30,"source":"editorial"},
   {"name":"Astrobee","points":30,"source":"editorial"},
-  {"name":"Bumble","points":30,"source":"editorial"},
-  {"name":"Honey","points":30,"source":"editorial"},
-  {"name":"Queen","points":30,"source":"editorial"},
+  {"name":"Bumble","points":60,"source":"editorial"},
+  {"name":"Honey","points":60,"source":"editorial"},
+  {"name":"Queen","points":60,"source":"editorial"},
   {"name":"CIMON","points":30,"source":"editorial"},
   {"name":"CIMON 2","points":30,"source":"editorial"},
   {"name":"Kirobo","points":30,"source":"editorial"},
@@ -66,5 +66,6 @@
   {"name":"Robotic Refueling Mission","points":85,"source":"editorial"},
   {"name":"European Robotic Arm","points":85,"source":"editorial"},
   {"name":"FEDOR","points":100,"aliases":["Skybot F 850"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

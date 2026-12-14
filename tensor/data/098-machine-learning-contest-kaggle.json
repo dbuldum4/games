@@ -8,9 +8,9 @@
   {"name":"House Prices","points":10,"aliases":["House Prices Advanced Regression Techniques"],"source":"editorial"},
   {"name":"Digit Recognizer","points":10,"aliases":["MNIST"],"source":"editorial"},
   {"name":"Spaceship Titanic","points":10,"source":"editorial"},
-  {"name":"Store Sales","points":10,"source":"editorial"},
-  {"name":"Histopathologic Cancer Detection","points":10,"source":"editorial"},
-  {"name":"Dog Breed Identification","points":10,"source":"editorial"},
+  {"name":"Store Sales","points":15,"source":"editorial"},
+  {"name":"Histopathologic Cancer Detection","points":30,"source":"editorial"},
+  {"name":"Dog Breed Identification","points":15,"source":"editorial"},
   {"name":"Dogs vs Cats","points":10,"aliases":["Cats_vs_dogs"],"source":"editorial"},
   {"name":"Facial Keypoints Detection","points":15,"source":"editorial"},
   {"name":"Disaster Tweets","points":15,"aliases":["Natural Language Processing with Disaster Tweets"],"source":"editorial"},
@@ -63,5 +63,6 @@
   {"name":"Iceberg Classifier Challenge","points":85,"source":"editorial"},
   {"name":"Mercari Price Suggestion Challenge","points":85,"source":"editorial"},
   {"name":"Leaf Classification","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

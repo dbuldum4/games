@@ -9,9 +9,9 @@
   {"name":"Music generation","points":10,"source":"editorial"},
   {"name":"Speech synthesis","points":10,"aliases":["Text to speech","TTS"],"source":"editorial"},
   {"name":"Voice cloning","points":10,"source":"editorial"},
-  {"name":"Translation","points":10,"source":"editorial"},
-  {"name":"Noise reduction","points":10,"aliases":["denoising","Noise removal"],"source":"editorial"},
-  {"name":"Speaker recognition","points":10,"source":"editorial"},
+  {"name":"Translation","points":15,"source":"editorial"},
+  {"name":"Noise reduction","points":15,"aliases":["denoising","Noise removal"],"source":"editorial"},
+  {"name":"Speaker recognition","points":15,"source":"editorial"},
   {"name":"Sound classification","points":15,"aliases":["audio classification"],"source":"editorial"},
   {"name":"Source separation","points":15,"source":"editorial"},
   {"name":"Vocal separation","points":15,"aliases":["stem separation"],"source":"editorial"},
@@ -67,5 +67,6 @@
   {"name":"Lyrics alignment","points":85,"source":"editorial"},
   {"name":"Audio question answering","points":85,"source":"editorial"},
   {"name":"Acoustic scene classification","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

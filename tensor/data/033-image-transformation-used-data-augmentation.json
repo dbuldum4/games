@@ -62,5 +62,6 @@
   {"name":"Perspective warp","points":85,"aliases":["randomperspectivewarp"],"source":"editorial"},
   {"name":"Erasing","points":85,"source":"editorial"},
   {"name":"Solarize","points":100,"aliases":["Solarization","randomsolarize","randomsolarization"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

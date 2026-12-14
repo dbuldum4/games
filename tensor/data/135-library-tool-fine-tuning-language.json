@@ -11,8 +11,8 @@
   {"name":"PEFT","points":30,"source":"editorial"},
   {"name":"TRL","points":30,"source":"editorial"},
   {"name":"DeepSpeed","points":30,"source":"editorial"},
-  {"name":"JAX","points":30,"source":"editorial"},
-  {"name":"Haiku","points":30,"source":"editorial"},
+  {"name":"JAX","points":60,"source":"editorial"},
+  {"name":"Haiku","points":60,"source":"editorial"},
   {"name":"Axolotl","points":60,"source":"editorial"},
   {"name":"Unsloth","points":60,"source":"editorial"},
   {"name":"Nanotron","points":60,"source":"editorial"},
@@ -29,7 +29,7 @@
   {"name":"Bitsandbytes","points":60,"source":"editorial"},
   {"name":"Megatron LM","points":85,"source":"editorial"},
   {"name":"Meta Lingua","points":85,"source":"editorial"},
-  {"name":"Flax","points":85,"source":"editorial"},
+  {"name":"Flax","points":60,"source":"editorial"},
   {"name":"Optax","points":85,"source":"editorial"},
   {"name":"Colossal AI","points":85,"source":"editorial"},
   {"name":"Torchtune","points":85,"source":"editorial"},
@@ -37,7 +37,7 @@
   {"name":"Fairseq","points":85,"source":"editorial"},
   {"name":"OpenNMT","points":85,"source":"editorial"},
   {"name":"MLX LM","points":85,"source":"editorial"},
-  {"name":"QLoRA","points":85,"source":"editorial"},
+  {"name":"QLoRA","points":30,"source":"editorial"},
   {"name":"Llama Factory","points":85,"source":"editorial"},
   {"name":"Alpaca LoRA","points":85,"source":"editorial"},
   {"name":"Alpaca Farm","points":85,"source":"editorial"},
@@ -50,7 +50,7 @@
   {"name":"DeepSpeed Chat","points":85,"source":"editorial"},
   {"name":"Llama Recipes","points":85,"source":"editorial"},
   {"name":"Simple Transformers","points":85,"source":"editorial"},
-  {"name":"Sentence Transformers","points":85,"source":"editorial"},
+  {"name":"Sentence Transformers","points":60,"source":"editorial"},
   {"name":"Azure Machine Learning","points":85,"aliases":["azuremachine"],"source":"editorial"},
   {"name":"Vertex AI","points":85,"source":"editorial"},
   {"name":"Amazon SageMaker","points":85,"source":"editorial"},
@@ -73,5 +73,6 @@
   {"name":"Optimum","points":85,"source":"editorial"},
   {"name":"Swift","points":85,"aliases":["ms swift"],"source":"editorial"},
   {"name":"LitGPT","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

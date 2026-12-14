@@ -66,5 +66,6 @@
   {"name":"Levy","points":85,"source":"editorial"},
   {"name":"Inverse Gaussian","points":85,"source":"editorial"},
   {"name":"Gumbel","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

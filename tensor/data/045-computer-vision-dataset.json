@@ -185,5 +185,6 @@
   {"name":"Wit_kaggle","points":85,"source":"editorial"},
   {"name":"Youtube_vis","points":85,"source":"editorial"},
   {"name":"Fashion-MNIST","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

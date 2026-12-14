@@ -10,11 +10,11 @@
   {"name":"Claptrap","points":10,"source":"editorial"},
   {"name":"SHODAN","points":10,"source":"editorial"},
   {"name":"2B","points":10,"source":"editorial"},
-  {"name":"Mega Man","points":10,"source":"editorial"},
-  {"name":"Metal Sonic","points":10,"source":"editorial"},
-  {"name":"R2 D2","points":10,"source":"editorial"},
-  {"name":"C 3PO","points":10,"source":"editorial"},
-  {"name":"Bastion","points":10,"source":"editorial"},
+  {"name":"Mega Man","points":15,"source":"editorial"},
+  {"name":"Metal Sonic","points":15,"source":"editorial"},
+  {"name":"R2 D2","points":15,"source":"editorial"},
+  {"name":"C 3PO","points":15,"source":"editorial"},
+  {"name":"Bastion","points":15,"source":"editorial"},
   {"name":"Zenyatta","points":15,"source":"editorial"},
   {"name":"Orisa","points":15,"source":"editorial"},
   {"name":"Echo","points":15,"source":"editorial"},
@@ -87,5 +87,6 @@
   {"name":"Daedalus","points":85,"source":"editorial"},
   {"name":"Icarus","points":85,"source":"editorial"},
   {"name":"Mr New Vegas","points":100,"aliases":["Mister New Vegas"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -115,5 +115,6 @@
   {"name":"Reachy","points":85,"aliases":["Reachy 2"],"source":"editorial"},
   {"name":"Leju Kuavo","points":85,"aliases":["Kuavo"],"source":"editorial"},
   {"name":"Kengoro","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -7,13 +7,13 @@
   {"name":"Deep Blue","points":10,"aliases":["IBM Deep Blue"],"source":"editorial","fact":"IBM’s Deep Blue defeated Garry Kasparov in their 1997 rematch."},
   {"name":"Stockfish","points":10,"source":"editorial"},
   {"name":"AlphaZero","points":10,"source":"editorial"},
-  {"name":"Deep Thought","points":10,"source":"editorial"},
-  {"name":"Fritz","points":10,"source":"editorial"},
+  {"name":"Deep Thought","points":15,"source":"editorial"},
+  {"name":"Fritz","points":15,"source":"editorial"},
   {"name":"Leela Chess Zero","points":15,"aliases":["Lc0","Leela"],"source":"editorial"},
   {"name":"Deep Fritz","points":15,"source":"editorial"},
   {"name":"Komodo","points":15,"source":"editorial"},
   {"name":"Chessmaster","points":15,"source":"editorial"},
-  {"name":"Chess.com bots","points":15,"aliases":["Mittens"],"source":"editorial"},
+  {"name":"Chess.com bots","points":30,"aliases":["Mittens"],"source":"editorial"},
   {"name":"Maia","points":30,"source":"editorial"},
   {"name":"Hydra","points":30,"source":"editorial"},
   {"name":"Rybka","points":30,"source":"editorial"},
@@ -48,5 +48,6 @@
   {"name":"Chiron","points":85,"source":"editorial"},
   {"name":"Zappa","points":85,"source":"editorial"},
   {"name":"ChipTest","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

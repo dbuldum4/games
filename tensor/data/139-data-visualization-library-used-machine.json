@@ -11,12 +11,12 @@
   {"name":"Weights and Biases","points":15,"aliases":["wandb"],"source":"editorial"},
   {"name":"Ggplot2","points":30,"source":"editorial"},
   {"name":"Tableau","points":30,"source":"editorial"},
-  {"name":"Pandas","points":30,"source":"editorial"},
+  {"name":"Pandas","points":60,"source":"editorial"},
   {"name":"Bokeh","points":30,"source":"editorial"},
-  {"name":"MLflow","points":30,"source":"editorial"},
-  {"name":"Opik","points":30,"source":"editorial"},
+  {"name":"MLflow","points":60,"source":"editorial"},
+  {"name":"Opik","points":60,"source":"editorial"},
   {"name":"Orange","points":30,"source":"editorial"},
-  {"name":"Pillow","points":30,"source":"editorial"},
+  {"name":"Pillow","points":85,"source":"editorial"},
   {"name":"Altair","points":60,"source":"editorial"},
   {"name":"SHAP","points":60,"source":"editorial"},
   {"name":"Streamlit","points":60,"source":"editorial"},
@@ -82,5 +82,6 @@
   {"name":"Observable Plot","points":85,"source":"editorial"},
   {"name":"Vega Lite","points":85,"source":"editorial"},
   {"name":"BertViz","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

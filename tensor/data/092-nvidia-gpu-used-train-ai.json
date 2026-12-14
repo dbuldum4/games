@@ -9,14 +9,14 @@
   {"name":"RTX 4090","points":10,"aliases":["4090","NVIDIA RTX 4090","NVIDIA GeForce RTX 4090"],"source":"editorial"},
   {"name":"Blackwell","points":10,"aliases":["B200","NVIDIA Blackwell","NVIDIA GeForce Blackwell"],"source":"editorial"},
   {"name":"H200","points":10,"aliases":["NVIDIA H200","NVIDIA GeForce H200"],"source":"editorial"},
-  {"name":"V100","points":10,"aliases":["NVIDIA V100","NVIDIA GeForce V100"],"source":"editorial"},
+  {"name":"V100","points":15,"aliases":["NVIDIA V100","NVIDIA GeForce V100"],"source":"editorial"},
   {"name":"RTX 3090","points":15,"aliases":["3090","NVIDIA RTX 3090","NVIDIA GeForce RTX 3090"],"source":"editorial"},
   {"name":"RTX 5090","points":15,"aliases":["5090","NVIDIA RTX 5090","NVIDIA GeForce RTX 5090"],"source":"editorial"},
   {"name":"GB200","points":15,"aliases":["NVIDIA GB200","NVIDIA GeForce GB200"],"source":"editorial"},
   {"name":"B100","points":15,"aliases":["NVIDIA B100","NVIDIA GeForce B100"],"source":"editorial"},
-  {"name":"B300","points":15,"aliases":["NVIDIA B300","NVIDIA GeForce B300"],"source":"editorial"},
-  {"name":"GB300","points":15,"aliases":["NVIDIA GB300","NVIDIA GeForce GB300"],"source":"editorial"},
-  {"name":"H800","points":15,"aliases":["NVIDIA H800","NVIDIA GeForce H800"],"source":"editorial"},
+  {"name":"B300","points":30,"aliases":["NVIDIA B300","NVIDIA GeForce B300"],"source":"editorial"},
+  {"name":"GB300","points":30,"aliases":["NVIDIA GB300","NVIDIA GeForce GB300"],"source":"editorial"},
+  {"name":"H800","points":30,"aliases":["NVIDIA H800","NVIDIA GeForce H800"],"source":"editorial"},
   {"name":"A800","points":30,"aliases":["NVIDIA A800","NVIDIA GeForce A800"],"source":"editorial"},
   {"name":"A10","points":30,"aliases":["NVIDIA A10","NVIDIA GeForce A10"],"source":"editorial"},
   {"name":"A40","points":30,"aliases":["NVIDIA A40","NVIDIA GeForce A40"],"source":"editorial"},
@@ -57,5 +57,6 @@
   {"name":"RTX Pro 6000","points":85,"aliases":["NVIDIA RTX Pro 6000","NVIDIA GeForce RTX Pro 6000"],"source":"editorial"},
   {"name":"P40","points":85,"aliases":["NVIDIA P40","NVIDIA GeForce P40"],"source":"editorial"},
   {"name":"Tesla K20","points":100,"aliases":["K20","NVIDIA Tesla K20","NVIDIA GeForce Tesla K20"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

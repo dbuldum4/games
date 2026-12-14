@@ -5,8 +5,8 @@
  "fact": "Unearthed organizes data challenges focused on industry.",
  "answers": [
   {"name":"Kaggle","points":10,"source":"editorial"},
-  {"name":"Hugging Face","points":10,"source":"editorial"},
-  {"name":"DrivenData","points":10,"source":"editorial"},
+  {"name":"Hugging Face","points":15,"source":"editorial"},
+  {"name":"DrivenData","points":15,"source":"editorial"},
   {"name":"Zindi","points":15,"source":"editorial"},
   {"name":"AIcrowd","points":15,"source":"editorial"},
   {"name":"Topcoder","points":15,"source":"editorial"},
@@ -46,5 +46,6 @@
   {"name":"Solafune","points":85,"source":"registry"},
   {"name":"Algonauts","points":85,"source":"registry"},
   {"name":"Unearthed","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -17,8 +17,8 @@
   {"name":"Annoy","points":60,"source":"editorial"},
   {"name":"LanceDB","points":60,"source":"editorial"},
   {"name":"Snowflake","points":60,"source":"editorial"},
-  {"name":"Scikit-learn","points":60,"aliases":["sklearn"],"source":"editorial"},
-  {"name":"SciPy","points":60,"source":"editorial"},
+  {"name":"Scikit-learn","points":85,"aliases":["sklearn"],"source":"editorial"},
+  {"name":"SciPy","points":85,"source":"editorial"},
   {"name":"USearch","points":85,"source":"editorial"},
   {"name":"MongoDB","points":85,"aliases":["MongoDB Atlas"],"source":"editorial"},
   {"name":"OpenSearch","points":85,"source":"editorial"},
@@ -78,5 +78,6 @@
   {"name":"DiskANN","points":85,"source":"editorial"},
   {"name":"SPTAG","points":85,"source":"editorial"},
   {"name":"ScaNN","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

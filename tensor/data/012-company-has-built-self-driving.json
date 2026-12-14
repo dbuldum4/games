@@ -6,9 +6,9 @@
  "answers": [
   {"name":"Tesla","points":10,"aliases":["Tesla FSD","FSD"],"source":"editorial"},
   {"name":"Waymo","points":10,"aliases":["Google","Alphabet"],"source":"editorial"},
-  {"name":"Uber","points":10,"aliases":["Uber ATG"],"source":"editorial"},
+  {"name":"Uber","points":15,"aliases":["Uber ATG"],"source":"editorial"},
   {"name":"Cruise","points":10,"aliases":["GM","General Motors"],"source":"editorial"},
-  {"name":"Apple","points":10,"source":"editorial"},
+  {"name":"Apple","points":30,"source":"editorial"},
   {"name":"Baidu","points":15,"aliases":["Apollo","Baidu Apollo"],"source":"editorial"},
   {"name":"Zoox","points":15,"aliases":["Amazon"],"source":"editorial"},
   {"name":"Ford","points":30,"source":"editorial"},
@@ -77,7 +77,7 @@
   {"name":"Aion","points":85,"source":"editorial"},
   {"name":"Avride","points":85,"source":"editorial"},
   {"name":"DeepRoute","points":85,"source":"editorial"},
-  {"name":"Qualcomm","points":85,"source":"editorial"},
+  {"name":"Qualcomm","points":60,"source":"editorial"},
   {"name":"Zenseact","points":85,"source":"editorial"},
   {"name":"Autonomous Intelligent Driving","points":85,"aliases":["AID"],"source":"editorial"},
   {"name":"Torc Robotics","points":85,"aliases":["Torc"],"source":"editorial"},
@@ -94,5 +94,6 @@
   {"name":"Woven Planet","points":85,"source":"editorial"},
   {"name":"Five","points":85,"source":"editorial"},
   {"name":"Ghost Autonomy","points":100,"aliases":["Ghost"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

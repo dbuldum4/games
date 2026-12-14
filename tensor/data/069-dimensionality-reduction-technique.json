@@ -62,5 +62,6 @@
   {"name":"Sparse coding","points":85,"source":"editorial"},
   {"name":"Feature elimination","points":85,"source":"editorial"},
   {"name":"Locally linear embedding","points":100,"aliases":["LLE"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

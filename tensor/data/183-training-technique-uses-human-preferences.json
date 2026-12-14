@@ -49,5 +49,6 @@
   {"name":"Personalized RLHF","points":85,"source":"registry"},
   {"name":"Robust DPO","points":85,"source":"registry"},
   {"name":"SLiC HF","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

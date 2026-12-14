@@ -7,8 +7,8 @@
   {"name":"Gym","points":10,"aliases":["OpenAI Gym"],"source":"editorial"},
   {"name":"Gymnasium","points":10,"source":"editorial"},
   {"name":"Stable Baselines 3","points":10,"aliases":["SB3"],"source":"editorial"},
-  {"name":"PyTorch","points":10,"source":"editorial"},
-  {"name":"TensorFlow","points":15,"source":"editorial"},
+  {"name":"PyTorch","points":15,"source":"editorial"},
+  {"name":"TensorFlow","points":30,"source":"editorial"},
   {"name":"RLlib","points":15,"aliases":["Ray RLlib"],"source":"editorial"},
   {"name":"Ray","points":15,"source":"editorial"},
   {"name":"MuJoCo","points":15,"source":"editorial"},
@@ -66,5 +66,6 @@
   {"name":"TF-Agents","points":85,"source":"editorial"},
   {"name":"veRL","points":85,"source":"editorial"},
   {"name":"Arcade Learning Environment","points":100,"aliases":["ALE"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

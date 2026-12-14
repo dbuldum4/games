@@ -87,7 +87,7 @@
   {"name":"Brave Leo","points":85,"aliases":["Leo"],"source":"editorial"},
   {"name":"Amazon Rufus","points":85,"aliases":["Rufus"],"source":"editorial"},
   {"name":"Arc Max","points":85,"source":"editorial"},
-  {"name":"Google Lens","points":85,"aliases":["lens"],"source":"editorial"},
+  {"name":"Google Lens","points":60,"aliases":["lens"],"source":"editorial"},
   {"name":"Wolfram Alpha","points":85,"source":"editorial"},
   {"name":"Kagi FastGPT","points":85,"source":"editorial"},
   {"name":"Ask AI","points":85,"source":"editorial"},
@@ -99,5 +99,6 @@
   {"name":"Sourcely.net","points":85,"source":"benchmark index snapshot"},
   {"name":"Grammar Checker","points":85,"source":"benchmark index snapshot"},
   {"name":"Semantic Reader","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

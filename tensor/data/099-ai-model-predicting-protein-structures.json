@@ -50,5 +50,6 @@
   {"name":"AlphaDesign","points":85,"source":"registry"},
   {"name":"ProteinGAN","points":85,"source":"registry"},
   {"name":"TrRosetta","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

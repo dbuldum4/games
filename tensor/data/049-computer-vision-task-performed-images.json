@@ -80,5 +80,6 @@
   {"name":"Optical character detection","points":85,"source":"editorial"},
   {"name":"Referring expression comprehension","points":85,"source":"editorial"},
   {"name":"Dehazing","points":100,"aliases":["image dehazing"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

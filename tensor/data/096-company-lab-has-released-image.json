@@ -10,7 +10,7 @@
   {"name":"Stability AI","points":10,"source":"editorial"},
   {"name":"Adobe","points":10,"source":"editorial"},
   {"name":"Meta","points":10,"source":"editorial"},
-  {"name":"Microsoft","points":10,"source":"editorial"},
+  {"name":"Microsoft","points":15,"source":"editorial"},
   {"name":"Black Forest Labs","points":15,"aliases":["BFL"],"source":"editorial"},
   {"name":"xAI","points":15,"source":"editorial"},
   {"name":"Amazon","points":15,"source":"editorial"},
@@ -49,15 +49,16 @@
   {"name":"HiDream AI","points":60,"source":"editorial"},
   {"name":"DeepSeek","points":60,"source":"editorial"},
   {"name":"Meitu","points":60,"source":"editorial"},
-  {"name":"Huawei","points":85,"source":"editorial"},
+  {"name":"Huawei","points":60,"source":"editorial"},
   {"name":"SeaArt","points":85,"source":"editorial"},
   {"name":"PromptHero","points":85,"source":"editorial"},
   {"name":"StepFun","points":85,"source":"editorial"},
-  {"name":"MiniMax","points":85,"source":"editorial"},
-  {"name":"Microsoft Research","points":85,"source":"editorial"},
+  {"name":"MiniMax","points":60,"source":"editorial"},
+  {"name":"Microsoft Research","points":60,"source":"editorial"},
   {"name":"Clipdrop","points":85,"source":"editorial"},
   {"name":"Picsart","points":85,"source":"editorial"},
   {"name":"Naver","points":85,"source":"editorial"},
   {"name":"Sber","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

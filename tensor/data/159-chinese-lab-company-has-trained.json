@@ -52,5 +52,6 @@
   {"name":"IDEA CCNL","points":85,"source":"editorial"},
   {"name":"TigerBot","points":85,"source":"editorial"},
   {"name":"OrionStar","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

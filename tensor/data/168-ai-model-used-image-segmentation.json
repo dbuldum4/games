@@ -42,5 +42,6 @@
   {"name":"SAM3 Video","points":85,"source":"editorial"},
   {"name":"Segment Anything High Quality","points":85,"source":"editorial"},
   {"name":"UNETR","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

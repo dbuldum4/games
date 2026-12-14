@@ -5,12 +5,12 @@
  "fact": "Mahotas exposes computer vision algorithms to Python through NumPy arrays.",
  "answers": [
   {"name":"OpenCV","points":10,"aliases":["cv2"],"source":"editorial"},
-  {"name":"PyTorch","points":10,"aliases":["torch"],"source":"editorial"},
-  {"name":"TensorFlow","points":10,"source":"editorial"},
+  {"name":"PyTorch","points":15,"aliases":["torch"],"source":"editorial"},
+  {"name":"TensorFlow","points":15,"source":"editorial"},
   {"name":"torchvision","points":10,"source":"editorial"},
   {"name":"Pillow","points":10,"aliases":["PIL"],"source":"editorial"},
-  {"name":"scikit image","points":10,"aliases":["skimage"],"source":"editorial"},
-  {"name":"Keras","points":10,"source":"editorial"},
+  {"name":"scikit image","points":15,"aliases":["skimage"],"source":"editorial"},
+  {"name":"Keras","points":15,"source":"editorial"},
   {"name":"NumPy","points":15,"source":"editorial"},
   {"name":"SciPy","points":15,"source":"editorial"},
   {"name":"Ultralytics","points":15,"aliases":["YOLO"],"source":"editorial"},
@@ -78,5 +78,6 @@
   {"name":"supervision","points":85,"source":"editorial"},
   {"name":"VideoSys","points":85,"source":"editorial"},
   {"name":"Mahotas","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -43,5 +43,6 @@
   {"name":"Pandalyst","points":85,"source":"benchmark index snapshot"},
   {"name":"Sequel","points":85,"source":"benchmark index snapshot"},
   {"name":"Vanna","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

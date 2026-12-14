@@ -18,10 +18,10 @@
   {"name":"Rapid-MLX","points":60,"source":"editorial"},
   {"name":"RAMen","points":60,"source":"editorial"},
   {"name":"SGLang","points":60,"source":"editorial"},
-  {"name":"VLLM","points":60,"source":"editorial"},
+  {"name":"VLLM","points":30,"source":"editorial"},
   {"name":"TensorRT-LLM","points":60,"source":"editorial"},
-  {"name":"PyTorch","points":60,"source":"editorial"},
-  {"name":"TensorFlow","points":60,"source":"editorial"},
+  {"name":"PyTorch","points":85,"source":"editorial"},
+  {"name":"TensorFlow","points":85,"source":"editorial"},
   {"name":"PrivateGPT","points":60,"source":"editorial"},
   {"name":"Chatbot UI","points":60,"source":"editorial"},
   {"name":"Open Interpreter","points":60,"source":"editorial"},
@@ -68,5 +68,6 @@
   {"name":"Llama-cpp-python","points":85,"source":"editorial"},
   {"name":"NVIDIA Triton Inference Server","points":85,"aliases":["Triton Inference Server"],"source":"editorial"},
   {"name":"Llamafile","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -62,5 +62,6 @@
   {"name":"NLLLoss2d","points":85,"aliases":["nllloss2dloss"],"source":"editorial"},
   {"name":"TripletMarginWithDistance","points":85,"aliases":["tripletmarginwith","tripletmarginwithdistanceloss","tripletmarginwithloss"],"source":"editorial"},
   {"name":"Log-cosh","points":100,"aliases":["logcoshloss"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

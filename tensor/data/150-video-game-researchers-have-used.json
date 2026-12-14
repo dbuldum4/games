@@ -11,12 +11,12 @@
   {"name":"Pac Man","points":10,"source":"editorial"},
   {"name":"Breakout","points":10,"source":"editorial"},
   {"name":"Super Mario Bros","points":10,"aliases":["Mario"],"source":"editorial"},
-  {"name":"Doom","points":10,"source":"editorial"},
-  {"name":"Space Invaders","points":10,"source":"editorial"},
-  {"name":"Tetris","points":10,"source":"editorial"},
-  {"name":"StarCraft","points":10,"source":"editorial"},
-  {"name":"Quake III Arena","points":10,"aliases":["quake 3"],"source":"editorial"},
-  {"name":"NetHack","points":10,"source":"editorial"},
+  {"name":"Doom","points":15,"source":"editorial"},
+  {"name":"Space Invaders","points":15,"source":"editorial"},
+  {"name":"Tetris","points":15,"source":"editorial"},
+  {"name":"StarCraft","points":15,"source":"editorial"},
+  {"name":"Quake III Arena","points":15,"aliases":["quake 3"],"source":"editorial"},
+  {"name":"NetHack","points":15,"source":"editorial"},
   {"name":"League of Legends","points":15,"source":"editorial"},
   {"name":"Counter Strike","points":15,"source":"editorial"},
   {"name":"Gran Turismo 7","points":15,"aliases":["GT7"],"source":"editorial"},
@@ -101,5 +101,6 @@
   {"name":"Minesweeper","points":85,"source":"editorial"},
   {"name":"Fortnite","points":85,"source":"editorial"},
   {"name":"Crafter","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

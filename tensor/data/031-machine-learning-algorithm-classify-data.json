@@ -54,5 +54,6 @@
   {"name":"LogitBoost","points":85,"source":"editorial"},
   {"name":"RIPPER","points":85,"source":"editorial"},
   {"name":"Quadratic SVM","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

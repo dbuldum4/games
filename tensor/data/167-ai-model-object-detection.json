@@ -47,5 +47,6 @@
   {"name":"Table Transformer","points":85,"source":"editorial"},
   {"name":"YOLOS","points":85,"source":"editorial"},
   {"name":"OverFeat","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

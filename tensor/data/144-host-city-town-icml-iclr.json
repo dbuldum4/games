@@ -9,7 +9,7 @@
   {"name":"Mexico City","points":10,"aliases":["Ciudad de Mexico","CDMX"],"source":"editorial"},
   {"name":"New Orleans","points":10,"source":"editorial"},
   {"name":"San Diego","points":10,"source":"editorial"},
-  {"name":"New York","points":10,"aliases":["NYC","New York City"],"source":"editorial"},
+  {"name":"New York","points":15,"aliases":["NYC","New York City"],"source":"editorial"},
   {"name":"Vienna","points":15,"source":"editorial"},
   {"name":"Sydney","points":15,"source":"editorial"},
   {"name":"Denver","points":15,"source":"editorial"},
@@ -53,5 +53,6 @@
   {"name":"Toulon","points":85,"source":"editorial"},
   {"name":"San Juan","points":85,"source":"editorial"},
   {"name":"Scottsdale","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -45,5 +45,6 @@
   {"name":"XGBoost random forest","points":85,"source":"registry"},
   {"name":"RUSBoost","points":85,"source":"registry"},
   {"name":"Rotation forest","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

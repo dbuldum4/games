@@ -25,8 +25,8 @@
   {"name":"Weight sharing","points":60,"source":"editorial"},
   {"name":"Freezing layers","points":60,"source":"editorial"},
   {"name":"Pruning","points":60,"source":"editorial"},
-  {"name":"Pipeline parallelism","points":85,"source":"editorial"},
-  {"name":"Tensor parallelism","points":85,"source":"editorial"},
+  {"name":"Pipeline parallelism","points":60,"source":"editorial"},
+  {"name":"Tensor parallelism","points":60,"source":"editorial"},
   {"name":"Activation recomputation","points":85,"source":"editorial"},
   {"name":"Gradient compression","points":85,"source":"editorial"},
   {"name":"Low rank adaptation","points":85,"source":"editorial"},
@@ -51,5 +51,6 @@
   {"name":"Sparse training","points":85,"source":"registry"},
   {"name":"Low precision optimizer","points":85,"source":"registry","aliases":["lowprecision"]},
   {"name":"Paged optimizer","points":100,"aliases":["paged"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

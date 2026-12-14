@@ -17,8 +17,8 @@
   {"name":"Nesterov","points":30,"aliases":["NAG","Nesterov momentum"],"source":"editorial"},
   {"name":"Mini-batch gradient descent","points":30,"source":"editorial"},
   {"name":"Batch gradient descent","points":30,"source":"editorial"},
-  {"name":"SAM","points":30,"source":"editorial"},
-  {"name":"Tiger","points":30,"source":"editorial"},
+  {"name":"SAM","points":60,"source":"editorial"},
+  {"name":"Tiger","points":85,"source":"editorial"},
   {"name":"L-BFGS","points":60,"source":"editorial"},
   {"name":"BFGS","points":60,"source":"editorial"},
   {"name":"AMSGrad","points":60,"source":"editorial"},
@@ -37,14 +37,10 @@
   {"name":"Conjugate gradient","points":60,"source":"editorial"},
   {"name":"Newton’s method","points":60,"aliases":["Newton"],"source":"editorial"},
   {"name":"Shampoo","points":60,"source":"editorial"},
-  {"name":"DASH","points":60,"source":"editorial"},
-  {"name":"MARS","points":60,"source":"editorial"},
-  {"name":"COSMOS","points":60,"source":"editorial"},
-  {"name":"ROSE","points":60,"source":"editorial"},
-  {"name":"REX","points":60,"source":"editorial"},
-  {"name":"WSD","points":60,"source":"editorial"},
-  {"name":"Focal","points":60,"source":"editorial"},
-  {"name":"Tversky","points":60,"source":"editorial"},
+  {"name":"DASH","points":85,"source":"editorial"},
+  {"name":"MARS","points":85,"source":"editorial"},
+  {"name":"COSMOS","points":85,"source":"editorial"},
+  {"name":"ROSE","points":85,"source":"editorial"},
   {"name":"NovoGrad","points":85,"source":"editorial"},
   {"name":"Apollo","points":85,"source":"editorial"},
   {"name":"DiffGrad","points":85,"source":"editorial"},
@@ -145,5 +141,6 @@
   {"name":"LDAM","points":85,"source":"editorial"},
   {"name":"Bi-Tempered","points":85,"source":"editorial"},
   {"name":"iRprop+","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -6,10 +6,10 @@
  "answers": [
   {"name":"Nature","points":10,"source":"editorial"},
   {"name":"Science","points":10,"source":"editorial"},
-  {"name":"JMLR","points":10,"aliases":["Journal of Machine Learning Research"],"source":"editorial"},
+  {"name":"JMLR","points":15,"aliases":["Journal of Machine Learning Research"],"source":"editorial"},
   {"name":"Nature Machine Intelligence","points":10,"source":"editorial"},
-  {"name":"Artificial Intelligence","points":10,"source":"editorial"},
-  {"name":"Machine Learning","points":10,"source":"editorial"},
+  {"name":"Artificial Intelligence","points":15,"source":"editorial"},
+  {"name":"Machine Learning","points":15,"source":"editorial"},
   {"name":"JAIR","points":15,"aliases":["Journal of Artificial Intelligence Research"],"source":"editorial"},
   {"name":"TMLR","points":15,"aliases":["Transactions on Machine Learning Research"],"source":"editorial"},
   {"name":"Neural Networks","points":15,"source":"editorial"},
@@ -53,5 +53,6 @@
   {"name":"Nature Biotechnology","points":85,"source":"editorial"},
   {"name":"Patterns","points":85,"source":"editorial"},
   {"name":"Distill","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

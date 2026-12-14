@@ -8,7 +8,7 @@
   {"name":"DeepMind","points":10,"aliases":["Google DeepMind"],"source":"editorial"},
   {"name":"Anthropic","points":10,"source":"editorial"},
   {"name":"Google Brain","points":10,"source":"editorial"},
-  {"name":"Google Research","points":10,"source":"editorial"},
+  {"name":"Google Research","points":15,"source":"editorial"},
   {"name":"Meta AI","points":15,"aliases":["FAIR","Meta FAIR"],"source":"editorial"},
   {"name":"Microsoft Research","points":15,"source":"editorial"},
   {"name":"IBM Research","points":15,"source":"editorial"},
@@ -38,7 +38,7 @@
   {"name":"Adobe Research","points":60,"source":"editorial"},
   {"name":"IBM Watson","points":60,"source":"editorial"},
   {"name":"BAAI","points":60,"source":"editorial"},
-  {"name":"Shanghai AI Laboratory","points":85,"source":"editorial"},
+  {"name":"Shanghai AI Laboratory","points":60,"source":"editorial"},
   {"name":"RIKEN AIP","points":85,"source":"editorial"},
   {"name":"KAIST AI","points":85,"source":"editorial"},
   {"name":"LAION","points":85,"source":"editorial"},
@@ -51,5 +51,6 @@
   {"name":"DFKI","points":85,"source":"editorial"},
   {"name":"The Alan Turing Institute","points":85,"source":"editorial"},
   {"name":"IDSIA","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

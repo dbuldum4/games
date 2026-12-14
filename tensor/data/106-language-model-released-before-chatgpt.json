@@ -6,14 +6,14 @@
  "answers": [
   {"name":"GPT 3","points":10,"source":"editorial"},
   {"name":"GPT 2","points":10,"source":"editorial"},
-  {"name":"GPT 1","points":10,"aliases":["GPT"],"source":"editorial"},
+  {"name":"GPT 1","points":15,"aliases":["GPT"],"source":"editorial"},
   {"name":"BERT","points":10,"source":"editorial"},
   {"name":"T5","points":10,"source":"editorial"},
-  {"name":"LaMDA","points":10,"source":"editorial"},
+  {"name":"LaMDA","points":15,"source":"editorial"},
   {"name":"PaLM","points":10,"source":"editorial"},
-  {"name":"RoBERTa","points":10,"source":"editorial"},
-  {"name":"ELMo","points":10,"source":"editorial"},
-  {"name":"XLNet","points":10,"source":"editorial"},
+  {"name":"RoBERTa","points":15,"source":"editorial"},
+  {"name":"ELMo","points":15,"source":"editorial"},
+  {"name":"XLNet","points":15,"source":"editorial"},
   {"name":"DistilBERT","points":15,"source":"editorial"},
   {"name":"ALBERT","points":15,"source":"editorial"},
   {"name":"GPT J","points":15,"source":"editorial"},
@@ -58,7 +58,7 @@
   {"name":"PLBART","points":60,"source":"editorial"},
   {"name":"CodeT5","points":60,"source":"editorial"},
   {"name":"OpenAI GPT 3.5","points":60,"aliases":["GPT3.5"],"source":"editorial"},
-  {"name":"Text Davinci 003","points":60,"source":"editorial"},
+  {"name":"Text Davinci 003","points":30,"source":"editorial"},
   {"name":"Text Davinci 002","points":60,"source":"editorial"},
   {"name":"Davinci","points":60,"source":"editorial"},
   {"name":"Ada","points":60,"source":"editorial"},
@@ -76,5 +76,6 @@
   {"name":"UL2","points":85,"source":"editorial"},
   {"name":"REALM","points":85,"source":"editorial"},
   {"name":"Grover","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

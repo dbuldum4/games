@@ -50,5 +50,6 @@
   {"name":"Memory efficient attention","points":85,"aliases":["memoryefficient"],"source":"editorial"},
   {"name":"Neighborhood attention","points":85,"aliases":["neighborhood"],"source":"editorial"},
   {"name":"Ring attention","points":100,"aliases":["ring"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

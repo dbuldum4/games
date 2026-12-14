@@ -34,13 +34,13 @@
   {"name":"Endel","points":60,"source":"editorial"},
   {"name":"Magenta Studio","points":60,"source":"editorial"},
   {"name":"YuE","points":85,"source":"editorial"},
-  {"name":"MusicVAE","points":85,"source":"editorial"},
-  {"name":"Music Transformer","points":85,"source":"editorial"},
+  {"name":"MusicVAE","points":60,"source":"editorial"},
+  {"name":"Music Transformer","points":60,"source":"editorial"},
   {"name":"Dadabots","points":85,"source":"editorial"},
   {"name":"Dance Diffusion","points":85,"source":"editorial"},
   {"name":"NSynth","points":85,"source":"editorial"},
   {"name":"ACE-Step","points":85,"source":"editorial"},
-  {"name":"AudioLDM","points":85,"source":"editorial"},
+  {"name":"AudioLDM","points":60,"source":"editorial"},
   {"name":"MusicLDM","points":85,"source":"editorial"},
   {"name":"MusicGen Melody","points":85,"source":"editorial"},
   {"name":"Flow Machines","points":85,"source":"editorial"},
@@ -51,7 +51,7 @@
   {"name":"Soundverse","points":85,"source":"editorial"},
   {"name":"LoudMe","points":85,"source":"editorial"},
   {"name":"MusicGen Stereo","points":85,"source":"editorial"},
-  {"name":"Stable Audio Open","points":85,"source":"editorial"},
+  {"name":"Stable Audio Open","points":60,"source":"editorial"},
   {"name":"Stable Audio 2","points":85,"source":"editorial"},
   {"name":"Moises","points":85,"source":"editorial"},
   {"name":"BandLab SongStarter","points":85,"aliases":["SongStarter"],"source":"editorial"},
@@ -59,5 +59,6 @@
   {"name":"Orb Producer Suite","points":85,"source":"editorial"},
   {"name":"WavTool","points":85,"source":"editorial"},
   {"name":"Riffusion","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

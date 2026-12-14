@@ -31,12 +31,13 @@
   {"name":"Mathpix","points":85,"source":"editorial"},
   {"name":"OneNote","points":85,"source":"editorial"},
   {"name":"Google Drive","points":85,"source":"editorial"},
-  {"name":"Florence 2","points":85,"source":"editorial"},
+  {"name":"Florence 2","points":60,"source":"editorial"},
   {"name":"GOT OCR","points":85,"source":"editorial"},
   {"name":"Umi OCR","points":85,"source":"editorial"},
   {"name":"Ocrad","points":85,"source":"editorial"},
   {"name":"light-ocr","points":85,"source":"benchmark index snapshot"},
   {"name":"allenai/olmocr","points":85,"source":"benchmark index snapshot"},
   {"name":"Calamari","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

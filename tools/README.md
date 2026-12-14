@@ -69,6 +69,7 @@ Imports arrive at 85. Promote the ones that are genuinely well known. Leave name
 ```bash
 node tools/trivia.cjs review quark --next 10      # next unreviewed prompts, answers grouped by points
 node tools/trivia.cjs review tensor --stale       # prompts whose spread looks wrong
+node tools/trivia.cjs review tensor --cross       # 85-point answers that are top answers elsewhere
 node tools/trivia.cjs set quark 79 60 Laki "Mount Agung"   # move answers (by name or alias) to 60 points
 node tools/trivia.cjs review quark --done 79 80   # record today's date as "reviewed"
 ```

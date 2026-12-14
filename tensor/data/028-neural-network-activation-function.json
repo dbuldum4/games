@@ -51,5 +51,6 @@
   {"name":"Softmax2d","points":85,"source":"editorial"},
   {"name":"Hard Mish","points":85,"source":"editorial"},
   {"name":"QuickGELU","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

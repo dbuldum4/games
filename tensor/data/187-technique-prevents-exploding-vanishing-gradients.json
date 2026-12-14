@@ -46,5 +46,6 @@
   {"name":"DeepNorm","points":85,"source":"registry"},
   {"name":"Identity initialization","points":85,"source":"registry","aliases":["identity"]},
   {"name":"ReZero","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -66,5 +66,6 @@
   {"name":"Memory bounded A*","points":85,"source":"editorial"},
   {"name":"Quiescence search","points":85,"aliases":["quiescence"],"source":"editorial"},
   {"name":"B*","points":100,"aliases":["B star"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -7,10 +7,10 @@
   {"name":"Chess","points":10,"source":"editorial"},
   {"name":"Go","points":10,"source":"editorial"},
   {"name":"Checkers","points":10,"aliases":["draughts"],"source":"editorial"},
-  {"name":"Monopoly","points":10,"source":"editorial"},
+  {"name":"Monopoly","points":15,"source":"editorial"},
   {"name":"Backgammon","points":10,"source":"editorial"},
-  {"name":"Shogi","points":10,"source":"editorial"},
-  {"name":"Othello","points":10,"aliases":["Reversi"],"source":"editorial"},
+  {"name":"Shogi","points":15,"source":"editorial"},
+  {"name":"Othello","points":15,"aliases":["Reversi"],"source":"editorial"},
   {"name":"Tic tac toe","points":10,"aliases":["noughts and crosses"],"source":"editorial"},
   {"name":"Connect Four","points":15,"aliases":["connect 4","four in a row","4 in a row"],"source":"editorial"},
   {"name":"Scrabble","points":15,"source":"editorial"},
@@ -66,5 +66,6 @@
   {"name":"Kalah","points":85,"source":"editorial"},
   {"name":"Awari","points":85,"source":"editorial"},
   {"name":"Bagh Chal","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

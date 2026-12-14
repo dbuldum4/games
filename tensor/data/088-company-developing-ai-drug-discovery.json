@@ -44,5 +44,6 @@
   {"name":"Novartis","points":85,"source":"editorial"},
   {"name":"GSK","points":85,"source":"editorial"},
   {"name":"Deep Genomics","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

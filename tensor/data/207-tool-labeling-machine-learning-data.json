@@ -36,5 +36,6 @@
   {"name":"RectLabel","points":85,"source":"editorial"},
   {"name":"Labelary","points":85,"source":"editorial"},
   {"name":"VGG Image Annotator","points":100,"aliases":["VIA"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

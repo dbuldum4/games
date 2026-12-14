@@ -43,5 +43,6 @@
   {"name":"Goemate","points":85,"source":"registry"},
   {"name":"Valkyria","points":85,"source":"registry"},
   {"name":"Handtalk","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

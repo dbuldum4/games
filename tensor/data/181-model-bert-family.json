@@ -28,7 +28,7 @@
   {"name":"TinyBERT","points":85,"source":"editorial"},
   {"name":"SpanBERT","points":85,"source":"editorial"},
   {"name":"TweetBERT","points":85,"source":"editorial"},
-  {"name":"ERNIE","points":85,"source":"editorial"},
+  {"name":"ERNIE","points":30,"source":"editorial"},
   {"name":"RemBERT","points":85,"source":"editorial"},
   {"name":"ConvBERT","points":85,"source":"editorial"},
   {"name":"DeBERTa-v2","points":85,"source":"editorial"},
@@ -55,5 +55,6 @@
   {"name":"Japanese BERT","points":85,"source":"editorial"},
   {"name":"StructBERT","points":85,"source":"editorial"},
   {"name":"FlauBERT","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

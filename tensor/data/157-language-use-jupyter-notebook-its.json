@@ -9,10 +9,10 @@
   {"name":"Julia","points":10,"source":"editorial"},
   {"name":"JavaScript","points":10,"aliases":["js"],"source":"editorial"},
   {"name":"C++","points":10,"source":"editorial"},
-  {"name":"Java","points":10,"source":"editorial"},
-  {"name":"Rust","points":10,"source":"editorial"},
-  {"name":"SQL","points":10,"source":"editorial"},
-  {"name":"C","points":10,"source":"editorial"},
+  {"name":"Java","points":15,"source":"editorial"},
+  {"name":"Rust","points":15,"source":"editorial"},
+  {"name":"SQL","points":15,"source":"editorial"},
+  {"name":"C","points":15,"source":"editorial"},
   {"name":"C#","points":15,"source":"editorial"},
   {"name":"Scala","points":15,"source":"editorial"},
   {"name":"Go","points":15,"aliases":["golang"],"source":"editorial"},
@@ -69,5 +69,6 @@
   {"name":"Tcl","points":85,"source":"editorial"},
   {"name":"AWK","points":85,"source":"editorial"},
   {"name":"SoS","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

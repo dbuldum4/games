@@ -6,8 +6,8 @@
  "answers": [
   {"name":"Precision","points":10,"source":"editorial"},
   {"name":"Recall","points":10,"source":"editorial"},
-  {"name":"Precision at K","points":10,"aliases":["P@K"],"source":"editorial"},
-  {"name":"Recall at K","points":10,"aliases":["R@K"],"source":"editorial"},
+  {"name":"Precision at K","points":15,"aliases":["P@K"],"source":"editorial"},
+  {"name":"Recall at K","points":15,"aliases":["R@K"],"source":"editorial"},
   {"name":"Mean reciprocal rank","points":10,"aliases":["MRR"],"source":"editorial"},
   {"name":"NDCG","points":10,"aliases":["normalized discounted cumulative gain"],"source":"editorial"},
   {"name":"Mean average precision","points":15,"aliases":["mAP"],"source":"editorial"},
@@ -48,5 +48,6 @@
   {"name":"Average reciprocal hit rank","points":85,"aliases":["ARHR"],"source":"editorial"},
   {"name":"Precision recall AUC","points":85,"aliases":["AUPRC"],"source":"editorial"},
   {"name":"Time biased gain","points":100,"aliases":["TBG"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

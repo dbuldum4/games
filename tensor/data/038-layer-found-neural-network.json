@@ -9,7 +9,7 @@
   {"name":"Hidden","points":10,"aliases":["HiddenLayer"],"source":"editorial"},
   {"name":"Dense","points":10,"aliases":["fully connected","Linear","denselayer","fullyconnectedlayer","Linear layer"],"source":"editorial"},
   {"name":"Convolution","points":10,"aliases":["convolutional","conv","conv2d","convolutionlayer","convolutionallayer","convlayer","conv2dlayer"],"source":"editorial"},
-  {"name":"CNN","points":10,"aliases":["cnnlayer"],"source":"editorial"},
+  {"name":"CNN","points":30,"aliases":["cnnlayer"],"source":"editorial"},
   {"name":"Dropout","points":15,"aliases":["dropoutlayer"],"source":"editorial"},
   {"name":"Pooling","points":15,"aliases":["poolinglayer"],"source":"editorial"},
   {"name":"Attention","points":15,"aliases":["attention layer"],"source":"editorial"},
@@ -142,5 +142,6 @@
   {"name":"ReLU6","points":85,"aliases":["relu6layer"],"source":"editorial"},
   {"name":"Softmax2d","points":85,"aliases":["softmax2dlayer"],"source":"editorial"},
   {"name":"Bilinear","points":100,"aliases":["bilinearlayer"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -51,5 +51,6 @@
   {"name":"DeepSpeed ZeRO","points":85,"source":"registry"},
   {"name":"Megatron DeepSpeed","points":85,"source":"registry"},
   {"name":"Ring all reduce","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

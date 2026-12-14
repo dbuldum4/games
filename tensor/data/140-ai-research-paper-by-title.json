@@ -11,8 +11,8 @@
   {"name":"ResNet","points":10,"aliases":["Deep Residual Learning for Image Recognition"],"source":"editorial"},
   {"name":"Generative Adversarial Nets","points":10,"aliases":["GAN","GANs"],"source":"editorial"},
   {"name":"AlphaGo","points":10,"source":"editorial","fact":"AlphaGo defeated Lee Sedol four games to one in 2016."},
-  {"name":"Word2Vec","points":10,"source":"editorial"},
-  {"name":"Adam","points":10,"aliases":["Adam A Method for Stochastic Optimization"],"source":"editorial","fact":"Adam tracks moving averages of gradients and their squares."},
+  {"name":"Word2Vec","points":15,"source":"editorial"},
+  {"name":"Adam","points":15,"aliases":["Adam A Method for Stochastic Optimization"],"source":"editorial","fact":"Adam tracks moving averages of gradients and their squares."},
   {"name":"LoRA","points":15,"aliases":["LoRA Low Rank Adaptation of Large Language Models"],"source":"editorial"},
   {"name":"CLIP","points":15,"aliases":["Learning Transferable Visual Models From Natural Language Supervision"],"source":"editorial"},
   {"name":"ViT","points":15,"aliases":["An Image Is Worth 16x16 Words"],"source":"editorial"},
@@ -117,5 +117,6 @@
   {"name":"SSD: Single shot multibox detector","points":85,"source":"editorial"},
   {"name":"Stacked attention networks for image question answering","points":85,"source":"editorial"},
   {"name":"Don’t Stop Pretraining","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

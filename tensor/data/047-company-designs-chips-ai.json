@@ -9,8 +9,8 @@
   {"name":"Intel","points":10,"source":"editorial"},
   {"name":"Google","points":10,"aliases":["Alphabet"],"source":"editorial"},
   {"name":"Apple","points":10,"source":"editorial"},
-  {"name":"Microsoft","points":10,"source":"editorial"},
-  {"name":"Amazon","points":10,"aliases":["AWS"],"source":"editorial"},
+  {"name":"Microsoft","points":15,"source":"editorial"},
+  {"name":"Amazon","points":15,"aliases":["AWS"],"source":"editorial"},
   {"name":"Cerebras","points":15,"aliases":["Cerebras Systems"],"source":"editorial"},
   {"name":"Qualcomm","points":15,"source":"editorial"},
   {"name":"Huawei","points":30,"source":"editorial"},
@@ -62,5 +62,6 @@
   {"name":"Horizon Robotics","points":85,"source":"editorial"},
   {"name":"Blaize","points":85,"source":"editorial"},
   {"name":"Syntiant","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

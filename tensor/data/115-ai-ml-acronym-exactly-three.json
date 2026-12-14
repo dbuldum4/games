@@ -62,10 +62,10 @@
   {"name":"VQA","points":85,"source":"editorial"},
   {"name":"STS","points":85,"source":"editorial"},
   {"name":"POS","points":85,"source":"editorial"},
-  {"name":"SAM","points":85,"source":"editorial"},
-  {"name":"DQN","points":85,"source":"editorial"},
+  {"name":"SAM","points":60,"source":"editorial"},
+  {"name":"DQN","points":60,"source":"editorial"},
   {"name":"MDP","points":85,"source":"editorial"},
-  {"name":"XAI","points":85,"source":"editorial"},
+  {"name":"XAI","points":60,"source":"editorial"},
   {"name":"SSL","points":85,"source":"editorial"},
   {"name":"NAS","points":85,"source":"editorial"},
   {"name":"LMM","points":85,"source":"editorial"},
@@ -86,12 +86,13 @@
   {"name":"RSI","points":85,"source":"editorial"},
   {"name":"MLA","points":85,"source":"editorial"},
   {"name":"MQA","points":85,"source":"editorial"},
-  {"name":"AWQ","points":85,"source":"editorial"},
+  {"name":"AWQ","points":60,"source":"editorial"},
   {"name":"SSM","points":85,"source":"editorial"},
   {"name":"CAV","points":85,"source":"editorial"},
   {"name":"NSP","points":85,"source":"editorial"},
   {"name":"LSA","points":85,"source":"editorial"},
   {"name":"IID","points":85,"source":"editorial"},
   {"name":"CRF","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

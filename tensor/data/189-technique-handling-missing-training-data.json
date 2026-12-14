@@ -52,5 +52,6 @@
   {"name":"Random sample imputation","points":85,"source":"registry","aliases":["randomsample"]},
   {"name":"Forward filling","points":85,"source":"registry"},
   {"name":"MissForest","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

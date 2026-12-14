@@ -159,5 +159,6 @@
   {"name":"EfficientNet B0","points":85,"source":"editorial"},
   {"name":"EfficientNet B7","points":85,"source":"editorial"},
   {"name":"ShuffleNet","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

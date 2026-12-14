@@ -35,5 +35,6 @@
   {"name":"Gumbel softmax","points":85,"source":"editorial"},
   {"name":"Gumbel max","points":85,"source":"editorial"},
   {"name":"Mirostat","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

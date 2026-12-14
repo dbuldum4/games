@@ -74,5 +74,6 @@
   {"name":"Class weights","points":85,"source":"editorial"},
   {"name":"Layer decay","points":85,"source":"editorial"},
   {"name":"Dampening","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

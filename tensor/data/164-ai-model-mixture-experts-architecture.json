@@ -56,5 +56,6 @@
   {"name":"ERNIE 4.5","points":85,"source":"registry"},
   {"name":"V MoE","points":85,"source":"registry"},
   {"name":"ST MoE","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

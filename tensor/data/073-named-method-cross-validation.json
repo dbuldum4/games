@@ -40,5 +40,6 @@
   {"name":"Leave one site out","points":85,"source":"registry"},
   {"name":"Leave one year out","points":85,"source":"registry"},
   {"name":"Walk-forward validation","points":100,"aliases":["walk forward","forward chaining"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -7,7 +7,7 @@
   {"name":"Whisper","points":10,"aliases":["OpenAI Whisper","Whisper large","Whisper large v3"],"source":"editorial"},
   {"name":"Otter.ai","points":10,"aliases":["Otter"],"source":"editorial"},
   {"name":"Google Speech-to-Text","points":10,"aliases":["Google Cloud Speech to Text","Google STT","speech to text","cloudspeechtotext","STT"],"source":"editorial"},
-  {"name":"ChatGPT","points":10,"source":"editorial","fact":"OpenAI introduced ChatGPT as a research preview in November 2022."},
+  {"name":"ChatGPT","points":15,"source":"editorial","fact":"OpenAI introduced ChatGPT as a research preview in November 2022."},
   {"name":"Descript","points":15,"source":"editorial"},
   {"name":"Fireflies.ai","points":15,"aliases":["Fireflies"],"source":"editorial"},
   {"name":"Zoom","points":30,"source":"editorial"},
@@ -53,15 +53,15 @@
   {"name":"Loopin AI","points":60,"source":"editorial"},
   {"name":"Gong","points":60,"source":"editorial"},
   {"name":"CapCut","points":60,"source":"editorial"},
-  {"name":"wav2vec 2.0","points":85,"aliases":["wav2vec"],"source":"editorial"},
-  {"name":"HuBERT","points":85,"source":"editorial"},
+  {"name":"wav2vec 2.0","points":60,"aliases":["wav2vec"],"source":"editorial"},
+  {"name":"HuBERT","points":60,"source":"editorial"},
   {"name":"NeMo","points":85,"source":"editorial"},
   {"name":"ESPnet","points":85,"source":"editorial"},
   {"name":"CMU Sphinx","points":85,"aliases":["Sphinx","PocketSphinx"],"source":"editorial"},
   {"name":"SeamlessM4T","points":85,"source":"editorial"},
   {"name":"WavLM","points":85,"source":"editorial"},
   {"name":"Conformer","points":85,"source":"editorial"},
-  {"name":"GPT-4o Transcribe","points":85,"source":"editorial"},
+  {"name":"GPT-4o Transcribe","points":60,"source":"editorial"},
   {"name":"Scribbl","points":85,"source":"editorial"},
   {"name":"Wispr Flow","points":85,"source":"editorial"},
   {"name":"Vibe Transcribe","points":85,"source":"editorial"},
@@ -172,5 +172,6 @@
   {"name":"gemini-transcribe-1","points":85,"source":"benchmark index snapshot"},
   {"name":"gemini-transcribe-live-1","points":85,"source":"benchmark index snapshot"},
   {"name":"Canary","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

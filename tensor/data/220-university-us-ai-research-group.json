@@ -10,12 +10,12 @@
   {"name":"Carnegie Mellon","points":10,"aliases":["CMU","Carnegie Mellon University","cmuuniversity"],"source":"editorial"},
   {"name":"UC Berkeley","points":10,"aliases":["Berkeley","ucberkeleyuniversity","berkeleyuniversity"],"source":"editorial"},
   {"name":"Princeton","points":10,"aliases":["Princeton University"],"source":"editorial"},
-  {"name":"Columbia","points":10,"aliases":["columbiauniversity"],"source":"editorial"},
-  {"name":"NYU","points":10,"aliases":["New York University","nyuuniversity","New York","newyorkuniversityuniversity"],"source":"editorial"},
-  {"name":"UCLA","points":10,"aliases":["uclauniversity"],"source":"editorial"},
-  {"name":"University of Washington","points":10,"aliases":["Washington"],"source":"editorial"},
-  {"name":"Cornell","points":10,"aliases":["cornelluniversity"],"source":"editorial"},
-  {"name":"Yale","points":10,"aliases":["yaleuniversity"],"source":"editorial"},
+  {"name":"Columbia","points":15,"aliases":["columbiauniversity"],"source":"editorial"},
+  {"name":"NYU","points":15,"aliases":["New York University","nyuuniversity","New York","newyorkuniversityuniversity"],"source":"editorial"},
+  {"name":"UCLA","points":15,"aliases":["uclauniversity"],"source":"editorial"},
+  {"name":"University of Washington","points":15,"aliases":["Washington"],"source":"editorial"},
+  {"name":"Cornell","points":15,"aliases":["cornelluniversity"],"source":"editorial"},
+  {"name":"Yale","points":15,"aliases":["yaleuniversity"],"source":"editorial"},
   {"name":"Caltech","points":15,"aliases":["caltechuniversity"],"source":"editorial"},
   {"name":"University of Michigan","points":15,"aliases":["Michigan"],"source":"editorial"},
   {"name":"Georgia Tech","points":15,"aliases":["georgiatechuniversity"],"source":"editorial"},
@@ -87,5 +87,6 @@
   {"name":"Worcester Polytechnic Institute","points":85,"aliases":["worcesterpolytechnicinstituteuniversity"],"source":"editorial"},
   {"name":"University of California Riverside","points":85,"aliases":["californiariverside"],"source":"editorial"},
   {"name":"Rensselaer Polytechnic Institute","points":100,"aliases":["RPI","rensselaerpolytechnicinstituteuniversity","rpiuniversity"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

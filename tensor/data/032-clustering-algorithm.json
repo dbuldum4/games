@@ -50,5 +50,6 @@
   {"name":"CLIQUE","points":85,"source":"editorial"},
   {"name":"Mountain clustering","points":85,"source":"editorial"},
   {"name":"Quickshift","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

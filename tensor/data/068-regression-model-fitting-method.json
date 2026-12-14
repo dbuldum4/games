@@ -6,7 +6,7 @@
  "answers": [
   {"name":"Linear regression","points":10,"aliases":["Linear model"],"source":"editorial","fact":"Linear regression predicts a number using a weighted sum of input features and an intercept."},
   {"name":"Polynomial regression","points":10,"aliases":["polynomial"],"source":"editorial"},
-  {"name":"Random forest","points":10,"aliases":["random forest regressor","Random forest regression"],"source":"editorial"},
+  {"name":"Random forest","points":15,"aliases":["random forest regressor","Random forest regression"],"source":"editorial"},
   {"name":"Ridge regression","points":15,"aliases":["ridge","L2 regression","Tikhonov regression","tikhonov"],"source":"editorial"},
   {"name":"Lasso","points":30,"aliases":["lasso regression","L1 regression"],"source":"editorial"},
   {"name":"Elastic Net","points":30,"source":"editorial"},
@@ -15,9 +15,9 @@
   {"name":"GLM","points":30,"aliases":["Generalized linear model"],"source":"editorial"},
   {"name":"XGBoost","points":30,"source":"editorial"},
   {"name":"MLP","points":30,"source":"editorial"},
-  {"name":"LSTM","points":30,"source":"editorial"},
-  {"name":"RNN","points":30,"source":"editorial"},
-  {"name":"Transformer","points":30,"source":"editorial"},
+  {"name":"LSTM","points":60,"source":"editorial"},
+  {"name":"RNN","points":60,"source":"editorial"},
+  {"name":"Transformer","points":60,"source":"editorial"},
   {"name":"Ordinary least squares","points":30,"aliases":["OLS","Least squares","Least square","Least squares regression","Linear least squares","Linear least squares regression","OLS regression","OLS estimator","ordinary least squares regression","least squares method","method of least squares","LS","OLS linear regression","Linear least squares regression model","OLS fit","least squares fit","olslinear"],"source":"editorial","fact":"Ordinary least squares fits a model by minimizing the sum of squared residuals."},
   {"name":"Huber regression","points":60,"aliases":["Huber"],"source":"editorial"},
   {"name":"LightGBM","points":60,"source":"editorial"},
@@ -38,11 +38,11 @@
   {"name":"NuSVR","points":85,"source":"editorial"},
   {"name":"Gaussian process","points":85,"aliases":["GPR","Gaussian process regression"],"source":"editorial"},
   {"name":"K nearest neighbors","points":85,"aliases":["KNN"],"source":"editorial"},
-  {"name":"Gradient boosting","points":85,"source":"editorial"},
-  {"name":"AdaBoost","points":85,"source":"editorial"},
+  {"name":"Gradient boosting","points":30,"source":"editorial"},
+  {"name":"AdaBoost","points":60,"source":"editorial"},
   {"name":"Extra Trees","points":85,"source":"editorial"},
-  {"name":"Neural network","points":85,"source":"editorial"},
-  {"name":"Deep learning","points":85,"source":"editorial"},
+  {"name":"Neural network","points":30,"source":"editorial"},
+  {"name":"Deep learning","points":60,"source":"editorial"},
   {"name":"SGD regressor","points":85,"aliases":["SGD"],"source":"editorial"},
   {"name":"Isotonic regression","points":85,"aliases":["isotonic"],"source":"editorial"},
   {"name":"Orthogonal matching pursuit","points":85,"source":"editorial"},
@@ -93,5 +93,6 @@
   {"name":"Radial basis function network","points":85,"source":"editorial"},
   {"name":"Generalized linear regression","points":85,"aliases":["generalizedlinear"],"source":"editorial"},
   {"name":"RANSAC","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

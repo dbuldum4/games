@@ -9,7 +9,7 @@
   {"name":"Amazon Polly","points":10,"aliases":["Polly"],"source":"editorial"},
   {"name":"Siri","points":10,"source":"editorial"},
   {"name":"Alexa","points":10,"source":"editorial"},
-  {"name":"ChatGPT","points":10,"source":"editorial","fact":"OpenAI introduced ChatGPT as a research preview in November 2022."},
+  {"name":"ChatGPT","points":15,"source":"editorial","fact":"OpenAI introduced ChatGPT as a research preview in November 2022."},
   {"name":"Speechify","points":15,"source":"editorial"},
   {"name":"OpenAI TTS","points":15,"aliases":["tts-1","tts-1-hd","gpt-4o-mini-tts"],"source":"editorial"},
   {"name":"Microsoft Azure Speech","points":30,"aliases":["Azure","Azure TTS","Microsoft TTS","Azure Speech"],"source":"editorial"},
@@ -122,5 +122,6 @@
   {"name":"qwen3-tts","points":85,"source":"benchmark index snapshot"},
   {"name":"grok-text-to-speech","points":85,"source":"benchmark index snapshot"},
   {"name":"Festival","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

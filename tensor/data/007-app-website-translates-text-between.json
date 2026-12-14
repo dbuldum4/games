@@ -123,5 +123,6 @@
   {"name":"Pipio","points":85,"source":"benchmark index snapshot"},
   {"name":"izTalk","points":85,"source":"benchmark index snapshot"},
   {"name":"NLLB-200","points":100,"aliases":["NLLB","No Language Left Behind"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

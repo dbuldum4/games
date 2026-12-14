@@ -14,7 +14,7 @@
   {"name":"LSTM","points":30,"source":"editorial"},
   {"name":"GRU","points":30,"source":"editorial"},
   {"name":"RNN","points":30,"source":"editorial"},
-  {"name":"Whisper","points":30,"source":"editorial"},
+  {"name":"Whisper","points":60,"source":"editorial"},
   {"name":"LongT5","points":60,"source":"editorial"},
   {"name":"Blenderbot","points":60,"source":"editorial"},
   {"name":"PLBart","points":60,"source":"editorial"},
@@ -75,5 +75,6 @@
   {"name":"Pointer Generator Network","points":85,"source":"editorial"},
   {"name":"OPUS-MT","points":85,"source":"editorial"},
   {"name":"LED","points":100,"aliases":["Longformer Encoder Decoder"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

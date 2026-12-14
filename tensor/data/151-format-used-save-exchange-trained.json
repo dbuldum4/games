@@ -5,12 +5,12 @@
  "fact": "ExecuTorch uses the .pte extension for an exported program that can run on a device.",
  "answers": [
   {"name":"ONNX","points":10,"aliases":["Open Neural Network Exchange"],"source":"editorial"},
-  {"name":"PyTorch","points":10,"aliases":["pt","pth"],"source":"editorial"},
+  {"name":"PyTorch","points":15,"aliases":["pt","pth"],"source":"editorial"},
   {"name":"Safetensors","points":10,"source":"editorial"},
-  {"name":"Pickle","points":10,"aliases":["pkl"],"source":"editorial"},
+  {"name":"Pickle","points":15,"aliases":["pkl"],"source":"editorial"},
   {"name":"GGUF","points":10,"source":"editorial"},
   {"name":"TensorFlow SavedModel","points":10,"aliases":["SavedModel"],"source":"editorial"},
-  {"name":"HDF5","points":10,"aliases":["h5"],"source":"editorial"},
+  {"name":"HDF5","points":15,"aliases":["h5"],"source":"editorial"},
   {"name":"Keras","points":15,"aliases":["keras format"],"source":"editorial"},
   {"name":"Checkpoint","points":15,"aliases":["ckpt"],"source":"editorial"},
   {"name":"Joblib","points":15,"source":"editorial"},
@@ -57,5 +57,6 @@
   {"name":"MNN","points":85,"source":"editorial"},
   {"name":"NCNN","points":85,"source":"editorial"},
   {"name":"ExecuTorch","points":100,"aliases":["pte"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

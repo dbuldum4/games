@@ -30,7 +30,7 @@
   {"name":"LAMB","points":85,"source":"editorial"},
   {"name":"Lookahead","points":85,"source":"editorial"},
   {"name":"AdaBelief","points":85,"source":"editorial"},
-  {"name":"SAM","points":85,"source":"editorial"},
+  {"name":"SAM","points":60,"source":"editorial"},
   {"name":"Tiger","points":85,"source":"editorial"},
   {"name":"Rprop","points":85,"source":"editorial"},
   {"name":"SparseAdam","points":85,"source":"editorial"},
@@ -40,5 +40,6 @@
   {"name":"DASH","points":85,"source":"editorial"},
   {"name":"MARS","points":85,"source":"editorial"},
   {"name":"Shampoo","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

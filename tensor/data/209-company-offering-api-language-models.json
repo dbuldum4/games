@@ -7,7 +7,7 @@
   {"name":"OpenAI","points":10,"source":"editorial"},
   {"name":"Anthropic","points":10,"source":"editorial"},
   {"name":"Google","points":10,"source":"editorial"},
-  {"name":"Microsoft","points":10,"source":"editorial"},
+  {"name":"Microsoft","points":15,"source":"editorial"},
   {"name":"Amazon","points":15,"aliases":["AWS"],"source":"editorial"},
   {"name":"Meta","points":15,"source":"editorial"},
   {"name":"Cohere","points":15,"source":"editorial"},
@@ -30,14 +30,15 @@
   {"name":"Cerebras","points":60,"source":"editorial"},
   {"name":"DeepInfra","points":60,"source":"editorial"},
   {"name":"Baidu","points":60,"source":"editorial"},
-  {"name":"MiniMax","points":85,"source":"editorial"},
+  {"name":"MiniMax","points":60,"source":"editorial"},
   {"name":"Novita AI","points":85,"source":"editorial"},
   {"name":"SambaNova","points":85,"source":"editorial"},
-  {"name":"Moonshot AI","points":85,"source":"editorial"},
+  {"name":"Moonshot AI","points":60,"source":"editorial"},
   {"name":"Anyscale","points":85,"source":"editorial"},
   {"name":"Lepton AI","points":85,"source":"editorial"},
   {"name":"Reka AI","points":85,"source":"editorial"},
   {"name":"Writer","points":85,"source":"editorial"},
   {"name":"Upstage","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

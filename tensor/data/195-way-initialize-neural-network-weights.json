@@ -46,5 +46,6 @@
   {"name":"Pretraining","points":85,"source":"registry"},
   {"name":"Glorot truncated normal","points":85,"source":"registry"},
   {"name":"LSUV","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

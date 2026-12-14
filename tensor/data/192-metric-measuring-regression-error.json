@@ -46,5 +46,6 @@
   {"name":"Relative absolute error","points":85,"source":"registry"},
   {"name":"Root median squared error","points":85,"source":"registry"},
   {"name":"Mean gamma deviance","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

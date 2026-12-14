@@ -7,8 +7,8 @@
   {"name":"GPT 4o","points":10,"source":"editorial"},
   {"name":"Gemini","points":10,"source":"editorial"},
   {"name":"Claude","points":10,"source":"editorial"},
-  {"name":"GPT 4 Vision","points":10,"aliases":["GPT-4V"],"source":"editorial"},
-  {"name":"BLIP","points":10,"source":"editorial"},
+  {"name":"GPT 4 Vision","points":15,"aliases":["GPT-4V"],"source":"editorial"},
+  {"name":"BLIP","points":15,"source":"editorial"},
   {"name":"BLIP 2","points":15,"source":"editorial"},
   {"name":"LLaVA","points":15,"source":"editorial"},
   {"name":"Florence 2","points":15,"source":"editorial"},
@@ -278,5 +278,6 @@
   {"name":"claude-fable-5-2-fast","points":85,"source":"editorial"},
   {"name":"gpt-6.2-astra-law","points":85,"source":"editorial"},
   {"name":"SimVLM","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

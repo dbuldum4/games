@@ -7,10 +7,10 @@
   {"name":"NLTK","points":10,"aliases":["natural language toolkit"],"source":"editorial"},
   {"name":"spaCy","points":10,"source":"editorial"},
   {"name":"Transformers","points":10,"aliases":["Hugging Face Transformers"],"source":"editorial"},
-  {"name":"PyTorch","points":10,"aliases":["torch"],"source":"editorial"},
-  {"name":"TensorFlow","points":10,"source":"editorial"},
-  {"name":"scikit learn","points":10,"aliases":["sklearn"],"source":"editorial"},
-  {"name":"Gensim","points":10,"source":"editorial"},
+  {"name":"PyTorch","points":15,"aliases":["torch"],"source":"editorial"},
+  {"name":"TensorFlow","points":15,"source":"editorial"},
+  {"name":"scikit learn","points":15,"aliases":["sklearn"],"source":"editorial"},
+  {"name":"Gensim","points":15,"source":"editorial"},
   {"name":"LangChain","points":15,"source":"editorial","fact":"LangChain provides a common interface for models, tools and agent workflows."},
   {"name":"TextBlob","points":15,"source":"editorial"},
   {"name":"Keras","points":15,"source":"editorial"},
@@ -97,5 +97,6 @@
   {"name":"TextCL","points":85,"source":"editorial"},
   {"name":"VeritasGraph","points":85,"source":"editorial"},
   {"name":"Thinc","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

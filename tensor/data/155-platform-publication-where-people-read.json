@@ -6,13 +6,13 @@
  "answers": [
   {"name":"arXiv","points":10,"source":"editorial"},
   {"name":"Google Scholar","points":10,"source":"editorial"},
-  {"name":"OpenReview","points":10,"source":"editorial"},
+  {"name":"OpenReview","points":15,"source":"editorial"},
   {"name":"Hugging Face","points":10,"aliases":["Hugging Face Papers"],"source":"editorial"},
   {"name":"Papers With Code","points":10,"source":"editorial"},
-  {"name":"Semantic Scholar","points":10,"source":"editorial"},
-  {"name":"NeurIPS","points":10,"source":"editorial"},
-  {"name":"ICML","points":10,"source":"editorial"},
-  {"name":"ICLR","points":10,"source":"editorial"},
+  {"name":"Semantic Scholar","points":15,"source":"editorial"},
+  {"name":"NeurIPS","points":15,"source":"editorial"},
+  {"name":"ICML","points":15,"source":"editorial"},
+  {"name":"ICLR","points":15,"source":"editorial"},
   {"name":"ACL Anthology","points":15,"source":"editorial"},
   {"name":"IEEE Xplore","points":15,"source":"editorial"},
   {"name":"ACM Digital Library","points":15,"aliases":["ACM DL"],"source":"editorial"},
@@ -68,5 +68,6 @@
   {"name":"arXiv Vanity","points":85,"source":"editorial"},
   {"name":"OpenAIRE","points":85,"source":"editorial"},
   {"name":"Foundations and Trends in Machine Learning","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -18,14 +18,14 @@
   {"name":"Quackle","points":85,"source":"editorial"},
   {"name":"Deep Junior","points":85,"source":"editorial"},
   {"name":"DeepStack","points":85,"source":"editorial"},
-  {"name":"AlphaGo Master","points":85,"source":"editorial"},
+  {"name":"AlphaGo Master","points":30,"source":"editorial"},
   {"name":"Darkforest","points":85,"source":"editorial"},
-  {"name":"Stockfish","points":85,"source":"editorial"},
-  {"name":"Komodo","points":85,"source":"editorial"},
-  {"name":"Leela Chess Zero","points":85,"source":"editorial"},
+  {"name":"Stockfish","points":30,"source":"editorial"},
+  {"name":"Komodo","points":60,"source":"editorial"},
+  {"name":"Leela Chess Zero","points":60,"source":"editorial"},
   {"name":"Shredder","points":85,"source":"editorial"},
   {"name":"Rybka","points":85,"source":"editorial"},
-  {"name":"Chessmaster","points":85,"source":"editorial"},
+  {"name":"Chessmaster","points":60,"source":"editorial"},
   {"name":"Crafty","points":85,"source":"editorial"},
   {"name":"HIARCS","points":85,"source":"editorial"},
   {"name":"Belle","points":85,"source":"editorial"},
@@ -55,5 +55,6 @@
   {"name":"Cray Blitz","points":85,"source":"editorial"},
   {"name":"Deep Thought II","points":85,"source":"editorial"},
   {"name":"Logistello","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

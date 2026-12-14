@@ -49,5 +49,6 @@
   {"name":"Tversky loss","points":85,"source":"registry","aliases":["Tversky"]},
   {"name":"Dice loss","points":85,"source":"registry","aliases":["Dice"]},
   {"name":"RUSBoost","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

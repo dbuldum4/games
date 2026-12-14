@@ -37,5 +37,6 @@
   {"name":"CartoonGAN","points":85,"source":"editorial"},
   {"name":"DragGAN","points":85,"source":"editorial"},
   {"name":"EG3D","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -7,7 +7,7 @@
   {"name":"Ollama","points":10,"source":"editorial"},
   {"name":"vLLM","points":10,"source":"editorial"},
   {"name":"LM Studio","points":10,"source":"editorial"},
-  {"name":"Transformers","points":10,"aliases":["Hugging Face Transformers"],"source":"editorial"},
+  {"name":"Transformers","points":15,"aliases":["Hugging Face Transformers"],"source":"editorial"},
   {"name":"Llama.cpp","points":15,"source":"editorial"},
   {"name":"Text Generation Inference","points":15,"aliases":["TGI"],"source":"editorial"},
   {"name":"TensorRT LLM","points":15,"source":"editorial"},
@@ -43,5 +43,6 @@
   {"name":"AirLLM","points":85,"source":"benchmark index snapshot"},
   {"name":"Kapitsa","points":85,"source":"benchmark index snapshot"},
   {"name":"LoRAX","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

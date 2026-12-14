@@ -77,5 +77,6 @@
   {"name":"Riffusion FUZZ","points":85,"source":"editorial"},
   {"name":"Moûsai","points":85,"source":"editorial"},
   {"name":"JASCO","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

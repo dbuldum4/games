@@ -8,7 +8,7 @@
   {"name":"COCO","points":10,"aliases":["MS COCO"],"source":"editorial"},
   {"name":"MNIST","points":10,"source":"editorial"},
   {"name":"CIFAR 10","points":10,"source":"editorial"},
-  {"name":"CIFAR 100","points":10,"source":"editorial"},
+  {"name":"CIFAR 100","points":15,"source":"editorial"},
   {"name":"Fashion MNIST","points":15,"source":"editorial"},
   {"name":"PASCAL VOC","points":15,"source":"editorial"},
   {"name":"Visual Genome","points":15,"source":"editorial"},
@@ -107,5 +107,6 @@
   {"name":"visual_domain_decathlon","points":85,"source":"editorial"},
   {"name":"wake_vision","points":85,"source":"editorial"},
   {"name":"CLEVR","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

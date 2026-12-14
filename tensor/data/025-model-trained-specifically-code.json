@@ -174,5 +174,6 @@
   {"name":"MAI-Code-2-Flash","points":85,"source":"benchmark index snapshot"},
   {"name":"mai-code-2","points":85,"source":"benchmark index snapshot"},
   {"name":"CodeTrans","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

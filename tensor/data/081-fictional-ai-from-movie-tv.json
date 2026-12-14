@@ -20,7 +20,7 @@
   {"name":"Ava","points":15,"source":"editorial"},
   {"name":"Sonny","points":30,"source":"editorial"},
   {"name":"Agent Smith","points":30,"source":"editorial"},
-  {"name":"The Matrix","points":30,"source":"editorial"},
+  {"name":"The Matrix","points":60,"source":"editorial"},
   {"name":"The Machines","points":30,"source":"editorial"},
   {"name":"The Architect","points":30,"source":"editorial"},
   {"name":"The Oracle","points":30,"source":"editorial"},
@@ -54,12 +54,13 @@
   {"name":"The Entity","points":85,"source":"editorial"},
   {"name":"The Creator","points":85,"source":"editorial"},
   {"name":"Max Headroom","points":85,"source":"editorial"},
-  {"name":"Deep Thought","points":85,"source":"editorial"},
+  {"name":"Deep Thought","points":60,"source":"editorial"},
   {"name":"Baymax","points":85,"source":"editorial"},
-  {"name":"EDI","points":85,"source":"editorial"},
+  {"name":"EDI","points":60,"source":"editorial"},
   {"name":"Red Queen","points":85,"source":"editorial"},
   {"name":"Samaritan","points":85,"source":"editorial"},
   {"name":"Colossus","points":85,"source":"editorial"},
   {"name":"Holly","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

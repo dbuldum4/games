@@ -51,5 +51,6 @@
   {"name":"SMAC3","points":85,"source":"registry"},
   {"name":"Differential evolution","points":85,"source":"registry"},
   {"name":"BOHB","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

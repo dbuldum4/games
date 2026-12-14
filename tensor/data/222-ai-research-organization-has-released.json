@@ -6,7 +6,7 @@
  "answers": [
   {"name":"Meta","points":10,"source":"editorial"},
   {"name":"Google","points":10,"source":"editorial"},
-  {"name":"OpenAI","points":10,"source":"editorial"},
+  {"name":"OpenAI","points":15,"source":"editorial"},
   {"name":"Mistral AI","points":15,"source":"editorial"},
   {"name":"DeepSeek","points":15,"source":"editorial"},
   {"name":"Alibaba","points":15,"source":"editorial"},
@@ -26,14 +26,15 @@
   {"name":"Apple","points":60,"source":"editorial"},
   {"name":"Salesforce","points":60,"source":"editorial"},
   {"name":"THUDM","points":60,"source":"editorial"},
-  {"name":"Baidu","points":85,"source":"editorial"},
-  {"name":"Tencent","points":85,"source":"editorial"},
-  {"name":"Moonshot AI","points":85,"source":"editorial"},
-  {"name":"xAI","points":85,"source":"editorial"},
-  {"name":"01 AI","points":85,"source":"editorial"},
+  {"name":"Baidu","points":30,"source":"editorial"},
+  {"name":"Tencent","points":30,"source":"editorial"},
+  {"name":"Moonshot AI","points":30,"source":"editorial"},
+  {"name":"xAI","points":30,"source":"editorial"},
+  {"name":"01 AI","points":30,"source":"editorial"},
   {"name":"LAION","points":85,"source":"editorial"},
   {"name":"OpenBMB","points":85,"source":"editorial"},
-  {"name":"Stanford","points":85,"source":"editorial"},
+  {"name":"Stanford","points":60,"source":"editorial"},
   {"name":"Nous Research","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

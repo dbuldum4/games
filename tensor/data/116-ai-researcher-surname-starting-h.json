@@ -17,12 +17,12 @@
   {"name":"Aaron Hertzmann","points":60,"aliases":["Hertzmann"],"source":"editorial"},
   {"name":"Sebastian Thrun","points":60,"aliases":["Thrun"],"source":"editorial"},
   {"name":"Donald Hebb","points":60,"aliases":["Hebb"],"source":"editorial"},
-  {"name":"Douglas Lenat","points":85,"aliases":["Lenat"],"source":"editorial"},
-  {"name":"David Ha","points":85,"aliases":["Ha"],"source":"editorial"},
-  {"name":"Raia Hadsell","points":85,"aliases":["Hadsell"],"source":"editorial"},
+  {"name":"Douglas Lenat","points":60,"aliases":["Lenat"],"source":"editorial"},
+  {"name":"David Ha","points":60,"aliases":["Ha"],"source":"editorial"},
+  {"name":"Raia Hadsell","points":60,"aliases":["Hadsell"],"source":"editorial"},
   {"name":"Bo Li","points":85,"source":"editorial"},
-  {"name":"Shane Legg","points":85,"aliases":["Legg"],"source":"editorial"},
-  {"name":"Sara Hooker","points":85,"aliases":["Hooker"],"source":"editorial"},
+  {"name":"Shane Legg","points":60,"aliases":["Legg"],"source":"editorial"},
+  {"name":"Sara Hooker","points":60,"aliases":["Hooker"],"source":"editorial"},
   {"name":"Aaron Tian","points":85,"source":"editorial"},
   {"name":"Abe Hou","points":85,"source":"editorial"},
   {"name":"Abhisek Tiwari","points":85,"aliases":["Tiwari"],"source":"editorial"},
@@ -51,7 +51,7 @@
   {"name":"Annie Louis","points":85,"aliases":["Louis"],"source":"editorial"},
   {"name":"Anqi Liu","points":85,"source":"editorial"},
   {"name":"Anton Frederik Thielmann","points":85,"aliases":["Thielmann"],"source":"editorial"},
-  {"name":"Antonio Torralba","points":85,"aliases":["Torralba"],"source":"editorial"},
+  {"name":"Antonio Torralba","points":60,"aliases":["Torralba"],"source":"editorial"},
   {"name":"Ashish Hooda","points":85,"aliases":["Hooda"],"source":"editorial"},
   {"name":"Baizhou Huang","points":85,"source":"editorial"},
   {"name":"Bang Liu","points":85,"source":"editorial"},
@@ -1010,5 +1010,6 @@
   {"name":"Zuchao Li","points":85,"source":"editorial"},
   {"name":"Zuozhu Liu","points":85,"source":"editorial"},
   {"name":"Sepp Hochreiter","points":100,"aliases":["Hochreiter"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

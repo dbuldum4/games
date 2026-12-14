@@ -11,14 +11,14 @@
   {"name":"R2-D2","points":10,"source":"editorial"},
   {"name":"C-3PO","points":10,"source":"editorial"},
   {"name":"WALL-E","points":10,"source":"editorial"},
-  {"name":"Ultron","points":10,"source":"editorial"},
-  {"name":"Vision","points":10,"source":"editorial"},
-  {"name":"Data","points":10,"aliases":["Commander Data"],"source":"editorial"},
-  {"name":"Optimus Prime","points":10,"source":"editorial"},
-  {"name":"Iron Giant","points":10,"source":"editorial"},
+  {"name":"Ultron","points":15,"source":"editorial"},
+  {"name":"Vision","points":15,"source":"editorial"},
+  {"name":"Data","points":15,"aliases":["Commander Data"],"source":"editorial"},
+  {"name":"Optimus Prime","points":15,"source":"editorial"},
+  {"name":"Iron Giant","points":15,"source":"editorial"},
   {"name":"GLaDOS","points":15,"source":"editorial"},
   {"name":"Samantha","points":15,"aliases":["HER"],"source":"editorial"},
-  {"name":"AM","points":15,"aliases":["allied mastercomputer"],"source":"editorial"},
+  {"name":"AM","points":30,"aliases":["allied mastercomputer"],"source":"editorial"},
   {"name":"Ava","points":30,"aliases":["Ex Machina"],"source":"editorial"},
   {"name":"Baymax","points":30,"source":"editorial"},
   {"name":"BB-8","points":30,"source":"editorial"},
@@ -28,7 +28,7 @@
   {"name":"EVE","points":30,"source":"editorial","fact":"Vercel built eve to define, run and scale AI agents."},
   {"name":"Marvin","points":30,"aliases":["Marvin the paranoid android"],"source":"editorial"},
   {"name":"Agent Smith","points":30,"aliases":["Smith"],"source":"editorial"},
-  {"name":"The Matrix","points":30,"source":"editorial"},
+  {"name":"The Matrix","points":85,"source":"editorial"},
   {"name":"Cortana","points":30,"source":"editorial"},
   {"name":"Mother","points":30,"aliases":["MU TH UR 6000"],"source":"editorial"},
   {"name":"EDI","points":30,"source":"editorial"},
@@ -117,5 +117,6 @@
   {"name":"Cylon","points":85,"aliases":["Cylons"],"source":"editorial"},
   {"name":"Master Control Program","points":85,"aliases":["MCP"],"source":"editorial"},
   {"name":"Holly","points":100,"aliases":["Red Dwarf Holly"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

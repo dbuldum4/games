@@ -8,10 +8,10 @@
   {"name":"Alpaca","points":10,"aliases":["Stanford Alpaca"],"source":"editorial"},
   {"name":"Falcon","points":10,"source":"editorial"},
   {"name":"Mamba","points":10,"source":"editorial"},
-  {"name":"Orca","points":10,"source":"editorial"},
+  {"name":"Orca","points":15,"source":"editorial"},
   {"name":"Vicuna","points":10,"source":"editorial"},
-  {"name":"Koala","points":10,"source":"editorial"},
-  {"name":"PandaLM","points":10,"source":"editorial"},
+  {"name":"Koala","points":30,"source":"editorial"},
+  {"name":"PandaLM","points":30,"source":"editorial"},
   {"name":"Llama 2","points":15,"source":"editorial"},
   {"name":"Llama 3","points":15,"source":"editorial"},
   {"name":"Llama 4","points":15,"source":"editorial"},
@@ -92,10 +92,11 @@
   {"name":"CatVTON","points":85,"source":"editorial"},
   {"name":"Sparrow","points":85,"source":"editorial"},
   {"name":"Phoenix","points":85,"source":"editorial"},
-  {"name":"Cheetah","points":85,"source":"editorial"},
+  {"name":"Cheetah","points":60,"source":"editorial"},
   {"name":"Orca Mini","points":85,"source":"editorial"},
   {"name":"Orca Math","points":85,"source":"editorial"},
   {"name":"Bunny v1","points":85,"source":"editorial"},
   {"name":"Ferret","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

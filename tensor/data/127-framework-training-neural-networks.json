@@ -28,12 +28,13 @@
   {"name":"Lasagne","points":60,"source":"editorial"},
   {"name":"Torch7","points":60,"source":"editorial"},
   {"name":"CNTK","points":60,"source":"editorial"},
-  {"name":"DeepSpeed","points":85,"source":"editorial"},
+  {"name":"DeepSpeed","points":60,"source":"editorial"},
   {"name":"Megatron LM","points":85,"source":"editorial"},
-  {"name":"Accelerate","points":85,"source":"editorial"},
+  {"name":"Accelerate","points":60,"source":"editorial"},
   {"name":"DeepLearningKit","points":85,"source":"editorial"},
   {"name":"BigDL","points":85,"source":"editorial"},
   {"name":"Neon","points":85,"source":"editorial"},
   {"name":"Sonnet","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

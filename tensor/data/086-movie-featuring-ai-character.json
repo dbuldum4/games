@@ -68,5 +68,6 @@
   {"name":"The Machine","points":85,"source":"editorial"},
   {"name":"Saturn 3","points":85,"source":"editorial"},
   {"name":"Dark Star","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

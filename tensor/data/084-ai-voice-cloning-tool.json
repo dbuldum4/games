@@ -39,5 +39,6 @@
   {"name":"Voice Engine","points":85,"aliases":["OpenAI Voice Engine"],"source":"editorial"},
   {"name":"Gemini 3.8 TTS","points":85,"source":"benchmark index snapshot"},
   {"name":"VALL-E","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

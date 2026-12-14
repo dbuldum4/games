@@ -6,7 +6,7 @@
  "answers": [
   {"name":"Wikipedia","points":10,"source":"editorial"},
   {"name":"Common Crawl","points":10,"source":"editorial"},
-  {"name":"GLUE","points":10,"source":"editorial"},
+  {"name":"GLUE","points":15,"source":"editorial"},
   {"name":"SQuAD","points":10,"source":"editorial"},
   {"name":"The Pile","points":15,"source":"editorial"},
   {"name":"C4","points":30,"source":"editorial"},
@@ -16,7 +16,7 @@
   {"name":"Penn Treebank","points":60,"source":"editorial"},
   {"name":"CoNLL","points":60,"source":"editorial"},
   {"name":"OpenWebText","points":60,"source":"editorial"},
-  {"name":"Gpt3","points":60,"source":"editorial"},
+  {"name":"Gpt3","points":85,"source":"editorial"},
   {"name":"Opus","points":60,"source":"editorial"},
   {"name":"Super_glue","points":60,"source":"editorial"},
   {"name":"Xnli","points":60,"source":"editorial"},
@@ -87,7 +87,7 @@
   {"name":"Gref","points":85,"source":"editorial"},
   {"name":"Grounded_scan","points":85,"source":"editorial"},
   {"name":"Gsm8k","points":85,"source":"editorial"},
-  {"name":"Hellaswag","points":85,"source":"editorial"},
+  {"name":"Hellaswag","points":60,"source":"editorial"},
   {"name":"Imdb_reviews","points":85,"source":"editorial"},
   {"name":"Irc_disentanglement","points":85,"source":"editorial"},
   {"name":"Kitti","points":85,"source":"editorial"},
@@ -142,7 +142,7 @@
   {"name":"Quality","points":85,"source":"editorial"},
   {"name":"Race","points":85,"source":"editorial"},
   {"name":"Real_toxicity_prompts","points":85,"source":"editorial"},
-  {"name":"Reddit","points":85,"source":"editorial"},
+  {"name":"Reddit","points":30,"source":"editorial"},
   {"name":"Reddit_disentanglement","points":85,"source":"editorial"},
   {"name":"Reddit_tifu","points":85,"source":"editorial"},
   {"name":"Ref_coco","points":85,"source":"editorial"},
@@ -283,10 +283,11 @@
   {"name":"PubMed","points":85,"source":"editorial"},
   {"name":"CodeSearchNet","points":85,"source":"editorial"},
   {"name":"Quora Question Pairs","points":85,"source":"editorial"},
-  {"name":"MS MARCO","points":85,"source":"editorial"},
+  {"name":"MS MARCO","points":60,"source":"editorial"},
   {"name":"MRPC","points":85,"source":"editorial"},
   {"name":"RTE","points":85,"source":"editorial"},
   {"name":"FLORES 200","points":85,"source":"editorial"},
   {"name":"SQuAD v2","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -41,5 +41,6 @@
   {"name":"Delta tuning","points":85,"source":"editorial"},
   {"name":"GaLore","points":85,"source":"editorial"},
   {"name":"PiSSA","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

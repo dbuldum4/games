@@ -119,14 +119,25 @@ function spreadWarnings(p){
 //   review quark --next 10      the next unreviewed prompts, lowest id first
 //   review quark --prompt 79    one prompt
 //   review quark --stale        every prompt with spread warnings
+//   review quark --cross        answers left at 85 that score 10-15 in another prompt
 //   review quark --done 79 80   record today as the review date
 function review(args){
  const game=args.find(a=>GAMES.includes(a))
- if(!game)throw Error('Usage: node tools/trivia.cjs review quark|tensor [--next N | --prompt ID | --stale | --done ID...]')
+ if(!game)throw Error('Usage: node tools/trivia.cjs review quark|tensor [--next N | --prompt ID | --stale | --cross | --done ID...]')
  const prompts=readPrompts(game).sort((a,b)=>a.id-b.id),at=f=>args.indexOf(f)
  if(at('--done')>=0){
   const ids=new Set(args.slice(at('--done')+1).map(Number)),today=new Date().toISOString().slice(0,10)
   for(const p of prompts)if(ids.has(p.id)){p.reviewed=today;writePrompt(p);console.log('Reviewed',game,p.id,p.title)}
+  return
+ }
+ if(at('--cross')>=0){
+  const {clean}=engine(game),top=new Map()
+  for(const p of prompts)for(const a of p.answers)if(a.points<=15)top.set(clean(a.name),[...(top.get(clean(a.name))||[]),p.id])
+  for(const p of prompts){
+   const hits=p.answers.filter(a=>a.points===85&&top.has(clean(a.name))).map(a=>a.name+' (top in '+top.get(clean(a.name)).join(',')+')')
+   if(hits.length)console.log(p.id+' '+p.title+'\n  '+hits.join(', '))
+  }
+  console.log('Most hits are homonyms or raw ids, which is fine. Promote the ones that fit this prompt well.')
   return
  }
  let chosen
@@ -174,6 +185,6 @@ module.exports={ROOT,GAMES,POINTS,engine,readPrompts,writePrompt,validate,compil
 if(require.main===module){
  const [cmd,...args]=process.argv.slice(2)
  const commands={build,review,set}
- if(!commands[cmd]){console.error('Usage: node tools/trivia.cjs build [quark|tensor] [--check]\n       node tools/trivia.cjs review quark|tensor [--next N | --prompt ID | --stale | --done ID...]\n       node tools/trivia.cjs set quark|tensor ID POINTS NAME...');process.exit(2)}
+ if(!commands[cmd]){console.error('Usage: node tools/trivia.cjs build [quark|tensor] [--check]\n       node tools/trivia.cjs review quark|tensor [--next N | --prompt ID | --stale | --cross | --done ID...]\n       node tools/trivia.cjs set quark|tensor ID POINTS NAME...');process.exit(2)}
  try{commands[cmd](args)}catch(e){console.error(e.message);process.exitCode=1}
 }

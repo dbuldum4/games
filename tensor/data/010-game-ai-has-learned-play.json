@@ -33,8 +33,8 @@
   {"name":"Rock Paper Scissors","points":30,"source":"editorial"},
   {"name":"2048","points":30,"source":"editorial"},
   {"name":"Rubik’s Cube","points":30,"source":"editorial"},
-  {"name":"Gopher","points":30,"source":"editorial"},
-  {"name":"Phoenix","points":30,"source":"editorial"},
+  {"name":"Gopher","points":60,"source":"editorial"},
+  {"name":"Phoenix","points":60,"source":"editorial"},
   {"name":"Diplomacy","points":60,"source":"editorial"},
   {"name":"Hanabi","points":60,"source":"editorial"},
   {"name":"Stratego","points":60,"source":"editorial"},
@@ -83,7 +83,7 @@
   {"name":"Crazy Climber","points":85,"source":"editorial"},
   {"name":"Yars’ Revenge","points":85,"source":"editorial"},
   {"name":"Surround","points":85,"source":"editorial"},
-  {"name":"Mancala","points":85,"source":"editorial"},
+  {"name":"Mancala","points":60,"source":"editorial"},
   {"name":"Dark Hex","points":85,"source":"editorial"},
   {"name":"Phantom Go","points":85,"source":"editorial"},
   {"name":"No-press Diplomacy","points":85,"source":"editorial"},
@@ -145,8 +145,8 @@
   {"name":"StarCraft Remastered","points":85,"source":"editorial"},
   {"name":"The Legend of Zelda","points":85,"source":"editorial"},
   {"name":"Fortnite","points":85,"source":"editorial"},
-  {"name":"Rocket League","points":85,"source":"editorial"},
-  {"name":"Counter Strike","points":85,"source":"editorial"},
+  {"name":"Rocket League","points":60,"source":"editorial"},
+  {"name":"Counter Strike","points":60,"source":"editorial"},
   {"name":"Team Fortress 2","points":85,"source":"editorial"},
   {"name":"Valorant","points":85,"source":"editorial"},
   {"name":"Age of Empires","points":85,"source":"editorial"},
@@ -155,5 +155,6 @@
   {"name":"Magic the Gathering Arena","points":85,"source":"editorial"},
   {"name":"Slime Volleyball","points":85,"source":"editorial"},
   {"name":"Skiing","points":100,"aliases":["Atari Skiing"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

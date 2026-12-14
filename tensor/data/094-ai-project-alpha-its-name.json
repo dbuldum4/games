@@ -8,17 +8,17 @@
   {"name":"AlphaFold","points":10,"source":"editorial"},
   {"name":"AlphaZero","points":10,"source":"editorial"},
   {"name":"AlphaStar","points":10,"source":"editorial"},
-  {"name":"AlphaGo Zero","points":10,"source":"editorial"},
-  {"name":"AlphaCode","points":10,"source":"editorial"},
+  {"name":"AlphaGo Zero","points":15,"source":"editorial"},
+  {"name":"AlphaCode","points":15,"source":"editorial"},
   {"name":"AlphaFold 2","points":15,"source":"editorial"},
   {"name":"AlphaFold 3","points":15,"source":"editorial"},
   {"name":"AlphaGeometry","points":15,"source":"editorial"},
   {"name":"AlphaGo Lee","points":15,"source":"editorial"},
   {"name":"AlphaGo Master","points":15,"source":"editorial"},
-  {"name":"AlphaGo Fan","points":15,"source":"editorial"},
-  {"name":"AlphaGo Teach","points":15,"source":"editorial"},
-  {"name":"AlphaFold 1","points":15,"source":"editorial"},
-  {"name":"AlphaFold DB","points":15,"aliases":["AlphaFold Protein Structure Database"],"source":"editorial"},
+  {"name":"AlphaGo Fan","points":30,"source":"editorial"},
+  {"name":"AlphaGo Teach","points":30,"source":"editorial"},
+  {"name":"AlphaFold 1","points":30,"source":"editorial"},
+  {"name":"AlphaFold DB","points":30,"aliases":["AlphaFold Protein Structure Database"],"source":"editorial"},
   {"name":"AlphaFold Multimer","points":30,"source":"editorial"},
   {"name":"AlphaFold Server","points":30,"source":"editorial"},
   {"name":"AlphaProof","points":30,"source":"editorial"},
@@ -52,5 +52,6 @@
   {"name":"AlphaCrystal","points":60,"source":"editorial"},
   {"name":"PixArt Alpha","points":85,"source":"editorial"},
   {"name":"AlphaQubit","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

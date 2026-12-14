@@ -10,9 +10,9 @@
   {"name":"Natural Questions","points":10,"aliases":["NQ"],"source":"editorial"},
   {"name":"GSM8K","points":10,"source":"editorial"},
   {"name":"ARC","points":10,"source":"editorial"},
-  {"name":"HotpotQA","points":10,"source":"editorial"},
-  {"name":"BoolQ","points":10,"source":"editorial"},
-  {"name":"Humanity’s Last Exam","points":10,"aliases":["HLE"],"source":"editorial"},
+  {"name":"HotpotQA","points":15,"source":"editorial"},
+  {"name":"BoolQ","points":15,"source":"editorial"},
+  {"name":"Humanity’s Last Exam","points":15,"aliases":["HLE"],"source":"editorial"},
   {"name":"GPQA","points":10,"source":"editorial"},
   {"name":"SimpleQA","points":15,"source":"editorial"},
   {"name":"WebQuestions","points":15,"source":"editorial"},
@@ -93,5 +93,6 @@
   {"name":"mrqa","points":85,"source":"editorial"},
   {"name":"unified_qa","points":85,"source":"editorial"},
   {"name":"QuALITY","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

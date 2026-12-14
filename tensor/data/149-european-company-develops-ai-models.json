@@ -7,9 +7,9 @@
   {"name":"Mistral AI","points":10,"aliases":["Mistral"],"source":"editorial"},
   {"name":"DeepMind","points":10,"aliases":["Google DeepMind"],"source":"editorial"},
   {"name":"Stability AI","points":10,"source":"editorial"},
-  {"name":"DeepL","points":10,"source":"editorial"},
-  {"name":"Spotify","points":10,"source":"editorial"},
-  {"name":"Wayve","points":10,"source":"editorial"},
+  {"name":"DeepL","points":15,"source":"editorial"},
+  {"name":"Spotify","points":15,"source":"editorial"},
+  {"name":"Wayve","points":15,"source":"editorial"},
   {"name":"Synthesia","points":15,"source":"editorial"},
   {"name":"Aleph Alpha","points":15,"source":"editorial"},
   {"name":"Black Forest Labs","points":15,"aliases":["BFL"],"source":"editorial"},
@@ -43,9 +43,10 @@
   {"name":"Oxford Nanopore","points":85,"source":"editorial"},
   {"name":"Darktrace","points":85,"source":"editorial"},
   {"name":"Deep Render","points":85,"source":"editorial"},
-  {"name":"Exscientia","points":85,"source":"editorial"},
+  {"name":"Exscientia","points":60,"source":"editorial"},
   {"name":"BenevolentAI","points":85,"source":"editorial"},
   {"name":"H Company","points":85,"aliases":["H AI"],"source":"editorial"},
   {"name":"Silo AI","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

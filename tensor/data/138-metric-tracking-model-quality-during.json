@@ -6,7 +6,7 @@
  "answers": [
   {"name":"Loss","points":10,"source":"editorial"},
   {"name":"Accuracy","points":10,"source":"editorial"},
-  {"name":"Precision","points":10,"source":"editorial"},
+  {"name":"Precision","points":15,"source":"editorial"},
   {"name":"Recall","points":15,"source":"editorial"},
   {"name":"F1","points":15,"aliases":["F1 score"],"source":"editorial"},
   {"name":"Validation loss","points":15,"source":"editorial"},
@@ -27,12 +27,13 @@
   {"name":"ROUGE","points":60,"source":"editorial"},
   {"name":"WER","points":85,"source":"editorial"},
   {"name":"IoU","points":85,"source":"editorial"},
-  {"name":"Mean average precision","points":85,"aliases":["mAP"],"source":"editorial"},
-  {"name":"Specificity","points":85,"source":"editorial"},
+  {"name":"Mean average precision","points":60,"aliases":["mAP"],"source":"editorial"},
+  {"name":"Specificity","points":60,"source":"editorial"},
   {"name":"Sensitivity","points":85,"source":"editorial"},
   {"name":"Balanced accuracy","points":85,"source":"editorial"},
   {"name":"Brier score","points":85,"aliases":["Brier"],"source":"editorial"},
   {"name":"Hamming loss","points":85,"aliases":["Hamming"],"source":"editorial"},
   {"name":"Matthews correlation coefficient","points":100,"aliases":["MCC","matthewscorrelation"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

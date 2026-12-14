@@ -6,11 +6,11 @@
  "answers": [
   {"name":"JPG","points":10,"aliases":["JPEG"],"source":"editorial"},
   {"name":"PNG","points":10,"source":"editorial"},
-  {"name":"GIF","points":10,"source":"editorial"},
-  {"name":"BMP","points":10,"source":"editorial"},
-  {"name":"WebP","points":10,"source":"editorial"},
-  {"name":"TIFF","points":10,"aliases":["tif"],"source":"editorial"},
-  {"name":"SVG","points":10,"source":"editorial"},
+  {"name":"GIF","points":15,"source":"editorial"},
+  {"name":"BMP","points":15,"source":"editorial"},
+  {"name":"WebP","points":15,"source":"editorial"},
+  {"name":"TIFF","points":15,"aliases":["tif"],"source":"editorial"},
+  {"name":"SVG","points":15,"source":"editorial"},
   {"name":"RAW","points":15,"source":"editorial"},
   {"name":"HEIC","points":15,"source":"editorial"},
   {"name":"HEIF","points":15,"source":"editorial"},
@@ -57,5 +57,6 @@
   {"name":"DDS","points":85,"source":"editorial"},
   {"name":"PFM","points":85,"source":"editorial"},
   {"name":"PAM","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -35,5 +35,6 @@
   {"name":"Context prediction","points":85,"source":"editorial"},
   {"name":"Jigsaw puzzles","points":85,"source":"editorial"},
   {"name":"DeepCluster","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

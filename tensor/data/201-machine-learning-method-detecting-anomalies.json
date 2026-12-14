@@ -5,7 +5,7 @@
  "fact": "Half space trees can score anomalies in a stream of observations.",
  "answers": [
   {"name":"Isolation Forest","points":10,"source":"editorial"},
-  {"name":"K means","points":10,"source":"editorial"},
+  {"name":"K means","points":15,"source":"editorial"},
   {"name":"Autoencoder","points":10,"aliases":["Autoencoders"],"source":"editorial"},
   {"name":"One class SVM","points":15,"source":"editorial"},
   {"name":"Local outlier factor","points":15,"aliases":["LOF"],"source":"editorial"},
@@ -49,5 +49,6 @@
   {"name":"LODA","points":85,"source":"registry"},
   {"name":"LSCP","points":85,"source":"registry"},
   {"name":"Half space trees","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

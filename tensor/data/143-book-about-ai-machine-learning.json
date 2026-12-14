@@ -7,10 +7,10 @@
   {"name":"Deep Learning","points":10,"aliases":["The Deep Learning Book"],"source":"editorial"},
   {"name":"Artificial Intelligence A Modern Approach","points":10,"aliases":["AIMA"],"source":"editorial"},
   {"name":"Hands On Machine Learning","points":10,"aliases":["Hands on Machine Learning with Scikit Learn Keras and TensorFlow"],"source":"editorial"},
-  {"name":"The Elements of Statistical Learning","points":10,"aliases":["ESL"],"source":"editorial"},
-  {"name":"Pattern Recognition and Machine Learning","points":10,"aliases":["PRML"],"source":"editorial"},
+  {"name":"The Elements of Statistical Learning","points":15,"aliases":["ESL"],"source":"editorial"},
+  {"name":"Pattern Recognition and Machine Learning","points":15,"aliases":["PRML"],"source":"editorial"},
   {"name":"Superintelligence","points":10,"source":"editorial"},
-  {"name":"Life 3.0","points":10,"source":"editorial"},
+  {"name":"Life 3.0","points":15,"source":"editorial"},
   {"name":"The Hundred Page Machine Learning Book","points":15,"source":"editorial"},
   {"name":"An Introduction to Statistical Learning","points":15,"aliases":["ISL","ISLR"],"source":"editorial"},
   {"name":"Designing Machine Learning Systems","points":15,"source":"editorial"},
@@ -103,5 +103,6 @@
   {"name":"Neural Networks and Deep Learning","points":85,"source":"editorial"},
   {"name":"Graph Neural Networks in Action","points":85,"source":"editorial"},
   {"name":"The Society of Mind","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -40,7 +40,7 @@
   {"name":"Dyna-Q","points":60,"source":"editorial"},
   {"name":"Soft Q learning","points":60,"aliases":["softq"],"source":"editorial"},
   {"name":"HER","points":60,"aliases":["hindsight experience replay"],"source":"editorial"},
-  {"name":"R2D2","points":85,"source":"editorial"},
+  {"name":"R2D2","points":60,"source":"editorial"},
   {"name":"APEX DQN","points":85,"source":"editorial"},
   {"name":"QR-DQN","points":85,"source":"editorial"},
   {"name":"C51","points":85,"source":"editorial"},
@@ -54,10 +54,11 @@
   {"name":"MADDPG","points":85,"source":"editorial"},
   {"name":"ARS","points":85,"source":"editorial"},
   {"name":"PETS","points":85,"source":"editorial"},
-  {"name":"Agent57","points":85,"source":"editorial"},
+  {"name":"Agent57","points":60,"source":"editorial"},
   {"name":"ACER","points":85,"source":"editorial"},
   {"name":"ACKTR","points":85,"source":"editorial"},
   {"name":"Deep SARSA","points":85,"source":"editorial"},
   {"name":"GAIL","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

@@ -7,7 +7,7 @@
   {"name":"Supervised","points":10,"aliases":["supervisedlearning"],"source":"editorial"},
   {"name":"Unsupervised","points":10,"aliases":["Unsupervised Learning"],"source":"editorial"},
   {"name":"Reinforcement","points":10,"aliases":["RL","Reinforcement Learning","rllearning"],"source":"editorial"},
-  {"name":"Deep","points":10,"aliases":["Deep learning"],"source":"editorial"},
+  {"name":"Deep","points":15,"aliases":["Deep learning"],"source":"editorial"},
   {"name":"Self-supervised","points":15,"aliases":["SSL","selfsupervisedlearning","ssllearning"],"source":"editorial"},
   {"name":"Semi-supervised","points":15,"aliases":["semisupervisedlearning"],"source":"editorial"},
   {"name":"Transfer","points":30,"aliases":["Transfer learning"],"source":"editorial"},
@@ -69,5 +69,6 @@
   {"name":"Model based reinforcement","points":85,"aliases":["modelbasedreinforcementlearning"],"source":"editorial"},
   {"name":"Model free reinforcement","points":85,"aliases":["modelfreereinforcementlearning"],"source":"editorial"},
   {"name":"Apprenticeship","points":100,"aliases":["apprenticeshiplearning"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

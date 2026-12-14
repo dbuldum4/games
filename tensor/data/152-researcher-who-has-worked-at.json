@@ -10,16 +10,16 @@
   {"name":"Andrew Ng","points":10,"aliases":["Ng"],"source":"editorial"},
   {"name":"Ilya Sutskever","points":10,"aliases":["Sutskever"],"source":"editorial"},
   {"name":"David Silver","points":10,"aliases":["Silver"],"source":"editorial"},
-  {"name":"John Jumper","points":10,"aliases":["Jumper"],"source":"editorial"},
-  {"name":"Oriol Vinyals","points":10,"aliases":["Vinyals"],"source":"editorial"},
+  {"name":"John Jumper","points":15,"aliases":["Jumper"],"source":"editorial"},
+  {"name":"Oriol Vinyals","points":15,"aliases":["Vinyals"],"source":"editorial"},
   {"name":"Noam Shazeer","points":15,"aliases":["Shazeer"],"source":"editorial"},
   {"name":"Ashish Vaswani","points":15,"aliases":["Vaswani"],"source":"editorial"},
-  {"name":"Jakob Uszkoreit","points":15,"aliases":["Uszkoreit"],"source":"editorial"},
-  {"name":"Niki Parmar","points":15,"aliases":["Parmar"],"source":"editorial"},
-  {"name":"Llion Jones","points":15,"aliases":["Jones"],"source":"editorial"},
-  {"name":"Aidan Gomez","points":15,"aliases":["Gomez"],"source":"editorial"},
-  {"name":"Łukasz Kaiser","points":15,"aliases":["Lukasz Kaiser","Kaiser"],"source":"editorial"},
-  {"name":"Illia Polosukhin","points":15,"aliases":["Polosukhin"],"source":"editorial"},
+  {"name":"Jakob Uszkoreit","points":30,"aliases":["Uszkoreit"],"source":"editorial"},
+  {"name":"Niki Parmar","points":30,"aliases":["Parmar"],"source":"editorial"},
+  {"name":"Llion Jones","points":30,"aliases":["Jones"],"source":"editorial"},
+  {"name":"Aidan Gomez","points":30,"aliases":["Gomez"],"source":"editorial"},
+  {"name":"Łukasz Kaiser","points":30,"aliases":["Lukasz Kaiser","Kaiser"],"source":"editorial"},
+  {"name":"Illia Polosukhin","points":30,"aliases":["Polosukhin"],"source":"editorial"},
   {"name":"Quoc Le","points":15,"aliases":["Le"],"source":"editorial"},
   {"name":"François Chollet","points":15,"aliases":["Chollet"],"source":"editorial"},
   {"name":"Dario Amodei","points":15,"aliases":["Amodei"],"source":"editorial"},
@@ -66,5 +66,6 @@
   {"name":"Arthur Mensch","points":85,"aliases":["Mensch"],"source":"editorial"},
   {"name":"Simon Osindero","points":85,"aliases":["Osindero"],"source":"editorial"},
   {"name":"Andrew Senior","points":100,"aliases":["Senior"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

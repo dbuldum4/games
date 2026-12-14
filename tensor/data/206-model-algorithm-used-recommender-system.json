@@ -7,9 +7,9 @@
   {"name":"Collaborative filtering","points":10,"source":"editorial"},
   {"name":"Matrix factorization","points":10,"aliases":["MF"],"source":"editorial"},
   {"name":"Content based filtering","points":10,"source":"editorial"},
-  {"name":"KNN","points":10,"aliases":["k nearest neighbors"],"source":"editorial"},
-  {"name":"Neural collaborative filtering","points":10,"aliases":["NCF"],"source":"editorial"},
-  {"name":"Alternating least squares","points":10,"aliases":["ALS"],"source":"editorial"},
+  {"name":"KNN","points":15,"aliases":["k nearest neighbors"],"source":"editorial"},
+  {"name":"Neural collaborative filtering","points":15,"aliases":["NCF"],"source":"editorial"},
+  {"name":"Alternating least squares","points":15,"aliases":["ALS"],"source":"editorial"},
   {"name":"SVD","points":15,"source":"editorial"},
   {"name":"Two tower model","points":15,"aliases":["two tower","dual encoder"],"source":"editorial"},
   {"name":"Deep learning","points":15,"aliases":["Neural network"],"source":"editorial"},
@@ -52,5 +52,6 @@
   {"name":"Hybrid filtering","points":85,"source":"editorial"},
   {"name":"YouTube DNN","points":85,"source":"editorial"},
   {"name":"EASE","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

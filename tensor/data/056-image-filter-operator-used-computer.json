@@ -12,7 +12,7 @@
   {"name":"Thresholding","points":10,"aliases":["Threshold"],"source":"editorial"},
   {"name":"Sharpening","points":15,"aliases":["Sharpen"],"source":"editorial"},
   {"name":"Convolution","points":15,"source":"editorial"},
-  {"name":"Max pooling","points":15,"source":"editorial"},
+  {"name":"Max pooling","points":30,"source":"editorial"},
   {"name":"Median filter","points":15,"aliases":["median blur"],"source":"editorial"},
   {"name":"Mean filter","points":15,"aliases":["average filter"],"source":"editorial"},
   {"name":"Box filter","points":15,"aliases":["box blur"],"source":"editorial"},
@@ -53,5 +53,6 @@
   {"name":"SURF","points":85,"source":"editorial"},
   {"name":"Kirsch operator","points":85,"source":"editorial"},
   {"name":"Frangi filter","points":100,"aliases":["Frangi"],"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

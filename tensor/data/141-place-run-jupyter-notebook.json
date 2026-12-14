@@ -9,7 +9,7 @@
   {"name":"Jupyter Notebook","points":10,"source":"editorial"},
   {"name":"VS Code","points":10,"aliases":["Visual Studio Code"],"source":"editorial"},
   {"name":"Kaggle","points":10,"aliases":["Kaggle notebooks"],"source":"editorial"},
-  {"name":"Databricks","points":10,"source":"editorial"},
+  {"name":"Databricks","points":15,"source":"editorial"},
   {"name":"SageMaker","points":15,"aliases":["Amazon SageMaker","AWS SageMaker"],"source":"editorial"},
   {"name":"JupyterHub","points":15,"source":"editorial"},
   {"name":"PyCharm","points":15,"source":"editorial"},
@@ -61,5 +61,6 @@
   {"name":"VS Code Insiders","points":85,"source":"editorial"},
   {"name":"Azure Data Studio","points":85,"source":"editorial"},
   {"name":"Papermill","points":100,"source":"editorial"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }

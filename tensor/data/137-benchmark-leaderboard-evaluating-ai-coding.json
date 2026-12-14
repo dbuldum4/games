@@ -93,5 +93,6 @@
   {"name":"XStack","points":85,"source":"benchmark index snapshot"},
   {"name":"DS-1000","points":100,"source":"editorial"},
   {"name":"Search-Engine Bench","points":85,"source":"evals"}
- ]
+ ],
+ "reviewed": "2026-12-14"
 }
