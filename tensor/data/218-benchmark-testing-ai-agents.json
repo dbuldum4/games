@@ -8,7 +8,7 @@
   {"name":"WebArena","points":10,"source":"editorial","url":"https://doi.org/10.48550/arXiv.2307.13854"},
   {"name":"Humanity's Last Exam","points":15,"aliases":["HLE"],"source":"editorial"},
   {"name":"GAIA","points":15,"aliases":["General AI Assistants"],"source":"editorial","url":"https://doi.org/10.48550/arXiv.2311.12983"},
-  {"name":"Terminal Bench","points":30,"source":"editorial"},
+  {"name":"Terminal Bench","points":15,"source":"editorial"},
   {"name":"OSWorld","points":30,"source":"editorial"},
   {"name":"AgentBench","points":30,"source":"editorial"},
   {"name":"ToolBench","points":30,"aliases":["ToolLLM"],"source":"editorial"},
@@ -70,7 +70,7 @@
   {"name":"SciAgentArena","points":85,"source":"benchmark index snapshot"},
   {"name":"EarthVerse","points":85,"source":"benchmark index snapshot"},
   {"name":"EXP-Bench","points":85,"source":"benchmark index snapshot"},
-  {"name":"SWE-bench Pro","points":85,"source":"benchmark index snapshot"},
+  {"name":"SWE-bench Pro","points":60,"source":"benchmark index snapshot"},
   {"name":"SWE-bench Multilingual","points":85,"source":"benchmark index snapshot"},
   {"name":"TerminalWorld","points":85,"source":"benchmark index snapshot"},
   {"name":"TUA-Bench","points":85,"source":"benchmark index snapshot"},
@@ -315,7 +315,8 @@
   {"name":"AppWorld","points":100,"source":"editorial"},
   {"name":"Search-Engine Bench","points":85,"source":"evals"},
   {"name":"OSWorld 2.1","points":85,"source":"evals"},
-  {"name":"Mini-Frontier-Lab","points":85,"source":"evals"}
+  {"name":"Mini-Frontier-Lab","points":85,"source":"evals"},
+  {"name":"FrontierCode","points":60,"aliases":["Frontier Code","FrontierCode 2.0"],"source":"editorial"}
  ],
  "reviewed": "2026-12-14"
 }

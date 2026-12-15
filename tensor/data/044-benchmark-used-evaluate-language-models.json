@@ -56,7 +56,7 @@
   {"name":"APPS","points":60,"source":"editorial"},
   {"name":"WebArena","points":30,"source":"editorial"},
   {"name":"OSWorld","points":30,"source":"editorial"},
-  {"name":"Terminal Bench","points":30,"source":"editorial"},
+  {"name":"Terminal Bench","points":30,"source":"editorial","aliases":["Terminal-Bench 2.0"]},
   {"name":"BFCL","points":60,"aliases":["Berkeley Function Calling Leaderboard"],"source":"editorial"},
   {"name":"Needle in a Haystack","points":30,"aliases":["NIAH"],"source":"editorial"},
   {"name":"BabyLM","points":60,"source":"editorial"},
@@ -311,7 +311,8 @@
   {"name":"METR","points":85,"source":"benchmark index snapshot"},
   {"name":"PersonalityBench","points":85,"source":"benchmark index snapshot"},
   {"name":"ETHICS","points":100,"aliases":["ETHICS benchmark"],"source":"editorial"},
-  {"name":"Search-Engine Bench","points":85,"source":"evals"}
+  {"name":"Search-Engine Bench","points":85,"source":"evals"},
+  {"name":"FrontierCode","points":60,"aliases":["Frontier Code","FrontierCode 2.0"],"source":"editorial"}
  ],
  "reviewed": "2026-12-14"
 }
